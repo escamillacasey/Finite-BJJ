@@ -45,6 +45,21 @@ export interface SourceRef {
   role: string
 }
 
+export interface Technique {
+  id: string
+  name: string
+  family: string
+  familyBelt?: string
+  belt: string
+  proficiency: number
+  confidence: number
+  kind: 'takedown' | 'pass' | 'sweep' | 'submission' | 'other'
+  from: string[]
+  to: string[]
+  isTerminal: boolean
+  source: string
+}
+
 export interface GameData {
   meta: {
     title: string
@@ -57,6 +72,7 @@ export interface GameData {
   positions: Position[]
   transitions: Transition[]
   submissions: Submission[]
+  techniques?: Technique[]
 }
 
 export interface PositionMetrics {

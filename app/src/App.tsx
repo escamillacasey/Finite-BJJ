@@ -6,7 +6,8 @@ import { StateDiagram } from './components/StateDiagram'
 import { AnalysisPanel } from './components/AnalysisPanel'
 import { TrainingPlan } from './components/TrainingPlan'
 import { PositionDetail } from './components/PositionDetail'
-import { ObsidianImport } from './components/ObsidianImport'
+import { NotesImport } from './components/NotesImport'
+import { TechniqueInventory } from './components/TechniqueInventory'
 import './App.css'
 
 export default function App() {
@@ -139,10 +140,13 @@ export default function App() {
         </label>
       </div>
 
-      <ObsidianImport />
+      <NotesImport />
 
       <main className="dashboard">
-        <AnalysisPanel analysis={analysis} positions={positions} />
+        <div className="left-stack">
+          <AnalysisPanel analysis={analysis} positions={positions} />
+          <TechniqueInventory techniques={data.techniques ?? []} />
+        </div>
 
         <section className="diagram-panel">
           <div className="diagram-head">

@@ -8,6 +8,24 @@ Jiu-jitsu planning dashboard that models your game as a **finite automaton**:
 
 The analyzer flags **islands** (no reliable flow in or out), **holes** (reachable but underdeveloped), and **strong points** (high proficiency + connectivity), then builds a training plan that connects the graph instead of drilling disconnected moves.
 
+## Belt-rated inventory format
+
+Paste lists like this into the dashboard (or keep them in `notes/personal/`):
+
+```text
+Takedowns - purple
+- fireman’s - brown
+- Double - blue
+Guard passes - brown
+- Knee cut / baseball slide - brown
+```
+
+Belt → proficiency: white 1 · blue 2 · purple 3 · brown 4 · black 5.
+
+```bash
+node scripts/ingest-belt-inventory.mjs notes/personal/belt-rated-game.md
+```
+
 ## Obsidian notebook
 
 Your personal vault is not in this cloud environment yet. Two ways to connect it:

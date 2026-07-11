@@ -212,6 +212,19 @@ a {
   animation: rise 0.75s ease 0.14s both;
 }
 
+.left-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  min-height: 0;
+  max-height: calc(100vh - 11rem);
+  overflow: auto;
+}
+
+.left-stack .panel {
+  max-height: none;
+}
+
 .panel,
 .diagram-panel {
   background: var(--panel);
@@ -662,6 +675,105 @@ a {
   gap: 0.5rem;
 }
 
+.paste-box {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.paste-box textarea {
+  width: 100%;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 0.65rem 0.75rem;
+  resize: vertical;
+  min-height: 6rem;
+}
+
+.paste-actions {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.75rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.paste-hint {
+  color: var(--ink-mute);
+  font-size: 0.78rem;
+}
+
+.inventory-panel {
+  padding-top: 0.85rem;
+}
+
+.inventory-family {
+  margin-top: 0.75rem;
+  padding-top: 0.65rem;
+  border-top: 1px solid var(--line);
+}
+
+.inventory-family h3 {
+  margin: 0 0 0.45rem;
+  font-size: 0.9rem;
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.inventory-family ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.inventory-family li {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.5rem;
+  align-items: center;
+  padding: 0.28rem 0;
+  border-bottom: 1px solid rgba(239, 230, 214, 0.06);
+  font-size: 0.84rem;
+}
+
+.belt-pill {
+  font-size: 0.68rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 0.12rem 0.45rem;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  color: var(--ink-dim);
+  white-space: nowrap;
+}
+
+.belt-pill.belt-white {
+  background: rgba(239, 230, 214, 0.12);
+}
+.belt-pill.belt-blue {
+  background: rgba(70, 120, 200, 0.2);
+  border-color: rgba(70, 120, 200, 0.45);
+  color: #9ec0ff;
+}
+.belt-pill.belt-purple {
+  background: rgba(140, 90, 180, 0.2);
+  border-color: rgba(140, 90, 180, 0.45);
+  color: #d2b4f0;
+}
+.belt-pill.belt-brown {
+  background: rgba(140, 90, 45, 0.28);
+  border-color: rgba(180, 120, 60, 0.45);
+  color: #e2c09a;
+}
+.belt-pill.belt-black {
+  background: rgba(0, 0, 0, 0.45);
+  border-color: rgba(239, 230, 214, 0.35);
+  color: #f0e6d4;
+}
+
 .import-error {
   width: 100%;
   margin: 0;
@@ -712,6 +824,10 @@ a {
 @media (max-width: 1100px) {
   .dashboard {
     grid-template-columns: 1fr;
+  }
+
+  .left-stack {
+    max-height: none;
   }
 
   .panel {

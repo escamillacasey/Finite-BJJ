@@ -1,6 +1,6 @@
 {
   "meta": {
-    "title": "Finite BJJ \u2014 Personal Game Automata",
+    "title": "Finite BJJ — Personal Game Automata",
     "description": "Positions as states, techniques as transitions. Identify islands, holes, and strong chains. Enrich from personal Obsidian vault via UI import or notes/obsidian ingest.",
     "sources": [
       {
@@ -26,11 +26,15 @@
         "name": "misterrquentin-jiujitsu-notes",
         "role": "Open-source Obsidian BJJ notebook (positions, transitions, submissions)",
         "url": "https://github.com/MisterrQuentin/Jiujitsu-Notes"
+      },
+      {
+        "name": "personal-belt-inventory",
+        "role": "Casey belt-rated technique inventory (takedowns/passes/sweeps/submissions)"
       }
     ],
     "positionCount": 50,
-    "transitionCount": 471,
-    "submissionCount": 148
+    "transitionCount": 524,
+    "submissionCount": 177
   },
   "positions": [
     {
@@ -42,11 +46,11 @@
       "pointValue": null,
       "riskLevel": null,
       "energyCost": null,
-      "proficiency": 2,
-      "confidence": 2,
-      "notes": "[Obsidian: 50-50]\nDescription\nExample\n\nPros\n- Example\n- \nCons\n- Example\n- \n\nAttacks\n\nSubmissions:\n- Example\n- \n\nSweeps:\n- Example\n- \n\nEscapes\n- Example\n- \n\nTransition to\n- Example\n- \n\nInternal Links:\nKnee on Belly\n\nExternal Links:\n**Bernardo Faria BJJ Fanatics[](https://www.youtube.com/channel/UCtXtqlLdZYZm3060qVExXkA)\n- Understanding The Mikey Lock Invented by Mikey Musumeci [](https://www.youtube.com/watch?v=FP6CLsmL3jQ)\n- Leglock\u2026",
+      "proficiency": 3,
+      "confidence": 3,
+      "notes": "[Obsidian: 50-50]\nDescription\nExample\n\nPros\n- Example\n- \nCons\n- Example\n- \n\nAttacks\n\nSubmissions:\n- Example\n- \n\nSweeps:\n- Example\n- \n\nEscapes\n- Example\n- \n\nTransition to\n- Example\n- \n\nInternal Links:\nKnee on Belly\n\nExternal Links:\n**Bernardo Faria BJJ Fanatics[](https://www.youtube.com/channel/UCtXtqlLdZYZm3060qVExXkA)\n- Understanding The Mikey Lock Invented by Mikey Musumeci [](https://www.youtube.com/watch?v=FP6CLsmL3jQ)\n- Leglock…\n\n[Belt inventory]\nKnee bar (purple)\nHeel hook (blue)",
       "focus": "",
-      "source": "bjjgraph+personal+misterrquentin-jiujitsu-notes"
+      "source": "bjjgraph+personal+misterrquentin-jiujitsu-notes+personal-belt-inventory"
     },
     {
       "id": "anaconda-control",
@@ -74,9 +78,9 @@
       "energyCost": null,
       "proficiency": 3,
       "confidence": 3,
-      "notes": "From mount and closed guard. Opponent stacks often break it \u2014 need hitchhiker defense awareness.\n\n[Obsidian: Armbar from KOB pushing knee]\nDescription\nExample\n\nTop Player Moves\n\nTransition to:\n- \n\nSubmissions:\n- \n\nSweeps:\n- \n\n Passing\n- \n\nBottom Player Moves\n\nTransition to:\n- \n\nSubmissions:\n- \n\nSweeps:\n- \n\n Escapes\n- \n\nExternal Links:\n\nDescription\nExample\n\nPros & Cons\nPros\n- Example \n\nCons\n- Example\n- \n\nAttacks\n\nSubmissions:\n- Example\n- \n\nSweeps:\n- Example\n- \n\nEscapes\n- Example\n- \n\nTransition to\n- Example\n- \n\nInternal Links:\n[[]]\n\nExternal Links:\n**Bernardo Faria BJJ Fanatics[](https://www.youtube.com/channel/UCtXtqlLdZYZm3060qVExXkA)\n- \n\n**Jon Thomas BJJ [](https://www.youtube.com/channel/UCBNsOFfO-TZDIpygfz5paaQ)\nJon Thomas BJJ Clips\u2026\n\nDescription\nExample\n\nPros & Cons\nPros\n- Example \n\nCons\n- Example\n- \n\nAttacks\n\nSubmissions:\n- Example\n- \n\nSweeps:\n- Example\n- \n\nEscapes\n- Example\n- \n\nTransition to\n- Example\n- \n\nInternal Links:\n[[]]\n\nExternal Links:\n**Bernardo Faria BJJ Fanatics[](https://www.youtube.com/channel/UCtXtqlLdZYZm3060qVExXkA)\n- \n\n**Jon Thomas BJJ [](https://www.youtube.com/channel/UCBNsOFfO-TZDIpygfz5paaQ)\nJon Thomas BJJ Clips\u2026\n\nGif by Ritchie Yip\n\nDescription\nExample\n\nPros & Cons\nPros\n- Example \n\nCons\n- Example\n- \n\nAttacks\n\nSubmissions:\n- Example\n- \n\nSweeps:\n- Example\n- \n\nEscapes\n- Example\n- \n\nTransition to\n- Example\n- \n\nInternal Links:\n[[]]\n\nExternal Links:\n**Bernardo Faria BJJ Fanatics[](https://www.youtube.com/channel/UCtXtqlLdZYZm3060qVExXkA)\n- \n\n**Jon Thomas BJJ [](https://www.youtube.com/channel/UCBNsOFfO-TZDIpygfz5paaQ)\nJon Thomas\u2026\n\nDescription\nExample\n\nPros & Cons\nPros\n- Example \n\nCons\n- Example\n- \n\nAttacks\n\nSubmissions:\n- Example\n- \n\nSweeps:\n- Example\n- \n\nEscapes\n- Example\n- \n\nTransition to\n- Example\n- \n\nInternal Links:\n[[]]\n\nExternal Links:\n**Bernardo Faria BJJ Fanatics[](https://www.youtube.com/channel/UCtXtqlLdZYZm3060qVExXkA)\n- \n\n**Jon Thomas BJJ [](https://www.youtube.com/channel/UCBNsOFfO-TZDIpygfz5paaQ)\nJon Thomas BJJ Clips\u2026\n\nDescription\nExample\n\nPros & Cons\nPros\n- Example \n\nCons\n- Example\n- \n\nAttacks\n\nSubmissions:\n- Example\n- \n\nSweeps:\n- Example\n- \n\nEscapes\n- Example\n- \n\nTransition to\n- Example\n- \n\nExternal Links:\n\nDescription\nThere are many different ways to execute an armbar, but in most cases you'll have some part of your body acting as a fulcrum between the opponents shoulder and elbow, and then hyper extending their arm beyond that that point.\n\n*artwork by maria viidalepp*\nPros\n- Example\n- \nCons\n- Example\n- \n\nAttacks\n\nSubmissions:\n- Example\n- \n\nSweeps:\n- Example\n- \n\nEscapes\n- Example\n- \n\nTransition to\n- Example\n-\u2026",
+      "notes": "From mount and closed guard. Opponent stacks often break it — need hitchhiker defense awareness.\n\n[Obsidian: Armbar from KOB pushing knee]\nDescription\nExample\n\nTop Player Moves\n\nTransition to:\n- \n\nSubmissions:\n- \n\nSweeps:\n- \n\n Passing\n- \n\nBottom Player Moves\n\nTransition to:\n- \n\nSubmissions:\n- \n\nSweeps:\n- \n\n Escapes\n- \n\nExternal Links:\n\nDescription\nExample\n\nPros & Cons\nPros\n- Example \n\nCons\n- Example\n- \n\nAttacks\n\nSubmissions:\n- Example\n- \n\nSweeps:\n- Example\n- \n\nEscapes\n- Example\n- \n\nTransition to\n- Example\n- \n\nInternal Links:\n[[]]\n\nExternal Links:\n**Bernardo Faria BJJ Fanatics[](https://www.youtube.com/channel/UCtXtqlLdZYZm3060qVExXkA)\n- \n\n**Jon Thomas BJJ [](https://www.youtube.com/channel/UCBNsOFfO-TZDIpygfz5paaQ)\nJon Thomas BJJ Clips…\n\nDescription\nExample\n\nPros & Cons\nPros\n- Example \n\nCons\n- Example\n- \n\nAttacks\n\nSubmissions:\n- Example\n- \n\nSweeps:\n- Example\n- \n\nEscapes\n- Example\n- \n\nTransition to\n- Example\n- \n\nInternal Links:\n[[]]\n\nExternal Links:\n**Bernardo Faria BJJ Fanatics[](https://www.youtube.com/channel/UCtXtqlLdZYZm3060qVExXkA)\n- \n\n**Jon Thomas BJJ [](https://www.youtube.com/channel/UCBNsOFfO-TZDIpygfz5paaQ)\nJon Thomas BJJ Clips…\n\nGif by Ritchie Yip\n\nDescription\nExample\n\nPros & Cons\nPros\n- Example \n\nCons\n- Example\n- \n\nAttacks\n\nSubmissions:\n- Example\n- \n\nSweeps:\n- Example\n- \n\nEscapes\n- Example\n- \n\nTransition to\n- Example\n- \n\nInternal Links:\n[[]]\n\nExternal Links:\n**Bernardo Faria BJJ Fanatics[](https://www.youtube.com/channel/UCtXtqlLdZYZm3060qVExXkA)\n- \n\n**Jon Thomas BJJ [](https://www.youtube.com/channel/UCBNsOFfO-TZDIpygfz5paaQ)\nJon Thomas…\n\nDescription\nExample\n\nPros & Cons\nPros\n- Example \n\nCons\n- Example\n- \n\nAttacks\n\nSubmissions:\n- Example\n- \n\nSweeps:\n- Example\n- \n\nEscapes\n- Example\n- \n\nTransition to\n- Example\n- \n\nInternal Links:\n[[]]\n\nExternal Links:\n**Bernardo Faria BJJ Fanatics[](https://www.youtube.com/channel/UCtXtqlLdZYZm3060qVExXkA)\n- \n\n**Jon Thomas BJJ [](https://www.youtube.com/channel/UCBNsOFfO-TZDIpygfz5paaQ)\nJon Thomas BJJ Clips…\n\nDescription\nExample\n\nPros & Cons\nPros\n- Example \n\nCons\n- Example\n- \n\nAttacks\n\nSubmissions:\n- Example\n- \n\nSweeps:\n- Example\n- \n\nEscapes\n- Example\n- \n\nTransition to\n- Example\n- \n\nExternal Links:\n\nDescription\nThere are many different ways to execute an armbar, but in most cases you'll have some part of your body acting as a fulcrum between the opponents shoulder and elbow, and then hyper extending their arm beyond that that point.\n\n*artwork by maria viidalepp*\nPros\n- Example\n- \nCons\n- Example\n- \n\nAttacks\n\nSubmissions:\n- Example\n- \n\nSweeps:\n- Example\n- \n\nEscapes\n- Example\n- \n\nTransition to\n- Example\n-…\n\n[Belt inventory]\nArm bar (blue)",
       "focus": "preserve armbar under stack; transition to triangle",
-      "source": "bjjgraph+personal+misterrquentin-jiujitsu-notes"
+      "source": "bjjgraph+personal+misterrquentin-jiujitsu-notes+personal-belt-inventory"
     },
     {
       "id": "ashi-garami",
@@ -87,11 +91,11 @@
       "pointValue": null,
       "riskLevel": null,
       "energyCost": null,
-      "proficiency": 2,
-      "confidence": 2,
-      "notes": "",
+      "proficiency": 3,
+      "confidence": 3,
+      "notes": "[Belt inventory]\nStraight ankle (purple)\nKnee bar (purple)\nHeel hook (blue)\nToe hold (purple)",
       "focus": "",
-      "source": "bjjgraph+personal"
+      "source": "bjjgraph+personal+personal-belt-inventory"
     },
     {
       "id": "back-control",
@@ -104,9 +108,9 @@
       "energyCost": null,
       "proficiency": 3,
       "confidence": 3,
-      "notes": "Seatbelt grip solid. Lose hooks when they hand-fight aggressively. RNC finishing rate low.\n\n[Obsidian: Back Control]\nDescription\nExample\n\nPros\n- Example\n- \nCons\n- Example\n- \n\nAttacks\n\nSubmissions:\n- Armbar\n- []() \n\nSweeps:\n- Example\n- \n\nEscapes\n- Example\n- \n\nTransition to\n- Example\n- \n\nInternal Links:\nMount\nSide Control\nBow & Arrow\n\nExternal Links:\n**Bernardo Faria BJJ Fanatics[](https://www.youtube.com/channel/UCtXtqlLdZYZm3060qVExXkA)\n- \n\n**Jon Thomas BJJ [](https://www.youtube.com/channel/UCBNsOFfO-TZDIpygfz5paaQ)\nJon Thomas\u2026\n\nDescription\nBy passing over the light leg you can transition to back control.\n\nTop Player Moves\n\nTransition to:\n- \n\nSubmissions:\n- \n\nSweeps:\n- \n\n Passing\n- \n\nBottom Player Moves\n\nTransition to:\n- Back Control\n\nExternal Links:\n\nDescription\nExample\n\nPros\n- Example\n- \nCons\n- Example\n- \n\nAttacks\n\nSubmissions:\n- Example\n- \n\nSweeps:\n- Example\n- \n\nEscapes\n- Example\n- \n\nTransition to\n- Example\n- \n\nInternal Links:\n[[]]\n\nExternal Links:\n**Bernardo Faria BJJ Fanatics[](https://www.youtube.com/channel/UCtXtqlLdZYZm3060qVExXkA)\n- \n\n**Jon Thomas BJJ [](https://www.youtube.com/channel/UCBNsOFfO-TZDIpygfz5paaQ)\nJon Thomas BJJ Clips\u2026",
+      "notes": "Seatbelt grip solid. Lose hooks when they hand-fight aggressively. RNC finishing rate low.\n\n[Obsidian: Back Control]\nDescription\nExample\n\nPros\n- Example\n- \nCons\n- Example\n- \n\nAttacks\n\nSubmissions:\n- Armbar\n- []() \n\nSweeps:\n- Example\n- \n\nEscapes\n- Example\n- \n\nTransition to\n- Example\n- \n\nInternal Links:\nMount\nSide Control\nBow & Arrow\n\nExternal Links:\n**Bernardo Faria BJJ Fanatics[](https://www.youtube.com/channel/UCtXtqlLdZYZm3060qVExXkA)\n- \n\n**Jon Thomas BJJ [](https://www.youtube.com/channel/UCBNsOFfO-TZDIpygfz5paaQ)\nJon Thomas…\n\nDescription\nBy passing over the light leg you can transition to back control.\n\nTop Player Moves\n\nTransition to:\n- \n\nSubmissions:\n- \n\nSweeps:\n- \n\n Passing\n- \n\nBottom Player Moves\n\nTransition to:\n- Back Control\n\nExternal Links:\n\nDescription\nExample\n\nPros\n- Example\n- \nCons\n- Example\n- \n\nAttacks\n\nSubmissions:\n- Example\n- \n\nSweeps:\n- Example\n- \n\nEscapes\n- Example\n- \n\nTransition to\n- Example\n- \n\nInternal Links:\n[[]]\n\nExternal Links:\n**Bernardo Faria BJJ Fanatics[](https://www.youtube.com/channel/UCtXtqlLdZYZm3060qVExXkA)\n- \n\n**Jon Thomas BJJ [](https://www.youtube.com/channel/UCBNsOFfO-TZDIpygfz5paaQ)\nJon Thomas BJJ Clips…\n\n[Belt inventory]\nDeep half backdoor (blue)\nArm bar (blue)\nRear naked choke (purple)",
       "focus": "hook retention and short choke vs RNC choice",
-      "source": "bjjgraph+personal+misterrquentin-jiujitsu-notes"
+      "source": "bjjgraph+personal+misterrquentin-jiujitsu-notes+personal-belt-inventory"
     },
     {
       "id": "body-lock",
@@ -132,11 +136,11 @@
       "pointValue": null,
       "riskLevel": null,
       "energyCost": null,
-      "proficiency": 2,
-      "confidence": 2,
-      "notes": "Can hit basic hook sweep in drilling; rarely appears in live rolls.\n\n[Obsidian: Butterfly Guard]\nDescription\nExample\n\nPros\n- Example\n- \nCons\n- Example\n- \n\nAttacks\n\nSubmissions:\n- Example\n- \n\nSweeps:\n- Example\n- \n\nEscapes\n- Example\n- \n\nTransition to\n- Example\n- \n\nInternal Links:\n[[]]\n\nExternal Links:\n**Bernardo Faria BJJ Fanatics[](https://www.youtube.com/channel/UCtXtqlLdZYZm3060qVExXkA)\n- \n\n**Jon Thomas BJJ [](https://www.youtube.com/channel/UCBNsOFfO-TZDIpygfz5paaQ)\nJon Thomas BJJ Clips\u2026",
+      "proficiency": 3,
+      "confidence": 3,
+      "notes": "Can hit basic hook sweep in drilling; rarely appears in live rolls.\n\n[Obsidian: Butterfly Guard]\nDescription\nExample\n\nPros\n- Example\n- \nCons\n- Example\n- \n\nAttacks\n\nSubmissions:\n- Example\n- \n\nSweeps:\n- Example\n- \n\nEscapes\n- Example\n- \n\nTransition to\n- Example\n- \n\nInternal Links:\n[[]]\n\nExternal Links:\n**Bernardo Faria BJJ Fanatics[](https://www.youtube.com/channel/UCtXtqlLdZYZm3060qVExXkA)\n- \n\n**Jon Thomas BJJ [](https://www.youtube.com/channel/UCBNsOFfO-TZDIpygfz5paaQ)\nJon Thomas BJJ Clips…\n\n[Belt inventory]\ndouble over smash (brown)\nBasic butterfly (blue)\nHalf butterfly over under (purple)",
       "focus": "connect butterfly to x-guard and elevators",
-      "source": "bjjgraph+personal+misterrquentin-jiujitsu-notes"
+      "source": "bjjgraph+personal+misterrquentin-jiujitsu-notes+personal-belt-inventory"
     },
     {
       "id": "clinch",
@@ -147,11 +151,11 @@
       "pointValue": null,
       "riskLevel": null,
       "energyCost": null,
-      "proficiency": 2,
-      "confidence": 2,
-      "notes": "[Obsidian: Clinch]\nDescription\nExample\n\nPros\n- Example\n- \nCons\n- Example\n- \n\nAttacks\n\nSubmissions:\n- Example\n- \n\nSweeps:\n- Example\n- \n\nEscapes\n- Example\n- \n\nTransition to\n- Example\n- \n\nInternal Links:\n[[]]\n\nExternal Links:\n**Bernardo Faria BJJ Fanatics[](https://www.youtube.com/channel/UCtXtqlLdZYZm3060qVExXkA)\n- \n\n**Jon Thomas BJJ [](https://www.youtube.com/channel/UCBNsOFfO-TZDIpygfz5paaQ)\nJon Thomas BJJ Clips\u2026",
+      "proficiency": 4,
+      "confidence": 4,
+      "notes": "[Obsidian: Clinch]\nDescription\nExample\n\nPros\n- Example\n- \nCons\n- Example\n- \n\nAttacks\n\nSubmissions:\n- Example\n- \n\nSweeps:\n- Example\n- \n\nEscapes\n- Example\n- \n\nTransition to\n- Example\n- \n\nInternal Links:\n[[]]\n\nExternal Links:\n**Bernardo Faria BJJ Fanatics[](https://www.youtube.com/channel/UCtXtqlLdZYZm3060qVExXkA)\n- \n\n**Jon Thomas BJJ [](https://www.youtube.com/channel/UCBNsOFfO-TZDIpygfz5paaQ)\nJon Thomas BJJ Clips…\n\n[Belt inventory]\nfireman’s (brown)\nfront headlock (black)\nSnap down (purple)\nRussian tie (purple)",
       "focus": "",
-      "source": "bjjgraph+personal+misterrquentin-jiujitsu-notes"
+      "source": "bjjgraph+personal+misterrquentin-jiujitsu-notes+personal-belt-inventory"
     },
     {
       "id": "closed-guard",
@@ -164,9 +168,9 @@
       "energyCost": null,
       "proficiency": 4,
       "confidence": 4,
-      "notes": "Primary bottom game. Hip bump and flower sweep chain well. Need better armbar setups when they posture.\n\n[Obsidian: 93 Guard]\nDescription\nExample\n\nPros\n- Example\n- \nCons\n- Example\n- \n\nAttacks\n\nSubmissions:\n- Example\n- \n\nSweeps:\n- Example\n- \n\nEscapes\n- Example\n- \n\nTransition to\n- Example\n- \n\nInternal Links:\n[[]]\n\nExternal Links:\n**Bernardo Faria BJJ Fanatics[](https://www.youtube.com/channel/UCtXtqlLdZYZm3060qVExXkA)\n- \n\n**Jon Thomas BJJ [](https://www.youtube.com/channel/UCBNsOFfO-TZDIpygfz5paaQ)\nJon Thomas BJJ Clips\u2026\n\nDescription\nThe person in the closed guard position has their legs wrapped around their opponents hips with their feet locked. If your legs are too short, or your opponent is too big and you can't lock your feet just try to pinch them with your knees\n\nPros & Cons\nPros\n- Very controlling\n- Can be difficult to escape\n- Lots of attacks / Safe from most attacks by opponent\n- Resting position / Draining for opponent\u2026\n\nDescription\n\nAlso known as Dog Fight\n\nPros\n- Example\n- \nCons\n- Example\n- \n\nAttacks\n\nSubmissions:\n- Example\n- \n\nSweeps:\n- Example\n- \n\nEscapes\n- Example\n- \n\nTransition to\n- Example\n- \n\nInternal Links:\n[[]]\n\nExternal Links:\n**Bernardo Faria BJJ Fanatics[](https://www.youtube.com/channel/UCtXtqlLdZYZm3060qVExXkA)\n- \n\n**Jon Thomas BJJ [](https://www.youtube.com/channel/UCBNsOFfO-TZDIpygfz5paaQ)\nJon Thomas BJJ Clips\u2026\n\nDescription\nExample\n\nPros\n- Example\n- \nCons\n- Example\n- \n\nAttacks\n\nSubmissions:\n- Example\n- \n\nSweeps:\n- Example\n- \n\nEscapes\n- Example\n- \n\nTransition to\n- Example\n- \n\nInternal Links:\nHalf Guard Knee Shield\n\nExternal Links:\n**Bernardo Faria BJJ Fanatics[](https://www.youtube.com/channel/UCtXtqlLdZYZm3060qVExXkA)\n- \n\n**Jon Thomas BJJ [](https://www.youtube.com/channel/UCBNsOFfO-TZDIpygfz5paaQ)\nJon Thomas BJJ Clips\u2026\n\nDescription\nExample\n\nPros\n- Example\n- \nCons\n- Example\n- \n\nAttacks\n\nSubmissions:\n- Example\n- \n\nSweeps:\n- Example\n- \n\nEscapes\n- Example\n- \n\nTransition to\n- Example\n- \n\nInternal Links:\n[[]]\n\nExternal Links:\n**Bernardo Faria BJJ Fanatics[](https://www.youtube.com/channel/UCtXtqlLdZYZm3060qVExXkA)\n- \n\n**Jon Thomas BJJ [](https://www.youtube.com/channel/UCBNsOFfO-TZDIpygfz5paaQ)\nJon Thomas BJJ Clips\u2026",
+      "notes": "Primary bottom game. Hip bump and flower sweep chain well. Need better armbar setups when they posture.\n\n[Obsidian: 93 Guard]\nDescription\nExample\n\nPros\n- Example\n- \nCons\n- Example\n- \n\nAttacks\n\nSubmissions:\n- Example\n- \n\nSweeps:\n- Example\n- \n\nEscapes\n- Example\n- \n\nTransition to\n- Example\n- \n\nInternal Links:\n[[]]\n\nExternal Links:\n**Bernardo Faria BJJ Fanatics[](https://www.youtube.com/channel/UCtXtqlLdZYZm3060qVExXkA)\n- \n\n**Jon Thomas BJJ [](https://www.youtube.com/channel/UCBNsOFfO-TZDIpygfz5paaQ)\nJon Thomas BJJ Clips…\n\nDescription\nThe person in the closed guard position has their legs wrapped around their opponents hips with their feet locked. If your legs are too short, or your opponent is too big and you can't lock your feet just try to pinch them with your knees\n\nPros & Cons\nPros\n- Very controlling\n- Can be difficult to escape\n- Lots of attacks / Safe from most attacks by opponent\n- Resting position / Draining for opponent…\n\nDescription\n\nAlso known as Dog Fight\n\nPros\n- Example\n- \nCons\n- Example\n- \n\nAttacks\n\nSubmissions:\n- Example\n- \n\nSweeps:\n- Example\n- \n\nEscapes\n- Example\n- \n\nTransition to\n- Example\n- \n\nInternal Links:\n[[]]\n\nExternal Links:\n**Bernardo Faria BJJ Fanatics[](https://www.youtube.com/channel/UCtXtqlLdZYZm3060qVExXkA)\n- \n\n**Jon Thomas BJJ [](https://www.youtube.com/channel/UCBNsOFfO-TZDIpygfz5paaQ)\nJon Thomas BJJ Clips…\n\nDescription\nExample\n\nPros\n- Example\n- \nCons\n- Example\n- \n\nAttacks\n\nSubmissions:\n- Example\n- \n\nSweeps:\n- Example\n- \n\nEscapes\n- Example\n- \n\nTransition to\n- Example\n- \n\nInternal Links:\nHalf Guard Knee Shield\n\nExternal Links:\n**Bernardo Faria BJJ Fanatics[](https://www.youtube.com/channel/UCtXtqlLdZYZm3060qVExXkA)\n- \n\n**Jon Thomas BJJ [](https://www.youtube.com/channel/UCBNsOFfO-TZDIpygfz5paaQ)\nJon Thomas BJJ Clips…\n\nDescription\nExample\n\nPros\n- Example\n- \nCons\n- Example\n- \n\nAttacks\n\nSubmissions:\n- Example\n- \n\nSweeps:\n- Example\n- \n\nEscapes\n- Example\n- \n\nTransition to\n- Example\n- \n\nInternal Links:\n[[]]\n\nExternal Links:\n**Bernardo Faria BJJ Fanatics[](https://www.youtube.com/channel/UCtXtqlLdZYZm3060qVExXkA)\n- \n\n**Jon Thomas BJJ [](https://www.youtube.com/channel/UCBNsOFfO-TZDIpygfz5paaQ)\nJon Thomas BJJ Clips…\n\n[Belt inventory]\nHip bump (blue)\nKimura trap sweep (purple)\nScissor sweep (blue)\nhigh elbow guillotine (purple)\nKimura (brown)\nArm bar (blue)\nWrist lock (purple)",
       "focus": "Very controlling",
-      "source": "bjjgraph+personal+misterrquentin-jiujitsu-notes"
+      "source": "bjjgraph+personal+misterrquentin-jiujitsu-notes+personal-belt-inventory"
     },
     {
       "id": "combat-base",
@@ -224,9 +228,9 @@
       "energyCost": null,
       "proficiency": 2,
       "confidence": 2,
-      "notes": "Know the hook but lose it when they backstep. Berimbolo still conceptual only.\n\n[Obsidian: De La Riva - DLR]\nDescription\nDe La Riva is a guard that's best used to control your opponent when they have a staggered stance, by using your leg to hook their leading leg and grabbing the ankle, you gain a lot of control over that leg, your free hand/leg can move around, giving you different attack options based on where they go, a good resting spot for your leg to manage distance is your opponent's hip.\nKey Details\n- Flex your DLR\u2026\n\nDescription\nExample\n\nPros & Cons\nPros\n- Example \n\nCons\n- Example\n- \n\nAttacks\n\nSubmissions:\n- Example\n- \n\nSweeps:\n- Example\n- \n\nEscapes\n- Example\n- \n\nTransition to\n- Spine_pass\n- \n\nInternal Links:\n[[]]\n\nExternal Links:\n**Bernardo Faria BJJ Fanatics[](https://www.youtube.com/channel/UCtXtqlLdZYZm3060qVExXkA)\n- \n\n**Marcelo Garcia Jiu-Jitsu[](https://www.youtube.com/channel/UCpWiUqPJ-6-9n0Zkes2Ik0g)\n- \n\n**Jon Thomas BJJ\u2026\n\nDescription\nExample\n\nPros & Cons\nPros\n- Example \n\nCons\n- Example\n- \n\nAttacks\n\nSubmissions:\n- Example\n- \n\nSweeps:\n- De La Riva X Right side Sweep\n- \n\nEscapes\n- Example\n- \n\nTransition to\n- Example\n- \n\nInternal Links:\nDe La Riva - DLR\nCollar Sleeve - Standing\nReverse De La Riva\n\nExternal Links:\n\n**Art of Jiujitsu[](https://www.youtube.com/channel/UCJNi-p8f0nnB3cf_ujYm3Fg)\n-\u2026\n\nDescription\nExample\nKey Details\nPros\n- Example\n- \nCons\n- Example\n- \n\nAttacks\n\nSubmissions:\n- Example\n- \n\nSweeps:\n- Example\n- \n\nEscapes\n- Example\n- \n\nTransition to\n- De La Riva X\n- \n\nInternal Links:\n[[]]\n\nExternal Links:\n**Bernardo Faria BJJ Fanatics[](https://www.youtube.com/channel/UCtXtqlLdZYZm3060qVExXkA)\n- \n\n**Jon Thomas BJJ [](https://www.youtube.com/channel/UCBNsOFfO-TZDIpygfz5paaQ)\nJon Thomas BJJ Clips\u2026",
+      "notes": "Know the hook but lose it when they backstep. Berimbolo still conceptual only.\n\n[Obsidian: De La Riva - DLR]\nDescription\nDe La Riva is a guard that's best used to control your opponent when they have a staggered stance, by using your leg to hook their leading leg and grabbing the ankle, you gain a lot of control over that leg, your free hand/leg can move around, giving you different attack options based on where they go, a good resting spot for your leg to manage distance is your opponent's hip.\nKey Details\n- Flex your DLR…\n\nDescription\nExample\n\nPros & Cons\nPros\n- Example \n\nCons\n- Example\n- \n\nAttacks\n\nSubmissions:\n- Example\n- \n\nSweeps:\n- Example\n- \n\nEscapes\n- Example\n- \n\nTransition to\n- Spine_pass\n- \n\nInternal Links:\n[[]]\n\nExternal Links:\n**Bernardo Faria BJJ Fanatics[](https://www.youtube.com/channel/UCtXtqlLdZYZm3060qVExXkA)\n- \n\n**Marcelo Garcia Jiu-Jitsu[](https://www.youtube.com/channel/UCpWiUqPJ-6-9n0Zkes2Ik0g)\n- \n\n**Jon Thomas BJJ…\n\nDescription\nExample\n\nPros & Cons\nPros\n- Example \n\nCons\n- Example\n- \n\nAttacks\n\nSubmissions:\n- Example\n- \n\nSweeps:\n- De La Riva X Right side Sweep\n- \n\nEscapes\n- Example\n- \n\nTransition to\n- Example\n- \n\nInternal Links:\nDe La Riva - DLR\nCollar Sleeve - Standing\nReverse De La Riva\n\nExternal Links:\n\n**Art of Jiujitsu[](https://www.youtube.com/channel/UCJNi-p8f0nnB3cf_ujYm3Fg)\n-…\n\nDescription\nExample\nKey Details\nPros\n- Example\n- \nCons\n- Example\n- \n\nAttacks\n\nSubmissions:\n- Example\n- \n\nSweeps:\n- Example\n- \n\nEscapes\n- Example\n- \n\nTransition to\n- De La Riva X\n- \n\nInternal Links:\n[[]]\n\nExternal Links:\n**Bernardo Faria BJJ Fanatics[](https://www.youtube.com/channel/UCtXtqlLdZYZm3060qVExXkA)\n- \n\n**Jon Thomas BJJ [](https://www.youtube.com/channel/UCBNsOFfO-TZDIpygfz5paaQ)\nJon Thomas BJJ Clips…\n\n[Belt inventory]\nLeg drag / torreando (blue)",
       "focus": "Flex your DLR hook on the inside of your opponent's thigh",
-      "source": "bjjgraph+personal+misterrquentin-jiujitsu-notes"
+      "source": "bjjgraph+personal+misterrquentin-jiujitsu-notes+personal-belt-inventory"
     },
     {
       "id": "deep-half-guard",
@@ -237,11 +241,11 @@
       "pointValue": null,
       "riskLevel": null,
       "energyCost": null,
-      "proficiency": 2,
-      "confidence": 2,
-      "notes": "[Obsidian: Deep Half Guard]\nDescription\nExample\n\nPros & Cons\nPros\n- Example \n\nCons\n- Example\n- \n\nAttacks\n\nSubmissions:\n- Example\n- \n\nSweeps:\n- Example\n- \n\nEscapes\n- Example\n- \n\nTransition to\n- Example\n- \n\nInternal Links:\n[[]]\n\nExternal Links:\n**Bernardo Faria BJJ Fanatics[](https://www.youtube.com/channel/UCtXtqlLdZYZm3060qVExXkA)\n- \n\n**Marcelo Garcia Jiu-Jitsu[](https://www.youtube.com/channel/UCpWiUqPJ-6-9n0Zkes2Ik0g)\n- \n\n**Jon Thomas BJJ\u2026",
+      "proficiency": 3,
+      "confidence": 3,
+      "notes": "[Obsidian: Deep Half Guard]\nDescription\nExample\n\nPros & Cons\nPros\n- Example \n\nCons\n- Example\n- \n\nAttacks\n\nSubmissions:\n- Example\n- \n\nSweeps:\n- Example\n- \n\nEscapes\n- Example\n- \n\nTransition to\n- Example\n- \n\nInternal Links:\n[[]]\n\nExternal Links:\n**Bernardo Faria BJJ Fanatics[](https://www.youtube.com/channel/UCtXtqlLdZYZm3060qVExXkA)\n- \n\n**Marcelo Garcia Jiu-Jitsu[](https://www.youtube.com/channel/UCpWiUqPJ-6-9n0Zkes2Ik0g)\n- \n\n**Jon Thomas BJJ…\n\n[Belt inventory]\nDeep half ankle grab (purple)\nDeep half backdoor (blue)\ndeep Half over under (purple)",
       "focus": "",
-      "source": "bjjgraph+personal+misterrquentin-jiujitsu-notes"
+      "source": "bjjgraph+personal+misterrquentin-jiujitsu-notes+personal-belt-inventory"
     },
     {
       "id": "dogfight-position",
@@ -252,11 +256,11 @@
       "pointValue": null,
       "riskLevel": null,
       "energyCost": null,
-      "proficiency": 2,
-      "confidence": 2,
-      "notes": "",
+      "proficiency": 3,
+      "confidence": 3,
+      "notes": "[Belt inventory]\ndog fight knee pick (purple)",
       "focus": "",
-      "source": "bjjgraph+personal"
+      "source": "bjjgraph+personal+personal-belt-inventory"
     },
     {
       "id": "front-headlock",
@@ -267,11 +271,11 @@
       "pointValue": null,
       "riskLevel": null,
       "energyCost": null,
-      "proficiency": 3,
-      "confidence": 3,
-      "notes": "Guillotine and darce threats available. Need cleaner snap-down entries from standing.",
-      "focus": "front headlock \u2192 anaconda/darce branching",
-      "source": "bjjgraph+personal"
+      "proficiency": 4,
+      "confidence": 4,
+      "notes": "Guillotine and darce threats available. Need cleaner snap-down entries from standing.\n\n[Belt inventory]\nfront headlock (black)\nSnap down (purple)\nhigh elbow guillotine (purple)",
+      "focus": "front headlock → anaconda/darce branching",
+      "source": "bjjgraph+personal+personal-belt-inventory"
     },
     {
       "id": "game-over",
@@ -312,11 +316,11 @@
       "pointValue": null,
       "riskLevel": null,
       "energyCost": null,
-      "proficiency": 2,
-      "confidence": 2,
-      "notes": "",
+      "proficiency": 3,
+      "confidence": 3,
+      "notes": "[Belt inventory]\nhigh elbow guillotine (purple)",
       "focus": "",
-      "source": "bjjgraph+personal"
+      "source": "bjjgraph+personal+personal-belt-inventory"
     },
     {
       "id": "half-guard",
@@ -328,10 +332,10 @@
       "riskLevel": null,
       "energyCost": null,
       "proficiency": 4,
-      "confidence": 2,
-      "notes": "Often get flattened. Knee shield helps but underhooks are inconsistent. Dogfight entries rare.\n\n[Obsidian: Half Guard Chest to Chest]\n![](X-pass.gif)\nDescription\nGrab same side lapel with one hand and the outside of your opponents knee with your other hand, center them up by getting their back flat on the mat, then kick your leg back and punch your opponents leg out of the way with the knee grip and secure knee on belly\n\nPros & Cons\nPros\n- Very fast and simple \n\nCons\n- Can be difficult if they have a strong grip on your ankle \n- \n\nAttacks\u2026\n\n![](X-pass.gif)\nDescription\nGrab same side lapel with one hand and the outside of your opponents knee with your other hand, center them up by getting their back flat on the mat, then kick your leg back and punch your opponents leg out of the way with the knee grip and secure knee on belly\n\nKey Details\n- The hand on\nTop Player Moves\n\nTransition to:\n- \n\nSubmissions:\n- \n\nSweeps:\n- \n\n Passing\n- \n\nBottom Player Moves\u2026",
+      "confidence": 3,
+      "notes": "Often get flattened. Knee shield helps but underhooks are inconsistent. Dogfight entries rare.\n\n[Obsidian: Half Guard Chest to Chest]\n![](X-pass.gif)\nDescription\nGrab same side lapel with one hand and the outside of your opponents knee with your other hand, center them up by getting their back flat on the mat, then kick your leg back and punch your opponents leg out of the way with the knee grip and secure knee on belly\n\nPros & Cons\nPros\n- Very fast and simple \n\nCons\n- Can be difficult if they have a strong grip on your ankle \n- \n\nAttacks…\n\n![](X-pass.gif)\nDescription\nGrab same side lapel with one hand and the outside of your opponents knee with your other hand, center them up by getting their back flat on the mat, then kick your leg back and punch your opponents leg out of the way with the knee grip and secure knee on belly\n\nKey Details\n- The hand on\nTop Player Moves\n\nTransition to:\n- \n\nSubmissions:\n- \n\nSweeps:\n- \n\n Passing\n- \n\nBottom Player Moves…\n\n[Belt inventory]\nJohn smith single (blue)\nover under (purple)\nKnee cut / baseball slide (brown)\nHip switch from half (black)\ndiaper change (purple)\ndog fight knee pick (purple)\nHalf butterfly over under (purple)\nKimura trap sweep (purple)\nhigh elbow guillotine (purple)\nKimura (brown)",
       "focus": "Very fast and simple",
-      "source": "bjjgraph+personal+misterrquentin-jiujitsu-notes"
+      "source": "bjjgraph+personal+misterrquentin-jiujitsu-notes+personal-belt-inventory"
     },
     {
       "id": "headquarters-position",
@@ -342,11 +346,11 @@
       "pointValue": null,
       "riskLevel": null,
       "energyCost": null,
-      "proficiency": 2,
-      "confidence": 2,
-      "notes": "",
+      "proficiency": 4,
+      "confidence": 4,
+      "notes": "[Belt inventory]\nKnee cut / baseball slide (brown)",
       "focus": "",
-      "source": "bjjgraph+personal"
+      "source": "bjjgraph+personal+personal-belt-inventory"
     },
     {
       "id": "high-mount",
@@ -372,11 +376,11 @@
       "pointValue": null,
       "riskLevel": null,
       "energyCost": null,
-      "proficiency": 1,
-      "confidence": 1,
-      "notes": "Aware of the position from open mats; cannot enter intentionally.\n\n[Obsidian: Honey Hole]\nDescription\nExample\nalso known as saddle, 411, sankaku.\nPros\n- Example\n- \nCons\n- Example\n- \n\nAttacks\n\nSubmissions:\n- Example\n- \n\nSweeps:\n- Example\n- \n\nEscapes\n- Example\n- \n\nTransition to\n- Example\n- \n\nInternal Links:\n[[]]\n\nExternal Links:\n**Bernardo Faria BJJ Fanatics[](https://www.youtube.com/channel/UCtXtqlLdZYZm3060qVExXkA)\n- \n\n**Jon Thomas BJJ [](https://www.youtube.com/channel/UCBNsOFfO-TZDIpygfz5paaQ)\nJon\u2026",
-      "focus": "inside sankaku \u2192 honey hole chain",
-      "source": "bjjgraph+personal+misterrquentin-jiujitsu-notes"
+      "proficiency": 2,
+      "confidence": 2,
+      "notes": "Aware of the position from open mats; cannot enter intentionally.\n\n[Obsidian: Honey Hole]\nDescription\nExample\nalso known as saddle, 411, sankaku.\nPros\n- Example\n- \nCons\n- Example\n- \n\nAttacks\n\nSubmissions:\n- Example\n- \n\nSweeps:\n- Example\n- \n\nEscapes\n- Example\n- \n\nTransition to\n- Example\n- \n\nInternal Links:\n[[]]\n\nExternal Links:\n**Bernardo Faria BJJ Fanatics[](https://www.youtube.com/channel/UCtXtqlLdZYZm3060qVExXkA)\n- \n\n**Jon Thomas BJJ [](https://www.youtube.com/channel/UCBNsOFfO-TZDIpygfz5paaQ)\nJon…\n\n[Belt inventory]\nHeel hook (blue)",
+      "focus": "inside sankaku → honey hole chain",
+      "source": "bjjgraph+personal+misterrquentin-jiujitsu-notes+personal-belt-inventory"
     },
     {
       "id": "inside-ashi-garami",
@@ -387,11 +391,11 @@
       "pointValue": null,
       "riskLevel": null,
       "energyCost": null,
-      "proficiency": 2,
-      "confidence": 2,
-      "notes": "",
+      "proficiency": 3,
+      "confidence": 3,
+      "notes": "[Belt inventory]\nKnee bar (purple)",
       "focus": "",
-      "source": "bjjgraph+personal"
+      "source": "bjjgraph+personal+personal-belt-inventory"
     },
     {
       "id": "inside-sankaku",
@@ -404,9 +408,9 @@
       "energyCost": null,
       "proficiency": 2,
       "confidence": 2,
-      "notes": "",
+      "notes": "[Belt inventory]\nHeel hook (blue)",
       "focus": "",
-      "source": "bjjgraph+personal"
+      "source": "bjjgraph+personal+personal-belt-inventory"
     },
     {
       "id": "k-guard",
@@ -419,7 +423,7 @@
       "energyCost": null,
       "proficiency": 1,
       "confidence": 1,
-      "notes": "New concept from recent classes. No flow into or out of my current game.\n\n[Obsidian: Leg Hook Guard]\nDescription\nGet to this position by getting your opponents hands on the mat then raising one of your legs and wrapping your corresponding arm behind your knee, then gable grip with your other hand behind your opponents head. breaking their posture and trapping their arm.\n\nPros\n- Example\n- \nCons\n- Example\n- \n\nAttacks\n\nSubmissions:\n- Example\n- \n\nSweeps:\n- Example\n- \n\nEscapes\n- Example\n- \n\nTransition to\n- Example\n-\u2026",
+      "notes": "New concept from recent classes. No flow into or out of my current game.\n\n[Obsidian: Leg Hook Guard]\nDescription\nGet to this position by getting your opponents hands on the mat then raising one of your legs and wrapping your corresponding arm behind your knee, then gable grip with your other hand behind your opponents head. breaking their posture and trapping their arm.\n\nPros\n- Example\n- \nCons\n- Example\n- \n\nAttacks\n\nSubmissions:\n- Example\n- \n\nSweeps:\n- Example\n- \n\nEscapes\n- Example\n- \n\nTransition to\n- Example\n-…",
       "focus": "connect from open guard / half guard",
       "source": "bjjgraph+personal+misterrquentin-jiujitsu-notes"
     },
@@ -447,11 +451,11 @@
       "pointValue": null,
       "riskLevel": null,
       "energyCost": null,
-      "proficiency": 3,
-      "confidence": 3,
-      "notes": "Favorite upper-body attack from side and half. Backtake from kimura trap improving.",
+      "proficiency": 4,
+      "confidence": 4,
+      "notes": "Favorite upper-body attack from side and half. Backtake from kimura trap improving.\n\n[Belt inventory]\nKimura trap sweep (purple)\nKimura (brown)",
       "focus": "finish vs backtake decision",
-      "source": "bjjgraph+personal"
+      "source": "bjjgraph+personal+personal-belt-inventory"
     },
     {
       "id": "knee-on-belly",
@@ -464,7 +468,7 @@
       "energyCost": null,
       "proficiency": 3,
       "confidence": 3,
-      "notes": "Good transitional pressure. Armbar and mount paths exist; sometimes lose position rushing.\n\n[Obsidian: Knee on Belly]\nDescription\nThere are a few different ways you can control your opponent with grips and knee placement\n**Knee Placement**\nthe two main ones I'm aware of are\n- Knee across hips\n- Knee onsolar plexus \n\nTop Player Moves\n\nTransition to:\n- Mount\n- Side Control\n- North South\n- Half Guard Knee Shield\n- Half Guard Chest to Chest\n\nSubmissions:\n- Armbar from KOB pushing knee\n\n Passing\n- \n\nBottom Player Moves\n\nTransition to:\n-\u2026",
+      "notes": "Good transitional pressure. Armbar and mount paths exist; sometimes lose position rushing.\n\n[Obsidian: Knee on Belly]\nDescription\nThere are a few different ways you can control your opponent with grips and knee placement\n**Knee Placement**\nthe two main ones I'm aware of are\n- Knee across hips\n- Knee onsolar plexus \n\nTop Player Moves\n\nTransition to:\n- Mount\n- Side Control\n- North South\n- Half Guard Knee Shield\n- Half Guard Chest to Chest\n\nSubmissions:\n- Armbar from KOB pushing knee\n\n Passing\n- \n\nBottom Player Moves\n\nTransition to:\n-…",
       "focus": "stable base before attacking",
       "source": "bjjgraph+personal+misterrquentin-jiujitsu-notes"
     },
@@ -479,7 +483,7 @@
       "energyCost": null,
       "proficiency": 2,
       "confidence": 2,
-      "notes": "[Obsidian: Half Guard Knee Shield]\nDescription\nExample\n\nPros\n- Example\n- \nCons\n- Example\n- \n\nAttacks\n\nSubmissions:\n- Example\n- \n\nSweeps:\n- Example\n- \n\nEscapes\n- Example\n- \n\nTransition to\n- Example\n- \n\nInternal Links:\nSide Control\nMount\nCoyote Guard\n\nExternal Links:\n**Bernardo Faria BJJ Fanatics[](https://www.youtube.com/channel/UCtXtqlLdZYZm3060qVExXkA) \n\n**Jon Thomas BJJ [](https://www.youtube.com/channel/UCBNsOFfO-TZDIpygfz5paaQ)\nJon Thomas BJJ\u2026",
+      "notes": "[Obsidian: Half Guard Knee Shield]\nDescription\nExample\n\nPros\n- Example\n- \nCons\n- Example\n- \n\nAttacks\n\nSubmissions:\n- Example\n- \n\nSweeps:\n- Example\n- \n\nEscapes\n- Example\n- \n\nTransition to\n- Example\n- \n\nInternal Links:\nSide Control\nMount\nCoyote Guard\n\nExternal Links:\n**Bernardo Faria BJJ Fanatics[](https://www.youtube.com/channel/UCtXtqlLdZYZm3060qVExXkA) \n\n**Jon Thomas BJJ [](https://www.youtube.com/channel/UCBNsOFfO-TZDIpygfz5paaQ)\nJon Thomas BJJ…",
       "focus": "",
       "source": "bjjgraph+personal+misterrquentin-jiujitsu-notes"
     },
@@ -507,11 +511,11 @@
       "pointValue": null,
       "riskLevel": null,
       "energyCost": null,
-      "proficiency": 1,
-      "confidence": 1,
-      "notes": "Drilled once. No live success. Classic island \u2014 no confident entry or exit yet.\n\n[Obsidian: Leg Drag to Honey Hole]\nDescription\nWarning, you might get called for reaping.\n\nPros & Cons\nPros\n- Example \n\nCons\n- Example\n- \n\nAttacks\n\nSubmissions:\n- Example\n- \n\nSweeps:\n- Example\n- \n\nEscapes\n- Example\n- \n\nTransition to\n- Example\n- \n\nInternal Links:\n[[]]\n\nExternal Links:\n**Bernardo Faria BJJ Fanatics[](https://www.youtube.com/channel/UCtXtqlLdZYZm3060qVExXkA)\n- \n\n**Marcelo Garcia\u2026\n\nDescription\nThis position occurs when you \"drag\" your opponent's left leg to your left hip or vice-versa.\n\nPros & Cons\nPros\n- Example \n\nCons\n- Example\n- \n\nAttacks\n\nSubmissions:\n- Example\n- \n\nSweeps:\n- Example\n- \n\nEscapes\n- Example\n- \n\nTransition to\n- Example\n- \n\nInternal Links:\n[[]]\n\nExternal Links:\n**Bernardo Faria BJJ Fanatics[](https://www.youtube.com/channel/UCtXtqlLdZYZm3060qVExXkA)\n- \n\n**Marcelo Garcia\u2026",
+      "proficiency": 2,
+      "confidence": 2,
+      "notes": "Drilled once. No live success. Classic island — no confident entry or exit yet.\n\n[Obsidian: Leg Drag to Honey Hole]\nDescription\nWarning, you might get called for reaping.\n\nPros & Cons\nPros\n- Example \n\nCons\n- Example\n- \n\nAttacks\n\nSubmissions:\n- Example\n- \n\nSweeps:\n- Example\n- \n\nEscapes\n- Example\n- \n\nTransition to\n- Example\n- \n\nInternal Links:\n[[]]\n\nExternal Links:\n**Bernardo Faria BJJ Fanatics[](https://www.youtube.com/channel/UCtXtqlLdZYZm3060qVExXkA)\n- \n\n**Marcelo Garcia…\n\nDescription\nThis position occurs when you \"drag\" your opponent's left leg to your left hip or vice-versa.\n\nPros & Cons\nPros\n- Example \n\nCons\n- Example\n- \n\nAttacks\n\nSubmissions:\n- Example\n- \n\nSweeps:\n- Example\n- \n\nEscapes\n- Example\n- \n\nTransition to\n- Example\n- \n\nInternal Links:\n[[]]\n\nExternal Links:\n**Bernardo Faria BJJ Fanatics[](https://www.youtube.com/channel/UCtXtqlLdZYZm3060qVExXkA)\n- \n\n**Marcelo Garcia…\n\n[Belt inventory]\nLeg drag / torreando (blue)",
       "focus": "learn one reliable entry from open guard pass",
-      "source": "bjjgraph+personal+misterrquentin-jiujitsu-notes"
+      "source": "bjjgraph+personal+misterrquentin-jiujitsu-notes+personal-belt-inventory"
     },
     {
       "id": "lockdown",
@@ -524,7 +528,7 @@
       "energyCost": null,
       "proficiency": 2,
       "confidence": 2,
-      "notes": "Can hold but creates an island \u2014 few attacks, hard to progress. Often stall.",
+      "notes": "Can hold but creates an island — few attacks, hard to progress. Often stall.",
       "focus": "exit lockdown to dogfight or butterfly",
       "source": "bjjgraph+personal"
     },
@@ -554,9 +558,9 @@
       "energyCost": null,
       "proficiency": 4,
       "confidence": 4,
-      "notes": "Strong positional control. Americana and armbar reliable. Need S-mount path for higher percentage finishes.\n\n[Obsidian: 3 Quarter Mount]\nDescription\nExample\nPros\n- Example\n- \nCons\n- Example\n- \n\nAttacks\n\nSubmissions:\n- Example\n- \n\nSweeps:\n- Example\n- \n\nEscapes\n- Example\n- \n\nTransition to\n- Example\n- \n\nInternal Links:\nMount\n\nExternal Links:\n**Bernardo Faria BJJ Fanatics[](https://www.youtube.com/channel/UCtXtqlLdZYZm3060qVExXkA) \n\n**Jon Thomas BJJ [](https://www.youtube.com/channel/UCBNsOFfO-TZDIpygfz5paaQ)\nJon Thomas BJJ Clips\u2026\n\nDescription\nThe mount occurs when your hips are directly on top of your opponents hips or chest.\n\nPros\n- Example\n- \nCons\n- Example\n- \n\nAttacks\n\nSubmissions:\n- Kimura\n- Triangle\n- Armbar\n- Americana\n- Ezekiel Choke\n- Head & Arm Choke\n- \n\nSweeps:\n- Example\n- \n\nEscapes\n- Example\n- \n\nTransition to\n- S Mount\n- \n\nInternal Links:\n3 Quarter Mount\n\nExternal Links:\n**Bernardo Faria BJJ\u2026",
+      "notes": "Strong positional control. Americana and armbar reliable. Need S-mount path for higher percentage finishes.\n\n[Obsidian: 3 Quarter Mount]\nDescription\nExample\nPros\n- Example\n- \nCons\n- Example\n- \n\nAttacks\n\nSubmissions:\n- Example\n- \n\nSweeps:\n- Example\n- \n\nEscapes\n- Example\n- \n\nTransition to\n- Example\n- \n\nInternal Links:\nMount\n\nExternal Links:\n**Bernardo Faria BJJ Fanatics[](https://www.youtube.com/channel/UCtXtqlLdZYZm3060qVExXkA) \n\n**Jon Thomas BJJ [](https://www.youtube.com/channel/UCBNsOFfO-TZDIpygfz5paaQ)\nJon Thomas BJJ Clips…\n\nDescription\nThe mount occurs when your hips are directly on top of your opponents hips or chest.\n\nPros\n- Example\n- \nCons\n- Example\n- \n\nAttacks\n\nSubmissions:\n- Kimura\n- Triangle\n- Armbar\n- Americana\n- Ezekiel Choke\n- Head & Arm Choke\n- \n\nSweeps:\n- Example\n- \n\nEscapes\n- Example\n- \n\nTransition to\n- S Mount\n- \n\nInternal Links:\n3 Quarter Mount\n\nExternal Links:\n**Bernardo Faria BJJ…\n\n[Belt inventory]\nHip switch from half (black)\ndog fight knee pick (purple)\nDeep half ankle grab (purple)\ndeep Half over under (purple)\nBasic butterfly (blue)\nHalf butterfly over under (purple)\nHip bump (blue)\nKimura trap sweep (purple)\nScissor sweep (blue)\nArm bar (blue)\nWrist lock (purple)",
       "focus": "maintain mount under bridge; S-mount transition",
-      "source": "bjjgraph+personal+misterrquentin-jiujitsu-notes"
+      "source": "bjjgraph+personal+misterrquentin-jiujitsu-notes+personal-belt-inventory"
     },
     {
       "id": "north-south",
@@ -567,11 +571,11 @@
       "pointValue": null,
       "riskLevel": null,
       "energyCost": null,
-      "proficiency": 2,
-      "confidence": 2,
-      "notes": "[Obsidian: North South]\nDescription\nExample\n\nPros\n- Example\n- \nCons\n- Example\n- \n\nAttacks\n\nSubmissions:\n- Example\n- \n\nSweeps:\n- Example\n- \n\nEscapes\n- Example\n- \n\nTransition to\n- Example\n- \n\nInternal Links:\n[[]]\n\nExternal Links:\n**Bernardo Faria BJJ Fanatics[](https://www.youtube.com/channel/UCtXtqlLdZYZm3060qVExXkA)\n- \n\n**Jon Thomas BJJ [](https://www.youtube.com/channel/UCBNsOFfO-TZDIpygfz5paaQ)\nJon Thomas BJJ Clips\u2026",
+      "proficiency": 5,
+      "confidence": 5,
+      "notes": "[Obsidian: North South]\nDescription\nExample\n\nPros\n- Example\n- \nCons\n- Example\n- \n\nAttacks\n\nSubmissions:\n- Example\n- \n\nSweeps:\n- Example\n- \n\nEscapes\n- Example\n- \n\nTransition to\n- Example\n- \n\nInternal Links:\n[[]]\n\nExternal Links:\n**Bernardo Faria BJJ Fanatics[](https://www.youtube.com/channel/UCtXtqlLdZYZm3060qVExXkA)\n- \n\n**Jon Thomas BJJ [](https://www.youtube.com/channel/UCBNsOFfO-TZDIpygfz5paaQ)\nJon Thomas BJJ Clips…\n\n[Belt inventory]\nnorth south (black)",
       "focus": "",
-      "source": "bjjgraph+personal+misterrquentin-jiujitsu-notes"
+      "source": "bjjgraph+personal+misterrquentin-jiujitsu-notes+personal-belt-inventory"
     },
     {
       "id": "omoplata-control",
@@ -584,7 +588,7 @@
       "energyCost": null,
       "proficiency": 2,
       "confidence": 2,
-      "notes": "[Obsidian: Omoplata]\nDescription\nExample\n\nPros\n- Example\n- \nCons\n- Example\n- \n\nAttacks\n\nSubmissions:\n- Example\n- \n\nSweeps:\n- Example\n- \n\nEscapes\n- Example\n- \n\nTransition to\n- Example\n- \n\nInternal Links:\n[[]]\n\nExternal Links:\n**Bernardo Faria BJJ Fanatics[](https://www.youtube.com/channel/UCtXtqlLdZYZm3060qVExXkA)\n- \n\n**Jon Thomas BJJ [](https://www.youtube.com/channel/UCBNsOFfO-TZDIpygfz5paaQ)\nJon Thomas BJJ Clips\u2026",
+      "notes": "[Obsidian: Omoplata]\nDescription\nExample\n\nPros\n- Example\n- \nCons\n- Example\n- \n\nAttacks\n\nSubmissions:\n- Example\n- \n\nSweeps:\n- Example\n- \n\nEscapes\n- Example\n- \n\nTransition to\n- Example\n- \n\nInternal Links:\n[[]]\n\nExternal Links:\n**Bernardo Faria BJJ Fanatics[](https://www.youtube.com/channel/UCtXtqlLdZYZm3060qVExXkA)\n- \n\n**Jon Thomas BJJ [](https://www.youtube.com/channel/UCBNsOFfO-TZDIpygfz5paaQ)\nJon Thomas BJJ Clips…",
       "focus": "",
       "source": "bjjgraph+personal+misterrquentin-jiujitsu-notes"
     },
@@ -599,9 +603,9 @@
       "energyCost": null,
       "proficiency": 3,
       "confidence": 3,
-      "notes": "Comfortable with collar-sleeve frames. Struggle when opponent stands and grips both ankles.\n\n[Obsidian: Open Guard]",
+      "notes": "Comfortable with collar-sleeve frames. Struggle when opponent stands and grips both ankles.\n\n[Obsidian: Open Guard]\n\n[Belt inventory]\nover under (purple)\nKnee cut / baseball slide (brown)\nLeg drag / torreando (blue)\ndouble over smash (brown)\ndiaper change (purple)",
       "focus": "recover closed or enter DLR under pressure",
-      "source": "bjjgraph+personal+misterrquentin-jiujitsu-notes"
+      "source": "bjjgraph+personal+misterrquentin-jiujitsu-notes+personal-belt-inventory"
     },
     {
       "id": "rubber-guard",
@@ -614,7 +618,7 @@
       "energyCost": null,
       "proficiency": 2,
       "confidence": 2,
-      "notes": "[Obsidian: Rubber Guard]\nDescription\nExample\n\nPros\n- Example\n- \nCons\n- Example\n- \n\nAttacks\n\nSubmissions:\n- Example\n- \n\nSweeps:\n- Example\n- \n\nEscapes\n- Example\n- \n\nTransition to\n- Example\n- \n\nInternal Links:\nClosed Guard\nHalf Guard Knee Shield\n\nExternal Links:\n**Bernardo Faria BJJ Fanatics[](https://www.youtube.com/channel/UCtXtqlLdZYZm3060qVExXkA)\n- \n\n**Jon Thomas BJJ [](https://www.youtube.com/channel/UCBNsOFfO-TZDIpygfz5paaQ)\nJon Thomas\u2026",
+      "notes": "[Obsidian: Rubber Guard]\nDescription\nExample\n\nPros\n- Example\n- \nCons\n- Example\n- \n\nAttacks\n\nSubmissions:\n- Example\n- \n\nSweeps:\n- Example\n- \n\nEscapes\n- Example\n- \n\nTransition to\n- Example\n- \n\nInternal Links:\nClosed Guard\nHalf Guard Knee Shield\n\nExternal Links:\n**Bernardo Faria BJJ Fanatics[](https://www.youtube.com/channel/UCtXtqlLdZYZm3060qVExXkA)\n- \n\n**Jon Thomas BJJ [](https://www.youtube.com/channel/UCBNsOFfO-TZDIpygfz5paaQ)\nJon Thomas…",
       "focus": "",
       "source": "bjjgraph+personal+misterrquentin-jiujitsu-notes"
     },
@@ -629,7 +633,7 @@
       "energyCost": null,
       "proficiency": 2,
       "confidence": 2,
-      "notes": "[Obsidian: S Mount]\nDescription\n\n(Also called technical mount, knelling mount or modified mount)\n\nPros\n- Example\n- \nCons\n- Example\n- \n\nAttacks\n\nSubmissions:\n- Example\n- \n\nSweeps:\n- Example\n- \n\nEscapes\n- Example\n- \n\nTransition to\n- Example\n- \n\nInternal Links:\nMount\nBack Control\nArmbar\nBow & Arrow\n\nExternal Links:\n**Bernardo Faria BJJ Fanatics[](https://www.youtube.com/channel/UCtXtqlLdZYZm3060qVExXkA) \n\n**Jon Thomas BJJ\u2026",
+      "notes": "[Obsidian: S Mount]\nDescription\n\n(Also called technical mount, knelling mount or modified mount)\n\nPros\n- Example\n- \nCons\n- Example\n- \n\nAttacks\n\nSubmissions:\n- Example\n- \n\nSweeps:\n- Example\n- \n\nEscapes\n- Example\n- \n\nTransition to\n- Example\n- \n\nInternal Links:\nMount\nBack Control\nArmbar\nBow & Arrow\n\nExternal Links:\n**Bernardo Faria BJJ Fanatics[](https://www.youtube.com/channel/UCtXtqlLdZYZm3060qVExXkA) \n\n**Jon Thomas BJJ…",
       "focus": "",
       "source": "bjjgraph+personal+misterrquentin-jiujitsu-notes"
     },
@@ -644,9 +648,9 @@
       "energyCost": null,
       "proficiency": 4,
       "confidence": 3,
-      "notes": "Good pressure and north-south transitions. Sometimes stall without a clear attack chain.\n\n[Obsidian: Side Control]\nDescription\nExample\n\nTop Player Moves\n\nSubmissions:\n- Example\n- \n\nSweeps:\n- Example\n- \n\n Passing\n- Example\n- \n\nBottom Player Moves\n\nSubmissions:\n- Example\n- \n\nSweeps:\n- Example\n- \n\n Escapes\n- Example\n- \n\nExternal Links:",
+      "notes": "Good pressure and north-south transitions. Sometimes stall without a clear attack chain.\n\n[Obsidian: Side Control]\nDescription\nExample\n\nTop Player Moves\n\nSubmissions:\n- Example\n- \n\nSweeps:\n- Example\n- \n\n Passing\n- Example\n- \n\nBottom Player Moves\n\nSubmissions:\n- Example\n- \n\nSweeps:\n- Example\n- \n\n Escapes\n- Example\n- \n\nExternal Links:\n\n[Belt inventory]\nfireman’s (brown)\nJohn smith single (blue)\nhigh crotch (blue)\nDouble (blue)\nover under (purple)\nKnee cut / baseball slide (brown)\nHip switch from half (black)\nLeg drag / torreando (blue)\ndouble over smash (brown)\ndiaper change (purple)\ndog fight knee pick (purple)\nDeep half ankle grab (purple)\ndeep Half over under (purple)\nBasic butterfly (blue)\nHalf butterfly over under (purple)\nKimura trap sweep (purple)\nnorth south (black)\nKimura (brown)\nWrist lock (purple)",
       "focus": "kimura / mount / knee-on-belly decision tree",
-      "source": "bjjgraph+personal+misterrquentin-jiujitsu-notes"
+      "source": "bjjgraph+personal+misterrquentin-jiujitsu-notes+personal-belt-inventory"
     },
     {
       "id": "single-leg-x-guard",
@@ -657,11 +661,11 @@
       "pointValue": null,
       "riskLevel": null,
       "energyCost": null,
-      "proficiency": 2,
-      "confidence": 2,
-      "notes": "[Obsidian: Ashi Garami - Single Leg X]\nDescription\n\nTop Player Moves\n\nSubmissions:\n- \n\nSweeps:\n- \n\n Passing\n- \n\nBottom Player Moves\n\nSubmissions:\n- \n\nSweeps:\n- Basic Ashi Sweep\n\n Escapes\n- \n\nInternal Links:\nAshi Garami - Single Leg X\nX Guard\nScissor X-Guard\nReverse X Guard\n\nExternal Links:",
+      "proficiency": 3,
+      "confidence": 3,
+      "notes": "[Obsidian: Ashi Garami - Single Leg X]\nDescription\n\nTop Player Moves\n\nSubmissions:\n- \n\nSweeps:\n- \n\n Passing\n- \n\nBottom Player Moves\n\nSubmissions:\n- \n\nSweeps:\n- Basic Ashi Sweep\n\n Escapes\n- \n\nInternal Links:\nAshi Garami - Single Leg X\nX Guard\nScissor X-Guard\nReverse X Guard\n\nExternal Links:\n\n[Belt inventory]\nStraight ankle (purple)\nToe hold (purple)",
       "focus": "",
-      "source": "bjjgraph+personal+misterrquentin-jiujitsu-notes"
+      "source": "bjjgraph+personal+misterrquentin-jiujitsu-notes+personal-belt-inventory"
     },
     {
       "id": "spider-guard",
@@ -674,7 +678,7 @@
       "energyCost": null,
       "proficiency": 2,
       "confidence": 2,
-      "notes": "[Obsidian: Spider Guard]\nDescription\nExample\n\nPros\n- Example\n- \nCons\n- Example\n- \n\nAttacks\n\nSubmissions:\n- Example\n- \n\nSweeps:\n- Example\n- \n\nEscapes\n- Example\n- \n\nTransition to\n- Example\n- \n\nInternal Links:\n[[]]\n\nExternal Links:\n**Bernardo Faria BJJ Fanatics[](https://www.youtube.com/channel/UCtXtqlLdZYZm3060qVExXkA)\n- \n\n**Jon Thomas BJJ [](https://www.youtube.com/channel/UCBNsOFfO-TZDIpygfz5paaQ)\nJon Thomas BJJ Clips\u2026",
+      "notes": "[Obsidian: Spider Guard]\nDescription\nExample\n\nPros\n- Example\n- \nCons\n- Example\n- \n\nAttacks\n\nSubmissions:\n- Example\n- \n\nSweeps:\n- Example\n- \n\nEscapes\n- Example\n- \n\nTransition to\n- Example\n- \n\nInternal Links:\n[[]]\n\nExternal Links:\n**Bernardo Faria BJJ Fanatics[](https://www.youtube.com/channel/UCtXtqlLdZYZm3060qVExXkA)\n- \n\n**Jon Thomas BJJ [](https://www.youtube.com/channel/UCBNsOFfO-TZDIpygfz5paaQ)\nJon Thomas BJJ Clips…",
       "focus": "",
       "source": "bjjgraph+personal+misterrquentin-jiujitsu-notes"
     },
@@ -687,11 +691,11 @@
       "pointValue": null,
       "riskLevel": null,
       "energyCost": null,
-      "proficiency": 2,
-      "confidence": 2,
-      "notes": "Prefer pulling guard. Double leg timing improving but clinch entries are reactive.\n\n[Obsidian: Collar Sleeve - Standing]\nDescription\nExample\n\nPros\n- Example\n- \nCons\n- Example\n- \n\nAttacks\n\nSubmissions:\n- Example\n- \n\nSweeps:\n- Example\n- \n\nEscapes\n- Example\n- \n\nTransition to\n- Example\n- \n\nInternal Links:\n[[]]\n\nExternal Links:\n**Bernardo Faria BJJ Fanatics[](https://www.youtube.com/channel/UCtXtqlLdZYZm3060qVExXkA)\n- \n\n**Jon Thomas BJJ [](https://www.youtube.com/channel/UCBNsOFfO-TZDIpygfz5paaQ)\nJon Thomas BJJ Clips\u2026",
+      "proficiency": 3,
+      "confidence": 3,
+      "notes": "Prefer pulling guard. Double leg timing improving but clinch entries are reactive.\n\n[Obsidian: Collar Sleeve - Standing]\nDescription\nExample\n\nPros\n- Example\n- \nCons\n- Example\n- \n\nAttacks\n\nSubmissions:\n- Example\n- \n\nSweeps:\n- Example\n- \n\nEscapes\n- Example\n- \n\nTransition to\n- Example\n- \n\nInternal Links:\n[[]]\n\nExternal Links:\n**Bernardo Faria BJJ Fanatics[](https://www.youtube.com/channel/UCtXtqlLdZYZm3060qVExXkA)\n- \n\n**Jon Thomas BJJ [](https://www.youtube.com/channel/UCBNsOFfO-TZDIpygfz5paaQ)\nJon Thomas BJJ Clips…\n\n[Belt inventory]\nfireman’s (brown)\nJohn smith single (blue)\nhigh crotch (blue)\nDouble (blue)\nfront headlock (black)\nSnap down (purple)\nRussian tie (purple)",
       "focus": "clinch entries and guard pull timing",
-      "source": "bjjgraph+personal+misterrquentin-jiujitsu-notes"
+      "source": "bjjgraph+personal+misterrquentin-jiujitsu-notes+personal-belt-inventory"
     },
     {
       "id": "technical-mount",
@@ -719,7 +723,7 @@
       "energyCost": null,
       "proficiency": 3,
       "confidence": 3,
-      "notes": "Closed guard triangle is go-to. Angle adjustment still inconsistent against strong posture.\n\n[Obsidian: Triangle from Closed Guard]\nDescription\nExample\n\nPros & Cons\nPros\n- Example \n\nCons\n- Example\n- \n\nAttacks\n\nSubmissions:\n- Example\n- \n\nSweeps:\n- Example\n- \n\nEscapes\n- Example\n- \n\nTransition to\n- Example\n- \n\nInternal Links:\n[[]]\n\nExternal Links:\n**Bernardo Faria BJJ Fanatics[](https://www.youtube.com/channel/UCtXtqlLdZYZm3060qVExXkA)\n- \n\n**Marcelo Garcia Jiu-Jitsu[](https://www.youtube.com/channel/UCpWiUqPJ-6-9n0Zkes2Ik0g)\n- \n\n**Jon Thomas BJJ\u2026\n\nDescription\nExample\n\nPros & Cons\nPros\n- Example \n\nCons\n- Example\n- \n\nAttacks\n\nSubmissions:\n- Example\n- \n\nSweeps:\n- Example\n- \n\nEscapes\n- Example\n- \n\nTransition to\n- Triangle\n\nInternal Links:\n[[]]\n\nExternal Links:\n**Bernardo Faria BJJ Fanatics[](https://www.youtube.com/channel/UCtXtqlLdZYZm3060qVExXkA)\n- \n\n**Jon Thomas BJJ [](https://www.youtube.com/channel/UCBNsOFfO-TZDIpygfz5paaQ)\nJon Thomas BJJ Clips\u2026\n\nDescription\nA triangle choke, or sankaku-jime (\u4e09\u89d2\u7d5e) in judo, is a type of figure-four chokehold that encircles the opponent's neck and one arm with the legs in a configuration similar to the shape of a triangle. Applying pressure using both legs and the opponent's own shoulder, the technique is a type of lateral vascular restraint that constricts the blood flow from the carotid arteries to the brain, potentially\u2026",
+      "notes": "Closed guard triangle is go-to. Angle adjustment still inconsistent against strong posture.\n\n[Obsidian: Triangle from Closed Guard]\nDescription\nExample\n\nPros & Cons\nPros\n- Example \n\nCons\n- Example\n- \n\nAttacks\n\nSubmissions:\n- Example\n- \n\nSweeps:\n- Example\n- \n\nEscapes\n- Example\n- \n\nTransition to\n- Example\n- \n\nInternal Links:\n[[]]\n\nExternal Links:\n**Bernardo Faria BJJ Fanatics[](https://www.youtube.com/channel/UCtXtqlLdZYZm3060qVExXkA)\n- \n\n**Marcelo Garcia Jiu-Jitsu[](https://www.youtube.com/channel/UCpWiUqPJ-6-9n0Zkes2Ik0g)\n- \n\n**Jon Thomas BJJ…\n\nDescription\nExample\n\nPros & Cons\nPros\n- Example \n\nCons\n- Example\n- \n\nAttacks\n\nSubmissions:\n- Example\n- \n\nSweeps:\n- Example\n- \n\nEscapes\n- Example\n- \n\nTransition to\n- Triangle\n\nInternal Links:\n[[]]\n\nExternal Links:\n**Bernardo Faria BJJ Fanatics[](https://www.youtube.com/channel/UCtXtqlLdZYZm3060qVExXkA)\n- \n\n**Jon Thomas BJJ [](https://www.youtube.com/channel/UCBNsOFfO-TZDIpygfz5paaQ)\nJon Thomas BJJ Clips…\n\nDescription\nA triangle choke, or sankaku-jime (三角絞) in judo, is a type of figure-four chokehold that encircles the opponent's neck and one arm with the legs in a configuration similar to the shape of a triangle. Applying pressure using both legs and the opponent's own shoulder, the technique is a type of lateral vascular restraint that constricts the blood flow from the carotid arteries to the brain, potentially…",
       "focus": "Make sure your leg is as flush with the neck as possible. (there are different adjustments you can do to tighten your leg up if its loose)",
       "source": "bjjgraph+personal+misterrquentin-jiujitsu-notes"
     },
@@ -734,7 +738,7 @@
       "energyCost": null,
       "proficiency": 2,
       "confidence": 2,
-      "notes": "[Obsidian: Truck]\nDescription\nExample\n\nPros\n- Example\n- \nCons\n- Example\n- \n\nAttacks\n\nSubmissions:\n- Example\n- \n\nSweeps:\n- Example\n- \n\nEscapes\n- Example\n- \n\nTransition to\n- Example\n- \n\nInternal Links:\n[[]]\n\nExternal Links:\n**Bernardo Faria BJJ Fanatics[](https://www.youtube.com/channel/UCtXtqlLdZYZm3060qVExXkA)\n- \n\n**Jon Thomas BJJ [](https://www.youtube.com/channel/UCBNsOFfO-TZDIpygfz5paaQ)\nJon Thomas BJJ Clips\u2026",
+      "notes": "[Obsidian: Truck]\nDescription\nExample\n\nPros\n- Example\n- \nCons\n- Example\n- \n\nAttacks\n\nSubmissions:\n- Example\n- \n\nSweeps:\n- Example\n- \n\nEscapes\n- Example\n- \n\nTransition to\n- Example\n- \n\nInternal Links:\n[[]]\n\nExternal Links:\n**Bernardo Faria BJJ Fanatics[](https://www.youtube.com/channel/UCtXtqlLdZYZm3060qVExXkA)\n- \n\n**Jon Thomas BJJ [](https://www.youtube.com/channel/UCBNsOFfO-TZDIpygfz5paaQ)\nJon Thomas BJJ Clips…",
       "focus": "",
       "source": "bjjgraph+personal+misterrquentin-jiujitsu-notes"
     },
@@ -749,7 +753,7 @@
       "energyCost": null,
       "proficiency": 2,
       "confidence": 1,
-      "notes": "Defensive island \u2014 get stuck here with few reliable outs. Opponent takes back easily.",
+      "notes": "Defensive island — get stuck here with few reliable outs. Opponent takes back easily.",
       "focus": "granby / sit-out / reverse engineer to guard",
       "source": "bjjgraph+personal"
     },
@@ -762,11 +766,11 @@
       "pointValue": null,
       "riskLevel": null,
       "energyCost": null,
-      "proficiency": 2,
-      "confidence": 1,
-      "notes": "Technical understanding from watching instructionals; live entries almost never happen.\n\n[Obsidian: Reverse X Guard]\nDescription\nExample\n\nPros\n- Example\n- \nCons\n- Example\n- \n\nAttacks\n\nSubmissions:\n- Example\n- \n\nSweeps:\n- Example\n- \n\nEscapes\n- Example\n- \n\nTransition to\n- Example\n- \n\nInternal Links:\n[[]]\n\nExternal Links:\n**Bernardo Faria BJJ Fanatics[](https://www.youtube.com/channel/UCtXtqlLdZYZm3060qVExXkA)\n- \n\n**Jon Thomas BJJ [](https://www.youtube.com/channel/UCBNsOFfO-TZDIpygfz5paaQ)\nJon Thomas BJJ Clips\u2026\n\nDescription\nExample\n\nPros\n- Example\n- \nCons\n- Example\n- \n\nAttacks\n\nSubmissions:\n- Example\n- \n\nSweeps:\n- Example\n- \n\nEscapes\n- Example\n- \n\nTransition to\n- Example\n- \n\nInternal Links:\n[[]]\n\nExternal Links:\n**Bernardo Faria BJJ Fanatics[](https://www.youtube.com/channel/UCtXtqlLdZYZm3060qVExXkA)\n- \n\n**Jon Thomas BJJ [](https://www.youtube.com/channel/UCBNsOFfO-TZDIpygfz5paaQ)\nJon Thomas BJJ Clips\u2026\n\nDescription\nExample\n\nKey Details\n- With your feet, apply force in opposite directions, pinching your opponents leg. You'll be able to apply more force if you flare out your knees, if your knees are close together, it will make things much more difficult.\n- Do the same with your shoulder and your head, pinching your opponents ankle\n- Wrap your fingers around your opponent's kneecap and pull it towards your head.\n-\u2026",
+      "proficiency": 3,
+      "confidence": 3,
+      "notes": "Technical understanding from watching instructionals; live entries almost never happen.\n\n[Obsidian: Reverse X Guard]\nDescription\nExample\n\nPros\n- Example\n- \nCons\n- Example\n- \n\nAttacks\n\nSubmissions:\n- Example\n- \n\nSweeps:\n- Example\n- \n\nEscapes\n- Example\n- \n\nTransition to\n- Example\n- \n\nInternal Links:\n[[]]\n\nExternal Links:\n**Bernardo Faria BJJ Fanatics[](https://www.youtube.com/channel/UCtXtqlLdZYZm3060qVExXkA)\n- \n\n**Jon Thomas BJJ [](https://www.youtube.com/channel/UCBNsOFfO-TZDIpygfz5paaQ)\nJon Thomas BJJ Clips…\n\nDescription\nExample\n\nPros\n- Example\n- \nCons\n- Example\n- \n\nAttacks\n\nSubmissions:\n- Example\n- \n\nSweeps:\n- Example\n- \n\nEscapes\n- Example\n- \n\nTransition to\n- Example\n- \n\nInternal Links:\n[[]]\n\nExternal Links:\n**Bernardo Faria BJJ Fanatics[](https://www.youtube.com/channel/UCtXtqlLdZYZm3060qVExXkA)\n- \n\n**Jon Thomas BJJ [](https://www.youtube.com/channel/UCBNsOFfO-TZDIpygfz5paaQ)\nJon Thomas BJJ Clips…\n\nDescription\nExample\n\nKey Details\n- With your feet, apply force in opposite directions, pinching your opponents leg. You'll be able to apply more force if you flare out your knees, if your knees are close together, it will make things much more difficult.\n- Do the same with your shoulder and your head, pinching your opponents ankle\n- Wrap your fingers around your opponent's kneecap and pull it towards your head.\n-…\n\n[Belt inventory]\nStraight ankle (purple)",
       "focus": "With your feet, apply force in opposite directions, pinching your opponents leg. You'll be able to apply more force if you flare out your knees, if your knees are close together, it will make things much more difficult.",
-      "source": "bjjgraph+personal+misterrquentin-jiujitsu-notes"
+      "source": "bjjgraph+personal+misterrquentin-jiujitsu-notes+personal-belt-inventory"
     },
     {
       "id": "z-guard",
@@ -779,7 +783,7 @@
       "energyCost": null,
       "proficiency": 2,
       "confidence": 2,
-      "notes": "[Obsidian: Z Guard]\nDescription\nExample\n\nPros\n- Example\n- \nCons\n- Example\n- \n\nAttacks\n\nSubmissions:\n- Example\n- \n\nSweeps:\n- Example\n- \n\nEscapes\n- Example\n- \n\nTransition to\n- Example\n- \n\nInternal Links:\n[[]]\n\nExternal Links:\n**Bernardo Faria BJJ Fanatics[](https://www.youtube.com/channel/UCtXtqlLdZYZm3060qVExXkA)\n- \n\n**Jon Thomas BJJ [](https://www.youtube.com/channel/UCBNsOFfO-TZDIpygfz5paaQ)\nJon Thomas BJJ Clips\u2026",
+      "notes": "[Obsidian: Z Guard]\nDescription\nExample\n\nPros\n- Example\n- \nCons\n- Example\n- \n\nAttacks\n\nSubmissions:\n- Example\n- \n\nSweeps:\n- Example\n- \n\nEscapes\n- Example\n- \n\nTransition to\n- Example\n- \n\nInternal Links:\n[[]]\n\nExternal Links:\n**Bernardo Faria BJJ Fanatics[](https://www.youtube.com/channel/UCtXtqlLdZYZm3060qVExXkA)\n- \n\n**Jon Thomas BJJ [](https://www.youtube.com/channel/UCBNsOFfO-TZDIpygfz5paaQ)\nJon Thomas BJJ Clips…",
       "focus": "",
       "source": "bjjgraph+personal+misterrquentin-jiujitsu-notes"
     }
@@ -4594,7 +4598,7 @@
     },
     {
       "id": "link-s-mount-mount-s-mount",
-      "name": "Link \u2192 S Mount",
+      "name": "Link → S Mount",
       "from": "mount",
       "to": "s-mount",
       "successRate": null,
@@ -4612,7 +4616,7 @@
     },
     {
       "id": "link-knee-on-belly-50-50-guard-knee-on-belly",
-      "name": "Link \u2192 Knee on Belly",
+      "name": "Link → Knee on Belly",
       "from": "50-50-guard",
       "to": "knee-on-belly",
       "successRate": null,
@@ -4621,7 +4625,7 @@
     },
     {
       "id": "link-half-guard-knee-shield-closed-guard-knee-shield-half-guard",
-      "name": "Link \u2192 Half Guard Knee Shield",
+      "name": "Link → Half Guard Knee Shield",
       "from": "closed-guard",
       "to": "knee-shield-half-guard",
       "successRate": null,
@@ -4630,7 +4634,7 @@
     },
     {
       "id": "link-leg-hook-guard-closed-guard-k-guard",
-      "name": "Link \u2192 Leg Hook Guard",
+      "name": "Link → Leg Hook Guard",
       "from": "closed-guard",
       "to": "k-guard",
       "successRate": null,
@@ -4639,7 +4643,7 @@
     },
     {
       "id": "link-rubber-guard-closed-guard-rubber-guard",
-      "name": "Link \u2192 Rubber Guard",
+      "name": "Link → Rubber Guard",
       "from": "closed-guard",
       "to": "rubber-guard",
       "successRate": null,
@@ -4684,7 +4688,7 @@
     },
     {
       "id": "link-x-guard-single-leg-x-guard-x-guard",
-      "name": "Link \u2192 X Guard",
+      "name": "Link → X Guard",
       "from": "single-leg-x-guard",
       "to": "x-guard",
       "successRate": null,
@@ -4693,7 +4697,7 @@
     },
     {
       "id": "link-scissor-x-guard-single-leg-x-guard-x-guard",
-      "name": "Link \u2192 Scissor X-Guard",
+      "name": "Link → Scissor X-Guard",
       "from": "single-leg-x-guard",
       "to": "x-guard",
       "successRate": null,
@@ -4702,7 +4706,7 @@
     },
     {
       "id": "link-reverse-x-guard-single-leg-x-guard-x-guard",
-      "name": "Link \u2192 Reverse X Guard",
+      "name": "Link → Reverse X Guard",
       "from": "single-leg-x-guard",
       "to": "x-guard",
       "successRate": null,
@@ -4711,7 +4715,7 @@
     },
     {
       "id": "link-mount-back-control-mount",
-      "name": "Link \u2192 Mount",
+      "name": "Link → Mount",
       "from": "back-control",
       "to": "mount",
       "successRate": null,
@@ -4720,7 +4724,7 @@
     },
     {
       "id": "link-side-control-back-control-side-control",
-      "name": "Link \u2192 Side Control",
+      "name": "Link → Side Control",
       "from": "back-control",
       "to": "side-control",
       "successRate": null,
@@ -4729,7 +4733,7 @@
     },
     {
       "id": "link-armbar-from-tripod-sweep-de-la-riva-guard-armbar-control",
-      "name": "Link \u2192 Armbar from Tripod Sweep",
+      "name": "Link → Armbar from Tripod Sweep",
       "from": "de-la-riva-guard",
       "to": "armbar-control",
       "successRate": null,
@@ -4738,7 +4742,7 @@
     },
     {
       "id": "link-collar-sleeve-standing-de-la-riva-guard-standing-position",
-      "name": "Link \u2192 Collar Sleeve - Standing",
+      "name": "Link → Collar Sleeve - Standing",
       "from": "de-la-riva-guard",
       "to": "standing-position",
       "successRate": null,
@@ -4756,7 +4760,7 @@
     },
     {
       "id": "link-side-control-knee-shield-half-guard-side-control",
-      "name": "Link \u2192 Side Control",
+      "name": "Link → Side Control",
       "from": "knee-shield-half-guard",
       "to": "side-control",
       "successRate": null,
@@ -4765,7 +4769,7 @@
     },
     {
       "id": "link-mount-knee-shield-half-guard-mount",
-      "name": "Link \u2192 Mount",
+      "name": "Link → Mount",
       "from": "knee-shield-half-guard",
       "to": "mount",
       "successRate": null,
@@ -4774,7 +4778,7 @@
     },
     {
       "id": "link-coyote-guard-knee-shield-half-guard-closed-guard",
-      "name": "Link \u2192 Coyote Guard",
+      "name": "Link → Coyote Guard",
       "from": "knee-shield-half-guard",
       "to": "closed-guard",
       "successRate": null,
@@ -4783,7 +4787,7 @@
     },
     {
       "id": "link-mount-knee-on-belly-mount",
-      "name": "Link \u2192 Mount",
+      "name": "Link → Mount",
       "from": "knee-on-belly",
       "to": "mount",
       "successRate": null,
@@ -4792,7 +4796,7 @@
     },
     {
       "id": "link-side-control-knee-on-belly-side-control",
-      "name": "Link \u2192 Side Control",
+      "name": "Link → Side Control",
       "from": "knee-on-belly",
       "to": "side-control",
       "successRate": null,
@@ -4801,7 +4805,7 @@
     },
     {
       "id": "link-north-south-knee-on-belly-north-south",
-      "name": "Link \u2192 North South",
+      "name": "Link → North South",
       "from": "knee-on-belly",
       "to": "north-south",
       "successRate": null,
@@ -4810,7 +4814,7 @@
     },
     {
       "id": "link-half-guard-knee-shield-knee-on-belly-knee-shield-half-guard",
-      "name": "Link \u2192 Half Guard Knee Shield",
+      "name": "Link → Half Guard Knee Shield",
       "from": "knee-on-belly",
       "to": "knee-shield-half-guard",
       "successRate": null,
@@ -4819,7 +4823,7 @@
     },
     {
       "id": "link-half-guard-chest-to-chest-knee-on-belly-half-guard",
-      "name": "Link \u2192 Half Guard Chest to Chest",
+      "name": "Link → Half Guard Chest to Chest",
       "from": "knee-on-belly",
       "to": "half-guard",
       "successRate": null,
@@ -4828,7 +4832,7 @@
     },
     {
       "id": "link-armbar-from-kob-pushing-knee-knee-on-belly-armbar-control",
-      "name": "Link \u2192 Armbar from KOB pushing knee",
+      "name": "Link → Armbar from KOB pushing knee",
       "from": "knee-on-belly",
       "to": "armbar-control",
       "successRate": null,
@@ -4891,7 +4895,7 @@
     },
     {
       "id": "link-triangle-armbar-control-triangle-control",
-      "name": "Link \u2192 Triangle",
+      "name": "Link → Triangle",
       "from": "armbar-control",
       "to": "triangle-control",
       "successRate": null,
@@ -4900,7 +4904,7 @@
     },
     {
       "id": "link-mount-k-guard-mount",
-      "name": "Link \u2192 Mount",
+      "name": "Link → Mount",
       "from": "k-guard",
       "to": "mount",
       "successRate": null,
@@ -4909,7 +4913,7 @@
     },
     {
       "id": "link-closed-guard-rubber-guard-closed-guard",
-      "name": "Link \u2192 Closed Guard",
+      "name": "Link → Closed Guard",
       "from": "rubber-guard",
       "to": "closed-guard",
       "successRate": null,
@@ -4918,7 +4922,7 @@
     },
     {
       "id": "link-half-guard-knee-shield-rubber-guard-knee-shield-half-guard",
-      "name": "Link \u2192 Half Guard Knee Shield",
+      "name": "Link → Half Guard Knee Shield",
       "from": "rubber-guard",
       "to": "knee-shield-half-guard",
       "successRate": null,
@@ -4927,7 +4931,7 @@
     },
     {
       "id": "link-mount-s-mount-mount",
-      "name": "Link \u2192 Mount",
+      "name": "Link → Mount",
       "from": "s-mount",
       "to": "mount",
       "successRate": null,
@@ -4936,7 +4940,7 @@
     },
     {
       "id": "link-back-control-s-mount-back-control",
-      "name": "Link \u2192 Back Control",
+      "name": "Link → Back Control",
       "from": "s-mount",
       "to": "back-control",
       "successRate": null,
@@ -4945,7 +4949,7 @@
     },
     {
       "id": "link-armbar-s-mount-armbar-control",
-      "name": "Link \u2192 Armbar",
+      "name": "Link → Armbar",
       "from": "s-mount",
       "to": "armbar-control",
       "successRate": null,
@@ -4954,7 +4958,7 @@
     },
     {
       "id": "link-armbar-triangle-control-armbar-control",
-      "name": "Link \u2192 Armbar",
+      "name": "Link → Armbar",
       "from": "triangle-control",
       "to": "armbar-control",
       "successRate": null,
@@ -4963,7 +4967,7 @@
     },
     {
       "id": "link-closed-guard-triangle-control-closed-guard",
-      "name": "Link \u2192 Closed Guard",
+      "name": "Link → Closed Guard",
       "from": "triangle-control",
       "to": "closed-guard",
       "successRate": null,
@@ -4972,7 +4976,7 @@
     },
     {
       "id": "link-collar-sleeve-standing-triangle-control-standing-position",
-      "name": "Link \u2192 Collar Sleeve - Standing",
+      "name": "Link → Collar Sleeve - Standing",
       "from": "triangle-control",
       "to": "standing-position",
       "successRate": null,
@@ -4981,7 +4985,7 @@
     },
     {
       "id": "link-s-mount-triangle-control-s-mount",
-      "name": "Link \u2192 S Mount",
+      "name": "Link → S Mount",
       "from": "triangle-control",
       "to": "s-mount",
       "successRate": null,
@@ -4990,7 +4994,7 @@
     },
     {
       "id": "link-mount-triangle-control-mount",
-      "name": "Link \u2192 Mount",
+      "name": "Link → Mount",
       "from": "triangle-control",
       "to": "mount",
       "successRate": null,
@@ -4999,7 +5003,7 @@
     },
     {
       "id": "link-spider-guard-triangle-control-spider-guard",
-      "name": "Link \u2192 Spider Guard",
+      "name": "Link → Spider Guard",
       "from": "triangle-control",
       "to": "spider-guard",
       "successRate": null,
@@ -5008,7 +5012,7 @@
     },
     {
       "id": "link-omoplata-triangle-control-omoplata-control",
-      "name": "Link \u2192 Omoplata",
+      "name": "Link → Omoplata",
       "from": "triangle-control",
       "to": "omoplata-control",
       "successRate": null,
@@ -5023,6 +5027,483 @@
       "successRate": null,
       "fromRole": null,
       "source": "misterrquentin-jiujitsu-notes"
+    },
+    {
+      "id": "fireman-s-standing-position-side-control",
+      "name": "fireman’s",
+      "from": "standing-position",
+      "to": "side-control",
+      "successRate": null,
+      "fromRole": null,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "fireman-s-clinch-side-control",
+      "name": "fireman’s",
+      "from": "clinch",
+      "to": "side-control",
+      "successRate": null,
+      "fromRole": null,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "john-smith-single-standing-position-side-control",
+      "name": "John smith single",
+      "from": "standing-position",
+      "to": "side-control",
+      "successRate": null,
+      "fromRole": null,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "john-smith-single-standing-position-half-guard",
+      "name": "John smith single",
+      "from": "standing-position",
+      "to": "half-guard",
+      "successRate": null,
+      "fromRole": null,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "high-crotch-standing-position-side-control",
+      "name": "high crotch",
+      "from": "standing-position",
+      "to": "side-control",
+      "successRate": null,
+      "fromRole": null,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "double-standing-position-side-control",
+      "name": "Double",
+      "from": "standing-position",
+      "to": "side-control",
+      "successRate": null,
+      "fromRole": null,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "front-headlock-standing-position-front-headlock",
+      "name": "front headlock",
+      "from": "standing-position",
+      "to": "front-headlock",
+      "successRate": null,
+      "fromRole": null,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "front-headlock-clinch-front-headlock",
+      "name": "front headlock",
+      "from": "clinch",
+      "to": "front-headlock",
+      "successRate": null,
+      "fromRole": null,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "snap-down-standing-position-front-headlock",
+      "name": "Snap down",
+      "from": "standing-position",
+      "to": "front-headlock",
+      "successRate": null,
+      "fromRole": null,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "snap-down-clinch-front-headlock",
+      "name": "Snap down",
+      "from": "clinch",
+      "to": "front-headlock",
+      "successRate": null,
+      "fromRole": null,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "russian-tie-standing-position-clinch",
+      "name": "Russian tie",
+      "from": "standing-position",
+      "to": "clinch",
+      "successRate": null,
+      "fromRole": null,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "russian-tie-standing-position-standing-position",
+      "name": "Russian tie",
+      "from": "standing-position",
+      "to": "standing-position",
+      "successRate": null,
+      "fromRole": null,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "over-under-open-guard-side-control",
+      "name": "over under",
+      "from": "open-guard",
+      "to": "side-control",
+      "successRate": null,
+      "fromRole": null,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "over-under-half-guard-side-control",
+      "name": "over under",
+      "from": "half-guard",
+      "to": "side-control",
+      "successRate": null,
+      "fromRole": null,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "knee-cut-baseball-slide-headquarters-position-side-control",
+      "name": "Knee cut / baseball slide",
+      "from": "headquarters-position",
+      "to": "side-control",
+      "successRate": null,
+      "fromRole": null,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "knee-cut-baseball-slide-open-guard-side-control",
+      "name": "Knee cut / baseball slide",
+      "from": "open-guard",
+      "to": "side-control",
+      "successRate": null,
+      "fromRole": null,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "knee-cut-baseball-slide-half-guard-side-control",
+      "name": "Knee cut / baseball slide",
+      "from": "half-guard",
+      "to": "side-control",
+      "successRate": null,
+      "fromRole": null,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "hip-switch-from-half-half-guard-side-control",
+      "name": "Hip switch from half",
+      "from": "half-guard",
+      "to": "side-control",
+      "successRate": null,
+      "fromRole": null,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "hip-switch-from-half-half-guard-mount",
+      "name": "Hip switch from half",
+      "from": "half-guard",
+      "to": "mount",
+      "successRate": null,
+      "fromRole": null,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "leg-drag-torreando-open-guard-leg-drag-control",
+      "name": "Leg drag / torreando",
+      "from": "open-guard",
+      "to": "leg-drag-control",
+      "successRate": null,
+      "fromRole": null,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "leg-drag-torreando-open-guard-side-control",
+      "name": "Leg drag / torreando",
+      "from": "open-guard",
+      "to": "side-control",
+      "successRate": null,
+      "fromRole": null,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "leg-drag-torreando-de-la-riva-guard-leg-drag-control",
+      "name": "Leg drag / torreando",
+      "from": "de-la-riva-guard",
+      "to": "leg-drag-control",
+      "successRate": null,
+      "fromRole": null,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "leg-drag-torreando-de-la-riva-guard-side-control",
+      "name": "Leg drag / torreando",
+      "from": "de-la-riva-guard",
+      "to": "side-control",
+      "successRate": null,
+      "fromRole": null,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "double-over-smash-butterfly-guard-side-control",
+      "name": "double over smash",
+      "from": "butterfly-guard",
+      "to": "side-control",
+      "successRate": null,
+      "fromRole": null,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "double-over-smash-open-guard-side-control",
+      "name": "double over smash",
+      "from": "open-guard",
+      "to": "side-control",
+      "successRate": null,
+      "fromRole": null,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "diaper-change-half-guard-side-control",
+      "name": "diaper change",
+      "from": "half-guard",
+      "to": "side-control",
+      "successRate": null,
+      "fromRole": null,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "diaper-change-open-guard-side-control",
+      "name": "diaper change",
+      "from": "open-guard",
+      "to": "side-control",
+      "successRate": null,
+      "fromRole": null,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "dog-fight-knee-pick-dogfight-position-side-control",
+      "name": "dog fight knee pick",
+      "from": "dogfight-position",
+      "to": "side-control",
+      "successRate": null,
+      "fromRole": null,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "dog-fight-knee-pick-dogfight-position-mount",
+      "name": "dog fight knee pick",
+      "from": "dogfight-position",
+      "to": "mount",
+      "successRate": null,
+      "fromRole": null,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "dog-fight-knee-pick-half-guard-side-control",
+      "name": "dog fight knee pick",
+      "from": "half-guard",
+      "to": "side-control",
+      "successRate": null,
+      "fromRole": null,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "dog-fight-knee-pick-half-guard-mount",
+      "name": "dog fight knee pick",
+      "from": "half-guard",
+      "to": "mount",
+      "successRate": null,
+      "fromRole": null,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "deep-half-ankle-grab-deep-half-guard-mount",
+      "name": "Deep half ankle grab",
+      "from": "deep-half-guard",
+      "to": "mount",
+      "successRate": null,
+      "fromRole": null,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "deep-half-ankle-grab-deep-half-guard-side-control",
+      "name": "Deep half ankle grab",
+      "from": "deep-half-guard",
+      "to": "side-control",
+      "successRate": null,
+      "fromRole": null,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "deep-half-backdoor-deep-half-guard-back-control",
+      "name": "Deep half backdoor",
+      "from": "deep-half-guard",
+      "to": "back-control",
+      "successRate": null,
+      "fromRole": null,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "deep-half-over-under-deep-half-guard-side-control",
+      "name": "deep Half over under",
+      "from": "deep-half-guard",
+      "to": "side-control",
+      "successRate": null,
+      "fromRole": null,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "deep-half-over-under-deep-half-guard-mount",
+      "name": "deep Half over under",
+      "from": "deep-half-guard",
+      "to": "mount",
+      "successRate": null,
+      "fromRole": null,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "basic-butterfly-butterfly-guard-mount",
+      "name": "Basic butterfly",
+      "from": "butterfly-guard",
+      "to": "mount",
+      "successRate": null,
+      "fromRole": null,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "basic-butterfly-butterfly-guard-side-control",
+      "name": "Basic butterfly",
+      "from": "butterfly-guard",
+      "to": "side-control",
+      "successRate": null,
+      "fromRole": null,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "half-butterfly-over-under-half-guard-mount",
+      "name": "Half butterfly over under",
+      "from": "half-guard",
+      "to": "mount",
+      "successRate": null,
+      "fromRole": null,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "half-butterfly-over-under-half-guard-side-control",
+      "name": "Half butterfly over under",
+      "from": "half-guard",
+      "to": "side-control",
+      "successRate": null,
+      "fromRole": null,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "half-butterfly-over-under-butterfly-guard-mount",
+      "name": "Half butterfly over under",
+      "from": "butterfly-guard",
+      "to": "mount",
+      "successRate": null,
+      "fromRole": null,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "half-butterfly-over-under-butterfly-guard-side-control",
+      "name": "Half butterfly over under",
+      "from": "butterfly-guard",
+      "to": "side-control",
+      "successRate": null,
+      "fromRole": null,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "hip-bump-closed-guard-mount",
+      "name": "Hip bump",
+      "from": "closed-guard",
+      "to": "mount",
+      "successRate": null,
+      "fromRole": null,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "kimura-trap-sweep-kimura-trap-mount",
+      "name": "Kimura trap sweep",
+      "from": "kimura-trap",
+      "to": "mount",
+      "successRate": null,
+      "fromRole": null,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "kimura-trap-sweep-kimura-trap-side-control",
+      "name": "Kimura trap sweep",
+      "from": "kimura-trap",
+      "to": "side-control",
+      "successRate": null,
+      "fromRole": null,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "kimura-trap-sweep-half-guard-mount",
+      "name": "Kimura trap sweep",
+      "from": "half-guard",
+      "to": "mount",
+      "successRate": null,
+      "fromRole": null,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "kimura-trap-sweep-half-guard-side-control",
+      "name": "Kimura trap sweep",
+      "from": "half-guard",
+      "to": "side-control",
+      "successRate": null,
+      "fromRole": null,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "kimura-trap-sweep-closed-guard-mount",
+      "name": "Kimura trap sweep",
+      "from": "closed-guard",
+      "to": "mount",
+      "successRate": null,
+      "fromRole": null,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "kimura-trap-sweep-closed-guard-side-control",
+      "name": "Kimura trap sweep",
+      "from": "closed-guard",
+      "to": "side-control",
+      "successRate": null,
+      "fromRole": null,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "scissor-sweep-closed-guard-mount",
+      "name": "Scissor sweep",
+      "from": "closed-guard",
+      "to": "mount",
+      "successRate": null,
+      "fromRole": null,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "high-elbow-guillotine-front-headlock-guillotine-control",
+      "name": "high elbow guillotine",
+      "from": "front-headlock",
+      "to": "guillotine-control",
+      "successRate": null,
+      "fromRole": null,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "high-elbow-guillotine-closed-guard-guillotine-control",
+      "name": "high elbow guillotine",
+      "from": "closed-guard",
+      "to": "guillotine-control",
+      "successRate": null,
+      "fromRole": null,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "high-elbow-guillotine-half-guard-guillotine-control",
+      "name": "high elbow guillotine",
+      "from": "half-guard",
+      "to": "guillotine-control",
+      "successRate": null,
+      "fromRole": null,
+      "source": "personal-belt-inventory"
     }
   ],
   "submissions": [
@@ -7127,6 +7608,975 @@
       "successRate": null,
       "isTerminal": true,
       "source": "misterrquentin-jiujitsu-notes"
+    },
+    {
+      "id": "high-elbow-guillotine",
+      "name": "high elbow guillotine",
+      "category": "Personal inventory",
+      "from": "front-headlock",
+      "fromPositions": [
+        "front-headlock"
+      ],
+      "successRate": null,
+      "isTerminal": true,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "high-elbow-guillotine",
+      "name": "high elbow guillotine",
+      "category": "Personal inventory",
+      "from": "closed-guard",
+      "fromPositions": [
+        "closed-guard"
+      ],
+      "successRate": null,
+      "isTerminal": true,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "high-elbow-guillotine",
+      "name": "high elbow guillotine",
+      "category": "Personal inventory",
+      "from": "half-guard",
+      "fromPositions": [
+        "half-guard"
+      ],
+      "successRate": null,
+      "isTerminal": true,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "north-south",
+      "name": "north south",
+      "category": "Personal inventory",
+      "from": "north-south",
+      "fromPositions": [
+        "north-south"
+      ],
+      "successRate": null,
+      "isTerminal": true,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "north-south",
+      "name": "north south",
+      "category": "Personal inventory",
+      "from": "side-control",
+      "fromPositions": [
+        "side-control"
+      ],
+      "successRate": null,
+      "isTerminal": true,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "kimura",
+      "name": "Kimura",
+      "category": "Personal inventory",
+      "from": "kimura-trap",
+      "fromPositions": [
+        "kimura-trap"
+      ],
+      "successRate": null,
+      "isTerminal": true,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "kimura",
+      "name": "Kimura",
+      "category": "Personal inventory",
+      "from": "side-control",
+      "fromPositions": [
+        "side-control"
+      ],
+      "successRate": null,
+      "isTerminal": true,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "kimura",
+      "name": "Kimura",
+      "category": "Personal inventory",
+      "from": "closed-guard",
+      "fromPositions": [
+        "closed-guard"
+      ],
+      "successRate": null,
+      "isTerminal": true,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "kimura",
+      "name": "Kimura",
+      "category": "Personal inventory",
+      "from": "half-guard",
+      "fromPositions": [
+        "half-guard"
+      ],
+      "successRate": null,
+      "isTerminal": true,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "arm-bar",
+      "name": "Arm bar",
+      "category": "Personal inventory",
+      "from": "armbar-control",
+      "fromPositions": [
+        "armbar-control"
+      ],
+      "successRate": null,
+      "isTerminal": true,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "arm-bar",
+      "name": "Arm bar",
+      "category": "Personal inventory",
+      "from": "mount",
+      "fromPositions": [
+        "mount"
+      ],
+      "successRate": null,
+      "isTerminal": true,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "arm-bar",
+      "name": "Arm bar",
+      "category": "Personal inventory",
+      "from": "closed-guard",
+      "fromPositions": [
+        "closed-guard"
+      ],
+      "successRate": null,
+      "isTerminal": true,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "arm-bar",
+      "name": "Arm bar",
+      "category": "Personal inventory",
+      "from": "back-control",
+      "fromPositions": [
+        "back-control"
+      ],
+      "successRate": null,
+      "isTerminal": true,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "rear-naked-choke",
+      "name": "Rear naked choke",
+      "category": "Personal inventory",
+      "from": "back-control",
+      "fromPositions": [
+        "back-control"
+      ],
+      "successRate": null,
+      "isTerminal": true,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "straight-ankle",
+      "name": "Straight ankle",
+      "category": "Personal inventory",
+      "from": "single-leg-x-guard",
+      "fromPositions": [
+        "single-leg-x-guard"
+      ],
+      "successRate": null,
+      "isTerminal": true,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "straight-ankle",
+      "name": "Straight ankle",
+      "category": "Personal inventory",
+      "from": "ashi-garami",
+      "fromPositions": [
+        "ashi-garami"
+      ],
+      "successRate": null,
+      "isTerminal": true,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "straight-ankle",
+      "name": "Straight ankle",
+      "category": "Personal inventory",
+      "from": "x-guard",
+      "fromPositions": [
+        "x-guard"
+      ],
+      "successRate": null,
+      "isTerminal": true,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "knee-bar",
+      "name": "Knee bar",
+      "category": "Personal inventory",
+      "from": "ashi-garami",
+      "fromPositions": [
+        "ashi-garami"
+      ],
+      "successRate": null,
+      "isTerminal": true,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "knee-bar",
+      "name": "Knee bar",
+      "category": "Personal inventory",
+      "from": "50-50-guard",
+      "fromPositions": [
+        "50-50-guard"
+      ],
+      "successRate": null,
+      "isTerminal": true,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "knee-bar",
+      "name": "Knee bar",
+      "category": "Personal inventory",
+      "from": "inside-ashi-garami",
+      "fromPositions": [
+        "inside-ashi-garami"
+      ],
+      "successRate": null,
+      "isTerminal": true,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "wrist-lock",
+      "name": "Wrist lock",
+      "category": "Personal inventory",
+      "from": "side-control",
+      "fromPositions": [
+        "side-control"
+      ],
+      "successRate": null,
+      "isTerminal": true,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "wrist-lock",
+      "name": "Wrist lock",
+      "category": "Personal inventory",
+      "from": "mount",
+      "fromPositions": [
+        "mount"
+      ],
+      "successRate": null,
+      "isTerminal": true,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "wrist-lock",
+      "name": "Wrist lock",
+      "category": "Personal inventory",
+      "from": "closed-guard",
+      "fromPositions": [
+        "closed-guard"
+      ],
+      "successRate": null,
+      "isTerminal": true,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "heel-hook",
+      "name": "Heel hook",
+      "category": "Personal inventory",
+      "from": "honey-hole",
+      "fromPositions": [
+        "honey-hole"
+      ],
+      "successRate": null,
+      "isTerminal": true,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "heel-hook",
+      "name": "Heel hook",
+      "category": "Personal inventory",
+      "from": "inside-sankaku",
+      "fromPositions": [
+        "inside-sankaku"
+      ],
+      "successRate": null,
+      "isTerminal": true,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "heel-hook",
+      "name": "Heel hook",
+      "category": "Personal inventory",
+      "from": "50-50-guard",
+      "fromPositions": [
+        "50-50-guard"
+      ],
+      "successRate": null,
+      "isTerminal": true,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "heel-hook",
+      "name": "Heel hook",
+      "category": "Personal inventory",
+      "from": "ashi-garami",
+      "fromPositions": [
+        "ashi-garami"
+      ],
+      "successRate": null,
+      "isTerminal": true,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "toe-hold",
+      "name": "Toe hold",
+      "category": "Personal inventory",
+      "from": "ashi-garami",
+      "fromPositions": [
+        "ashi-garami"
+      ],
+      "successRate": null,
+      "isTerminal": true,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "toe-hold",
+      "name": "Toe hold",
+      "category": "Personal inventory",
+      "from": "single-leg-x-guard",
+      "fromPositions": [
+        "single-leg-x-guard"
+      ],
+      "successRate": null,
+      "isTerminal": true,
+      "source": "personal-belt-inventory"
+    }
+  ],
+  "techniques": [
+    {
+      "id": "diaper-change",
+      "name": "diaper change",
+      "family": "Guard passes",
+      "familyBelt": "brown",
+      "belt": "purple",
+      "proficiency": 3,
+      "confidence": 3,
+      "kind": "pass",
+      "from": [
+        "half-guard",
+        "open-guard"
+      ],
+      "to": [
+        "side-control"
+      ],
+      "isTerminal": false,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "double-over-smash",
+      "name": "double over smash",
+      "family": "Guard passes",
+      "familyBelt": "brown",
+      "belt": "brown",
+      "proficiency": 4,
+      "confidence": 4,
+      "kind": "pass",
+      "from": [
+        "butterfly-guard",
+        "open-guard"
+      ],
+      "to": [
+        "side-control"
+      ],
+      "isTerminal": false,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "hip-switch-from-half",
+      "name": "Hip switch from half",
+      "family": "Guard passes",
+      "familyBelt": "brown",
+      "belt": "black",
+      "proficiency": 5,
+      "confidence": 5,
+      "kind": "pass",
+      "from": [
+        "half-guard"
+      ],
+      "to": [
+        "side-control",
+        "mount"
+      ],
+      "isTerminal": false,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "knee-cut-baseball-slide",
+      "name": "Knee cut / baseball slide",
+      "family": "Guard passes",
+      "familyBelt": "brown",
+      "belt": "brown",
+      "proficiency": 4,
+      "confidence": 4,
+      "kind": "pass",
+      "from": [
+        "headquarters-position",
+        "open-guard",
+        "half-guard"
+      ],
+      "to": [
+        "side-control"
+      ],
+      "isTerminal": false,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "leg-drag-torreando",
+      "name": "Leg drag / torreando",
+      "family": "Guard passes",
+      "familyBelt": "brown",
+      "belt": "blue",
+      "proficiency": 2,
+      "confidence": 2,
+      "kind": "pass",
+      "from": [
+        "open-guard",
+        "de-la-riva-guard"
+      ],
+      "to": [
+        "leg-drag-control",
+        "side-control"
+      ],
+      "isTerminal": false,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "over-under",
+      "name": "over under",
+      "family": "Guard passes",
+      "familyBelt": "brown",
+      "belt": "purple",
+      "proficiency": 3,
+      "confidence": 3,
+      "kind": "pass",
+      "from": [
+        "open-guard",
+        "half-guard"
+      ],
+      "to": [
+        "side-control"
+      ],
+      "isTerminal": false,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "arm-bar",
+      "name": "Arm bar",
+      "family": "Submissions",
+      "familyBelt": "purple",
+      "belt": "blue",
+      "proficiency": 2,
+      "confidence": 2,
+      "kind": "submission",
+      "from": [
+        "armbar-control",
+        "mount",
+        "closed-guard",
+        "back-control"
+      ],
+      "to": [
+        "game-over"
+      ],
+      "isTerminal": true,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "heel-hook",
+      "name": "Heel hook",
+      "family": "Submissions",
+      "familyBelt": "purple",
+      "belt": "blue",
+      "proficiency": 2,
+      "confidence": 2,
+      "kind": "submission",
+      "from": [
+        "honey-hole",
+        "inside-sankaku",
+        "50-50-guard",
+        "ashi-garami"
+      ],
+      "to": [
+        "game-over"
+      ],
+      "isTerminal": true,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "high-elbow-guillotine",
+      "name": "high elbow guillotine",
+      "family": "Submissions",
+      "familyBelt": "purple",
+      "belt": "purple",
+      "proficiency": 3,
+      "confidence": 3,
+      "kind": "submission",
+      "from": [
+        "front-headlock",
+        "closed-guard",
+        "half-guard"
+      ],
+      "to": [
+        "guillotine-control",
+        "game-over"
+      ],
+      "isTerminal": true,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "kimura",
+      "name": "Kimura",
+      "family": "Submissions",
+      "familyBelt": "purple",
+      "belt": "brown",
+      "proficiency": 4,
+      "confidence": 4,
+      "kind": "submission",
+      "from": [
+        "kimura-trap",
+        "side-control",
+        "closed-guard",
+        "half-guard"
+      ],
+      "to": [
+        "game-over"
+      ],
+      "isTerminal": true,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "knee-bar",
+      "name": "Knee bar",
+      "family": "Submissions",
+      "familyBelt": "purple",
+      "belt": "purple",
+      "proficiency": 3,
+      "confidence": 3,
+      "kind": "submission",
+      "from": [
+        "ashi-garami",
+        "50-50-guard",
+        "inside-ashi-garami"
+      ],
+      "to": [
+        "game-over"
+      ],
+      "isTerminal": true,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "north-south",
+      "name": "north south",
+      "family": "Submissions",
+      "familyBelt": "purple",
+      "belt": "black",
+      "proficiency": 5,
+      "confidence": 5,
+      "kind": "submission",
+      "from": [
+        "north-south",
+        "side-control"
+      ],
+      "to": [
+        "game-over"
+      ],
+      "isTerminal": true,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "rear-naked-choke",
+      "name": "Rear naked choke",
+      "family": "Submissions",
+      "familyBelt": "purple",
+      "belt": "purple",
+      "proficiency": 3,
+      "confidence": 3,
+      "kind": "submission",
+      "from": [
+        "back-control"
+      ],
+      "to": [
+        "game-over"
+      ],
+      "isTerminal": true,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "straight-ankle",
+      "name": "Straight ankle",
+      "family": "Submissions",
+      "familyBelt": "purple",
+      "belt": "purple",
+      "proficiency": 3,
+      "confidence": 3,
+      "kind": "submission",
+      "from": [
+        "single-leg-x-guard",
+        "ashi-garami",
+        "x-guard"
+      ],
+      "to": [
+        "game-over"
+      ],
+      "isTerminal": true,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "toe-hold",
+      "name": "Toe hold",
+      "family": "Submissions",
+      "familyBelt": "purple",
+      "belt": "purple",
+      "proficiency": 3,
+      "confidence": 3,
+      "kind": "submission",
+      "from": [
+        "ashi-garami",
+        "single-leg-x-guard"
+      ],
+      "to": [
+        "game-over"
+      ],
+      "isTerminal": true,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "wrist-lock",
+      "name": "Wrist lock",
+      "family": "Submissions",
+      "familyBelt": "purple",
+      "belt": "purple",
+      "proficiency": 3,
+      "confidence": 3,
+      "kind": "submission",
+      "from": [
+        "side-control",
+        "mount",
+        "closed-guard"
+      ],
+      "to": [
+        "game-over"
+      ],
+      "isTerminal": true,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "basic-butterfly",
+      "name": "Basic butterfly",
+      "family": "Sweeps",
+      "familyBelt": "blue",
+      "belt": "blue",
+      "proficiency": 2,
+      "confidence": 2,
+      "kind": "sweep",
+      "from": [
+        "butterfly-guard"
+      ],
+      "to": [
+        "mount",
+        "side-control"
+      ],
+      "isTerminal": false,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "deep-half-ankle-grab",
+      "name": "Deep half ankle grab",
+      "family": "Sweeps",
+      "familyBelt": "blue",
+      "belt": "purple",
+      "proficiency": 3,
+      "confidence": 3,
+      "kind": "sweep",
+      "from": [
+        "deep-half-guard"
+      ],
+      "to": [
+        "mount",
+        "side-control"
+      ],
+      "isTerminal": false,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "deep-half-backdoor",
+      "name": "Deep half backdoor",
+      "family": "Sweeps",
+      "familyBelt": "blue",
+      "belt": "blue",
+      "proficiency": 2,
+      "confidence": 2,
+      "kind": "sweep",
+      "from": [
+        "deep-half-guard"
+      ],
+      "to": [
+        "back-control"
+      ],
+      "isTerminal": false,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "deep-half-over-under",
+      "name": "deep Half over under",
+      "family": "Sweeps",
+      "familyBelt": "blue",
+      "belt": "purple",
+      "proficiency": 3,
+      "confidence": 3,
+      "kind": "sweep",
+      "from": [
+        "deep-half-guard"
+      ],
+      "to": [
+        "side-control",
+        "mount"
+      ],
+      "isTerminal": false,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "dog-fight-knee-pick",
+      "name": "dog fight knee pick",
+      "family": "Sweeps",
+      "familyBelt": "blue",
+      "belt": "purple",
+      "proficiency": 3,
+      "confidence": 3,
+      "kind": "sweep",
+      "from": [
+        "dogfight-position",
+        "half-guard"
+      ],
+      "to": [
+        "side-control",
+        "mount"
+      ],
+      "isTerminal": false,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "half-butterfly-over-under",
+      "name": "Half butterfly over under",
+      "family": "Sweeps",
+      "familyBelt": "blue",
+      "belt": "purple",
+      "proficiency": 3,
+      "confidence": 3,
+      "kind": "sweep",
+      "from": [
+        "half-guard",
+        "butterfly-guard"
+      ],
+      "to": [
+        "mount",
+        "side-control"
+      ],
+      "isTerminal": false,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "hip-bump",
+      "name": "Hip bump",
+      "family": "Sweeps",
+      "familyBelt": "blue",
+      "belt": "blue",
+      "proficiency": 2,
+      "confidence": 2,
+      "kind": "sweep",
+      "from": [
+        "closed-guard"
+      ],
+      "to": [
+        "mount"
+      ],
+      "isTerminal": false,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "kimura-trap-sweep",
+      "name": "Kimura trap sweep",
+      "family": "Sweeps",
+      "familyBelt": "blue",
+      "belt": "purple",
+      "proficiency": 3,
+      "confidence": 3,
+      "kind": "sweep",
+      "from": [
+        "kimura-trap",
+        "half-guard",
+        "closed-guard"
+      ],
+      "to": [
+        "mount",
+        "side-control"
+      ],
+      "isTerminal": false,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "scissor-sweep",
+      "name": "Scissor sweep",
+      "family": "Sweeps",
+      "familyBelt": "blue",
+      "belt": "blue",
+      "proficiency": 2,
+      "confidence": 2,
+      "kind": "sweep",
+      "from": [
+        "closed-guard"
+      ],
+      "to": [
+        "mount"
+      ],
+      "isTerminal": false,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "double",
+      "name": "Double",
+      "family": "Takedowns",
+      "familyBelt": "purple",
+      "belt": "blue",
+      "proficiency": 2,
+      "confidence": 2,
+      "kind": "takedown",
+      "from": [
+        "standing-position"
+      ],
+      "to": [
+        "side-control"
+      ],
+      "isTerminal": false,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "firemans",
+      "name": "fireman’s",
+      "family": "Takedowns",
+      "familyBelt": "purple",
+      "belt": "brown",
+      "proficiency": 4,
+      "confidence": 4,
+      "kind": "takedown",
+      "from": [
+        "standing-position",
+        "clinch"
+      ],
+      "to": [
+        "side-control"
+      ],
+      "isTerminal": false,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "front-headlock",
+      "name": "front headlock",
+      "family": "Takedowns",
+      "familyBelt": "purple",
+      "belt": "black",
+      "proficiency": 5,
+      "confidence": 5,
+      "kind": "takedown",
+      "from": [
+        "standing-position",
+        "clinch"
+      ],
+      "to": [
+        "front-headlock"
+      ],
+      "isTerminal": false,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "high-crotch",
+      "name": "high crotch",
+      "family": "Takedowns",
+      "familyBelt": "purple",
+      "belt": "blue",
+      "proficiency": 2,
+      "confidence": 2,
+      "kind": "takedown",
+      "from": [
+        "standing-position"
+      ],
+      "to": [
+        "side-control"
+      ],
+      "isTerminal": false,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "john-smith-single",
+      "name": "John smith single",
+      "family": "Takedowns",
+      "familyBelt": "purple",
+      "belt": "blue",
+      "proficiency": 2,
+      "confidence": 2,
+      "kind": "takedown",
+      "from": [
+        "standing-position"
+      ],
+      "to": [
+        "side-control",
+        "half-guard"
+      ],
+      "isTerminal": false,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "russian-tie",
+      "name": "Russian tie",
+      "family": "Takedowns",
+      "familyBelt": "purple",
+      "belt": "purple",
+      "proficiency": 3,
+      "confidence": 3,
+      "kind": "takedown",
+      "from": [
+        "standing-position"
+      ],
+      "to": [
+        "clinch",
+        "standing-position"
+      ],
+      "isTerminal": false,
+      "source": "personal-belt-inventory"
+    },
+    {
+      "id": "snap-down",
+      "name": "Snap down",
+      "family": "Takedowns",
+      "familyBelt": "purple",
+      "belt": "purple",
+      "proficiency": 3,
+      "confidence": 3,
+      "kind": "takedown",
+      "from": [
+        "standing-position",
+        "clinch"
+      ],
+      "to": [
+        "front-headlock"
+      ],
+      "isTerminal": false,
+      "source": "personal-belt-inventory"
     }
   ]
 }
