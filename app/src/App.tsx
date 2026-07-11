@@ -6,6 +6,7 @@ import { StateDiagram } from './components/StateDiagram'
 import { AnalysisPanel } from './components/AnalysisPanel'
 import { TrainingPlan } from './components/TrainingPlan'
 import { PositionDetail } from './components/PositionDetail'
+import { ObsidianImport } from './components/ObsidianImport'
 import './App.css'
 
 export default function App() {
@@ -22,6 +23,15 @@ export default function App() {
   const highlightPlanId = useAppStore((s) => s.highlightPlanId)
 
   useEffect(() => {
+    const cached = localStorage.getItem('finite-bjj-merged-game')
+    if (cached) {
+      try {
+        load(JSON.parse(cached) as GameData)
+        return
+      } catch {
+        localStorage.removeItem('finite-bjj-merged-game')
+      }
+    }
     fetch('/game-automata.json')
       .then((r) => r.json())
       .then((json: GameData) => load(json))
@@ -128,6 +138,8 @@ export default function App() {
           Issues only
         </label>
       </div>
+
+      <ObsidianImport />
 
       <main className="dashboard">
         <AnalysisPanel analysis={analysis} positions={positions} />

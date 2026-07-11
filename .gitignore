@@ -4,3 +4,8 @@ app/dist/
 .DS_Store
 *.log
 .env
+
+# Personal Obsidian vault (keep README only)
+notes/obsidian/**
+!notes/obsidian/README.md
+notes/obsidian/**/.obsidian/

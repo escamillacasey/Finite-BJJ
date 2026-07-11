@@ -7,6 +7,7 @@
     "dev": "npm --prefix app run dev",
     "build": "npm --prefix app run build",
     "preview": "npm --prefix app run preview",
-    "test:analysis": "node scripts/test-analysis.mjs"
+    "test:analysis": "node scripts/test-analysis.mjs",
+    "ingest:obsidian": "node scripts/ingest-obsidian.mjs"
   }
 }

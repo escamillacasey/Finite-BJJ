@@ -626,6 +626,56 @@ a {
   font-size: 0.82rem;
 }
 
+.obsidian-import {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem 1.25rem;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.9rem;
+  padding: 0.85rem 1rem;
+  border: 1px dashed rgba(212, 160, 23, 0.35);
+  border-radius: var(--radius);
+  background: rgba(20, 32, 27, 0.55);
+  animation: rise 0.7s ease 0.1s both;
+}
+
+.obsidian-copy {
+  max-width: 40rem;
+}
+
+.obsidian-copy strong {
+  font-family: 'Syne', sans-serif;
+  display: block;
+  margin-bottom: 0.2rem;
+}
+
+.obsidian-copy p {
+  margin: 0;
+  color: var(--ink-dim);
+  font-size: 0.85rem;
+}
+
+.obsidian-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.import-error {
+  width: 100%;
+  margin: 0;
+  color: #ffb4b4;
+  font-size: 0.82rem;
+}
+
+.import-report {
+  width: 100%;
+  margin: 0;
+  color: #9ee0c4;
+  font-size: 0.82rem;
+}
+
 .sources {
   margin-top: 1rem;
   color: var(--ink-mute);
