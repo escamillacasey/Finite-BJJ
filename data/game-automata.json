@@ -1,0 +1,6479 @@
+{
+  "meta": {
+    "title": "Finite BJJ \u2014 Personal Game Automata",
+    "description": "Positions as states, techniques as transitions. Identify islands, holes, and strong chains for training plans.",
+    "sources": [
+      {
+        "name": "Casey Escamilla notes (bjjAutomata.py)",
+        "role": "schema & planning goals"
+      },
+      {
+        "name": "diogoseca/bjjgraph",
+        "url": "https://github.com/diogoseca/bjjgraph",
+        "role": "position/transition/submission ontology"
+      },
+      {
+        "name": "ianwessen/jiu-jitsu-state-machine",
+        "url": "https://github.com/ianwessen/jiu-jitsu-state-machine",
+        "role": "classic FSM gameplan edges"
+      },
+      {
+        "name": "daveyarwood/bjj-graph",
+        "url": "https://github.com/daveyarwood/bjj-graph",
+        "role": "graph modeling inspiration"
+      }
+    ],
+    "positionCount": 50,
+    "transitionCount": 423,
+    "submissionCount": 130
+  },
+  "positions": [
+    {
+      "id": "50-50-guard",
+      "name": "50-50 Guard",
+      "aspect": "neutral",
+      "category": "guard",
+      "intent": "attacking",
+      "pointValue": null,
+      "riskLevel": null,
+      "energyCost": null,
+      "proficiency": 2,
+      "confidence": 2,
+      "notes": "",
+      "focus": "",
+      "source": "bjjgraph+personal"
+    },
+    {
+      "id": "anaconda-control",
+      "name": "Anaconda Control",
+      "aspect": "top",
+      "category": "submission",
+      "intent": "attacking",
+      "pointValue": null,
+      "riskLevel": null,
+      "energyCost": null,
+      "proficiency": 2,
+      "confidence": 2,
+      "notes": "",
+      "focus": "",
+      "source": "bjjgraph+personal"
+    },
+    {
+      "id": "armbar-control",
+      "name": "Armbar Control",
+      "aspect": "top",
+      "category": "submission",
+      "intent": "attacking",
+      "pointValue": null,
+      "riskLevel": null,
+      "energyCost": null,
+      "proficiency": 3,
+      "confidence": 3,
+      "notes": "From mount and closed guard. Opponent stacks often break it \u2014 need hitchhiker defense awareness.",
+      "focus": "preserve armbar under stack; transition to triangle",
+      "source": "bjjgraph+personal"
+    },
+    {
+      "id": "ashi-garami",
+      "name": "Ashi Garami",
+      "aspect": "top",
+      "category": "legs",
+      "intent": "attacking",
+      "pointValue": null,
+      "riskLevel": null,
+      "energyCost": null,
+      "proficiency": 2,
+      "confidence": 2,
+      "notes": "",
+      "focus": "",
+      "source": "bjjgraph+personal"
+    },
+    {
+      "id": "back-control",
+      "name": "Back Control",
+      "aspect": "top",
+      "category": "back",
+      "intent": "attacking",
+      "pointValue": null,
+      "riskLevel": null,
+      "energyCost": null,
+      "proficiency": 3,
+      "confidence": 3,
+      "notes": "Seatbelt grip solid. Lose hooks when they hand-fight aggressively. RNC finishing rate low.",
+      "focus": "hook retention and short choke vs RNC choice",
+      "source": "bjjgraph+personal"
+    },
+    {
+      "id": "body-lock",
+      "name": "Body Lock",
+      "aspect": "top",
+      "category": "pass",
+      "intent": "attacking",
+      "pointValue": null,
+      "riskLevel": null,
+      "energyCost": null,
+      "proficiency": 2,
+      "confidence": 2,
+      "notes": "",
+      "focus": "",
+      "source": "bjjgraph+personal"
+    },
+    {
+      "id": "butterfly-guard",
+      "name": "Butterfly Guard",
+      "aspect": "bottom",
+      "category": "guard",
+      "intent": "attacking",
+      "pointValue": null,
+      "riskLevel": null,
+      "energyCost": null,
+      "proficiency": 2,
+      "confidence": 2,
+      "notes": "Can hit basic hook sweep in drilling; rarely appears in live rolls.",
+      "focus": "connect butterfly to x-guard and elevators",
+      "source": "bjjgraph+personal"
+    },
+    {
+      "id": "clinch",
+      "name": "Clinch",
+      "aspect": "neutral",
+      "category": "clinch",
+      "intent": "attacking",
+      "pointValue": null,
+      "riskLevel": null,
+      "energyCost": null,
+      "proficiency": 2,
+      "confidence": 2,
+      "notes": "",
+      "focus": "",
+      "source": "bjjgraph+personal"
+    },
+    {
+      "id": "closed-guard",
+      "name": "Closed Guard",
+      "aspect": "bottom",
+      "category": "guard",
+      "intent": "attacking",
+      "pointValue": null,
+      "riskLevel": null,
+      "energyCost": null,
+      "proficiency": 4,
+      "confidence": 4,
+      "notes": "Primary bottom game. Hip bump and flower sweep chain well. Need better armbar setups when they posture.",
+      "focus": "armbar-triangle-omoplata sequence timing",
+      "source": "bjjgraph+personal"
+    },
+    {
+      "id": "combat-base",
+      "name": "Combat Base",
+      "aspect": "top",
+      "category": "pass",
+      "intent": "neutral",
+      "pointValue": null,
+      "riskLevel": null,
+      "energyCost": null,
+      "proficiency": 2,
+      "confidence": 2,
+      "notes": "",
+      "focus": "",
+      "source": "bjjgraph+personal"
+    },
+    {
+      "id": "crucifix",
+      "name": "Crucifix",
+      "aspect": "top",
+      "category": "back",
+      "intent": "attacking",
+      "pointValue": null,
+      "riskLevel": null,
+      "energyCost": null,
+      "proficiency": 2,
+      "confidence": 2,
+      "notes": "",
+      "focus": "",
+      "source": "bjjgraph+personal"
+    },
+    {
+      "id": "darce-control",
+      "name": "Darce Control",
+      "aspect": "top",
+      "category": "submission",
+      "intent": "attacking",
+      "pointValue": null,
+      "riskLevel": null,
+      "energyCost": null,
+      "proficiency": 2,
+      "confidence": 2,
+      "notes": "",
+      "focus": "",
+      "source": "bjjgraph+personal"
+    },
+    {
+      "id": "de-la-riva-guard",
+      "name": "De La Riva Guard",
+      "aspect": "bottom",
+      "category": "guard",
+      "intent": "attacking",
+      "pointValue": null,
+      "riskLevel": null,
+      "energyCost": null,
+      "proficiency": 2,
+      "confidence": 2,
+      "notes": "Know the hook but lose it when they backstep. Berimbolo still conceptual only.",
+      "focus": "DLR retention and backtake entries",
+      "source": "bjjgraph+personal"
+    },
+    {
+      "id": "deep-half-guard",
+      "name": "Deep Half Guard",
+      "aspect": "bottom",
+      "category": "guard",
+      "intent": "attacking",
+      "pointValue": null,
+      "riskLevel": null,
+      "energyCost": null,
+      "proficiency": 2,
+      "confidence": 2,
+      "notes": "",
+      "focus": "",
+      "source": "bjjgraph+personal"
+    },
+    {
+      "id": "dogfight-position",
+      "name": "Dogfight Position",
+      "aspect": "neutral",
+      "category": "half",
+      "intent": "attacking",
+      "pointValue": null,
+      "riskLevel": null,
+      "energyCost": null,
+      "proficiency": 2,
+      "confidence": 2,
+      "notes": "",
+      "focus": "",
+      "source": "bjjgraph+personal"
+    },
+    {
+      "id": "front-headlock",
+      "name": "Front Headlock",
+      "aspect": "top",
+      "category": "control",
+      "intent": "attacking",
+      "pointValue": null,
+      "riskLevel": null,
+      "energyCost": null,
+      "proficiency": 3,
+      "confidence": 3,
+      "notes": "Guillotine and darce threats available. Need cleaner snap-down entries from standing.",
+      "focus": "front headlock \u2192 anaconda/darce branching",
+      "source": "bjjgraph+personal"
+    },
+    {
+      "id": "game-over",
+      "name": "Game Over",
+      "aspect": "top",
+      "category": "submission",
+      "intent": "attacking",
+      "pointValue": 0,
+      "riskLevel": "None",
+      "energyCost": "None",
+      "proficiency": 2,
+      "confidence": 2,
+      "notes": "",
+      "focus": "",
+      "source": "bjjgraph+personal"
+    },
+    {
+      "id": "gift-wrap",
+      "name": "Gift Wrap",
+      "aspect": "top",
+      "category": "back",
+      "intent": "attacking",
+      "pointValue": null,
+      "riskLevel": null,
+      "energyCost": null,
+      "proficiency": 2,
+      "confidence": 2,
+      "notes": "",
+      "focus": "",
+      "source": "bjjgraph+personal"
+    },
+    {
+      "id": "guillotine-control",
+      "name": "Guillotine Control",
+      "aspect": "top",
+      "category": "submission",
+      "intent": "attacking",
+      "pointValue": null,
+      "riskLevel": null,
+      "energyCost": null,
+      "proficiency": 2,
+      "confidence": 2,
+      "notes": "",
+      "focus": "",
+      "source": "bjjgraph+personal"
+    },
+    {
+      "id": "half-guard",
+      "name": "Half Guard",
+      "aspect": "bottom",
+      "category": "guard",
+      "intent": "defending",
+      "pointValue": null,
+      "riskLevel": null,
+      "energyCost": null,
+      "proficiency": 3,
+      "confidence": 2,
+      "notes": "Often get flattened. Knee shield helps but underhooks are inconsistent. Dogfight entries rare.",
+      "focus": "underhook + knee shield retention; avoid lockdown island",
+      "source": "bjjgraph+personal"
+    },
+    {
+      "id": "headquarters-position",
+      "name": "Headquarters Position",
+      "aspect": "top",
+      "category": "pass",
+      "intent": "attacking",
+      "pointValue": null,
+      "riskLevel": null,
+      "energyCost": null,
+      "proficiency": 2,
+      "confidence": 2,
+      "notes": "",
+      "focus": "",
+      "source": "bjjgraph+personal"
+    },
+    {
+      "id": "high-mount",
+      "name": "High Mount",
+      "aspect": "top",
+      "category": "mount",
+      "intent": "attacking",
+      "pointValue": null,
+      "riskLevel": null,
+      "energyCost": null,
+      "proficiency": 2,
+      "confidence": 2,
+      "notes": "",
+      "focus": "",
+      "source": "bjjgraph+personal"
+    },
+    {
+      "id": "honey-hole",
+      "name": "Honey Hole",
+      "aspect": "top",
+      "category": "legs",
+      "intent": "attacking",
+      "pointValue": null,
+      "riskLevel": null,
+      "energyCost": null,
+      "proficiency": 1,
+      "confidence": 1,
+      "notes": "Aware of the position from open mats; cannot enter intentionally.",
+      "focus": "inside sankaku \u2192 honey hole chain",
+      "source": "bjjgraph+personal"
+    },
+    {
+      "id": "inside-ashi-garami",
+      "name": "Inside Ashi-Garami",
+      "aspect": "top",
+      "category": "legs",
+      "intent": "attacking",
+      "pointValue": null,
+      "riskLevel": null,
+      "energyCost": null,
+      "proficiency": 2,
+      "confidence": 2,
+      "notes": "",
+      "focus": "",
+      "source": "bjjgraph+personal"
+    },
+    {
+      "id": "inside-sankaku",
+      "name": "Inside Sankaku",
+      "aspect": "top",
+      "category": "legs",
+      "intent": "attacking",
+      "pointValue": null,
+      "riskLevel": null,
+      "energyCost": null,
+      "proficiency": 2,
+      "confidence": 2,
+      "notes": "",
+      "focus": "",
+      "source": "bjjgraph+personal"
+    },
+    {
+      "id": "k-guard",
+      "name": "K-Guard",
+      "aspect": "bottom",
+      "category": "guard",
+      "intent": "attacking",
+      "pointValue": null,
+      "riskLevel": null,
+      "energyCost": null,
+      "proficiency": 1,
+      "confidence": 1,
+      "notes": "New concept from recent classes. No flow into or out of my current game.",
+      "focus": "connect from open guard / half guard",
+      "source": "bjjgraph+personal"
+    },
+    {
+      "id": "kesa-gatame",
+      "name": "Kesa Gatame",
+      "aspect": "top",
+      "category": "side",
+      "intent": "attacking",
+      "pointValue": null,
+      "riskLevel": null,
+      "energyCost": null,
+      "proficiency": 2,
+      "confidence": 2,
+      "notes": "",
+      "focus": "",
+      "source": "bjjgraph+personal"
+    },
+    {
+      "id": "kimura-trap",
+      "name": "Kimura Trap",
+      "aspect": "top",
+      "category": "submission",
+      "intent": "attacking",
+      "pointValue": null,
+      "riskLevel": null,
+      "energyCost": null,
+      "proficiency": 3,
+      "confidence": 3,
+      "notes": "Favorite upper-body attack from side and half. Backtake from kimura trap improving.",
+      "focus": "finish vs backtake decision",
+      "source": "bjjgraph+personal"
+    },
+    {
+      "id": "knee-on-belly",
+      "name": "Knee on Belly",
+      "aspect": "top",
+      "category": "side",
+      "intent": "attacking",
+      "pointValue": null,
+      "riskLevel": null,
+      "energyCost": null,
+      "proficiency": 3,
+      "confidence": 3,
+      "notes": "Good transitional pressure. Armbar and mount paths exist; sometimes lose position rushing.",
+      "focus": "stable base before attacking",
+      "source": "bjjgraph+personal"
+    },
+    {
+      "id": "knee-shield-half-guard",
+      "name": "Knee Shield Half Guard",
+      "aspect": "bottom",
+      "category": "guard",
+      "intent": "defending",
+      "pointValue": null,
+      "riskLevel": null,
+      "energyCost": null,
+      "proficiency": 2,
+      "confidence": 2,
+      "notes": "",
+      "focus": "",
+      "source": "bjjgraph+personal"
+    },
+    {
+      "id": "lasso-guard",
+      "name": "Lasso Guard",
+      "aspect": "bottom",
+      "category": "guard",
+      "intent": "attacking",
+      "pointValue": null,
+      "riskLevel": null,
+      "energyCost": null,
+      "proficiency": 2,
+      "confidence": 2,
+      "notes": "",
+      "focus": "",
+      "source": "bjjgraph+personal"
+    },
+    {
+      "id": "leg-drag-control",
+      "name": "Leg Drag Control",
+      "aspect": "top",
+      "category": "pass",
+      "intent": "attacking",
+      "pointValue": null,
+      "riskLevel": null,
+      "energyCost": null,
+      "proficiency": 1,
+      "confidence": 1,
+      "notes": "Drilled once. No live success. Classic island \u2014 no confident entry or exit yet.",
+      "focus": "learn one reliable entry from open guard pass",
+      "source": "bjjgraph+personal"
+    },
+    {
+      "id": "lockdown",
+      "name": "Lockdown",
+      "aspect": "bottom",
+      "category": "guard",
+      "intent": "defending",
+      "pointValue": null,
+      "riskLevel": null,
+      "energyCost": null,
+      "proficiency": 2,
+      "confidence": 2,
+      "notes": "Can hold but creates an island \u2014 few attacks, hard to progress. Often stall.",
+      "focus": "exit lockdown to dogfight or butterfly",
+      "source": "bjjgraph+personal"
+    },
+    {
+      "id": "mission-control",
+      "name": "Mission Control",
+      "aspect": "bottom",
+      "category": "guard",
+      "intent": "attacking",
+      "pointValue": null,
+      "riskLevel": null,
+      "energyCost": null,
+      "proficiency": 2,
+      "confidence": 2,
+      "notes": "",
+      "focus": "",
+      "source": "bjjgraph+personal"
+    },
+    {
+      "id": "mount",
+      "name": "Mount",
+      "aspect": "top",
+      "category": "mount",
+      "intent": "attacking",
+      "pointValue": null,
+      "riskLevel": null,
+      "energyCost": null,
+      "proficiency": 4,
+      "confidence": 4,
+      "notes": "Strong positional control. Americana and armbar reliable. Need S-mount path for higher percentage finishes.",
+      "focus": "maintain mount under bridge; S-mount transition",
+      "source": "bjjgraph+personal"
+    },
+    {
+      "id": "north-south",
+      "name": "North-South",
+      "aspect": "top",
+      "category": "side",
+      "intent": "attacking",
+      "pointValue": null,
+      "riskLevel": null,
+      "energyCost": null,
+      "proficiency": 2,
+      "confidence": 2,
+      "notes": "",
+      "focus": "",
+      "source": "bjjgraph+personal"
+    },
+    {
+      "id": "omoplata-control",
+      "name": "Omoplata Control",
+      "aspect": "bottom",
+      "category": "submission",
+      "intent": "attacking",
+      "pointValue": null,
+      "riskLevel": null,
+      "energyCost": null,
+      "proficiency": 2,
+      "confidence": 2,
+      "notes": "",
+      "focus": "",
+      "source": "bjjgraph+personal"
+    },
+    {
+      "id": "open-guard",
+      "name": "Open Guard",
+      "aspect": "bottom",
+      "category": "guard",
+      "intent": "attacking",
+      "pointValue": null,
+      "riskLevel": null,
+      "energyCost": null,
+      "proficiency": 3,
+      "confidence": 3,
+      "notes": "Comfortable with collar-sleeve frames. Struggle when opponent stands and grips both ankles.",
+      "focus": "recover closed or enter DLR under pressure",
+      "source": "bjjgraph+personal"
+    },
+    {
+      "id": "rubber-guard",
+      "name": "Rubber Guard",
+      "aspect": "bottom",
+      "category": "guard",
+      "intent": "attacking",
+      "pointValue": null,
+      "riskLevel": null,
+      "energyCost": null,
+      "proficiency": 2,
+      "confidence": 2,
+      "notes": "",
+      "focus": "",
+      "source": "bjjgraph+personal"
+    },
+    {
+      "id": "s-mount",
+      "name": "S Mount",
+      "aspect": "top",
+      "category": "mount",
+      "intent": "attacking",
+      "pointValue": null,
+      "riskLevel": null,
+      "energyCost": null,
+      "proficiency": 2,
+      "confidence": 2,
+      "notes": "",
+      "focus": "",
+      "source": "bjjgraph+personal"
+    },
+    {
+      "id": "side-control",
+      "name": "Side Control",
+      "aspect": "top",
+      "category": "side",
+      "intent": "attacking",
+      "pointValue": null,
+      "riskLevel": null,
+      "energyCost": null,
+      "proficiency": 4,
+      "confidence": 3,
+      "notes": "Good pressure and north-south transitions. Sometimes stall without a clear attack chain.",
+      "focus": "kimura / mount / knee-on-belly decision tree",
+      "source": "bjjgraph+personal"
+    },
+    {
+      "id": "single-leg-x-guard",
+      "name": "Single Leg X-Guard",
+      "aspect": "bottom",
+      "category": "guard",
+      "intent": "attacking",
+      "pointValue": null,
+      "riskLevel": null,
+      "energyCost": null,
+      "proficiency": 2,
+      "confidence": 2,
+      "notes": "",
+      "focus": "",
+      "source": "bjjgraph+personal"
+    },
+    {
+      "id": "spider-guard",
+      "name": "Spider Guard",
+      "aspect": "bottom",
+      "category": "guard",
+      "intent": "attacking",
+      "pointValue": null,
+      "riskLevel": null,
+      "energyCost": null,
+      "proficiency": 2,
+      "confidence": 2,
+      "notes": "",
+      "focus": "",
+      "source": "bjjgraph+personal"
+    },
+    {
+      "id": "standing-position",
+      "name": "Standing Position",
+      "aspect": "neutral",
+      "category": "standing",
+      "intent": "neutral",
+      "pointValue": null,
+      "riskLevel": null,
+      "energyCost": null,
+      "proficiency": 2,
+      "confidence": 2,
+      "notes": "Prefer pulling guard. Double leg timing improving but clinch entries are reactive.",
+      "focus": "clinch entries and guard pull timing",
+      "source": "bjjgraph+personal"
+    },
+    {
+      "id": "technical-mount",
+      "name": "Technical Mount",
+      "aspect": "top",
+      "category": "mount",
+      "intent": "attacking",
+      "pointValue": null,
+      "riskLevel": null,
+      "energyCost": null,
+      "proficiency": 2,
+      "confidence": 2,
+      "notes": "",
+      "focus": "",
+      "source": "bjjgraph+personal"
+    },
+    {
+      "id": "triangle-control",
+      "name": "Triangle Control",
+      "aspect": "bottom",
+      "category": "submission",
+      "intent": "attacking",
+      "pointValue": null,
+      "riskLevel": null,
+      "energyCost": null,
+      "proficiency": 3,
+      "confidence": 3,
+      "notes": "Closed guard triangle is go-to. Angle adjustment still inconsistent against strong posture.",
+      "focus": "cut angle earlier; omoplata bailout",
+      "source": "bjjgraph+personal"
+    },
+    {
+      "id": "truck",
+      "name": "Truck",
+      "aspect": "top",
+      "category": "legs",
+      "intent": "attacking",
+      "pointValue": null,
+      "riskLevel": null,
+      "energyCost": null,
+      "proficiency": 2,
+      "confidence": 2,
+      "notes": "",
+      "focus": "",
+      "source": "bjjgraph+personal"
+    },
+    {
+      "id": "turtle",
+      "name": "Turtle",
+      "aspect": "bottom",
+      "category": "turtle",
+      "intent": "defending",
+      "pointValue": null,
+      "riskLevel": null,
+      "energyCost": null,
+      "proficiency": 2,
+      "confidence": 1,
+      "notes": "Defensive island \u2014 get stuck here with few reliable outs. Opponent takes back easily.",
+      "focus": "granby / sit-out / reverse engineer to guard",
+      "source": "bjjgraph+personal"
+    },
+    {
+      "id": "x-guard",
+      "name": "X-Guard",
+      "aspect": "bottom",
+      "category": "guard",
+      "intent": "attacking",
+      "pointValue": null,
+      "riskLevel": null,
+      "energyCost": null,
+      "proficiency": 2,
+      "confidence": 1,
+      "notes": "Technical understanding from watching instructionals; live entries almost never happen.",
+      "focus": "butterfly \u2192 x-guard entry under pressure",
+      "source": "bjjgraph+personal"
+    },
+    {
+      "id": "z-guard",
+      "name": "Z-Guard",
+      "aspect": "bottom",
+      "category": "guard",
+      "intent": "defending",
+      "pointValue": null,
+      "riskLevel": null,
+      "energyCost": null,
+      "proficiency": 2,
+      "confidence": 2,
+      "notes": "",
+      "focus": "",
+      "source": "bjjgraph+personal"
+    }
+  ],
+  "transitions": [
+    {
+      "id": "deashi-harai",
+      "name": "Deashi Harai",
+      "from": "standing-position",
+      "to": "side-control",
+      "successRate": 60.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "omoplata-sweep",
+      "name": "Omoplata Sweep",
+      "from": "closed-guard",
+      "to": "mount",
+      "successRate": 55.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "s-mount-armbar-setup",
+      "name": "S Mount Armbar Setup",
+      "from": "s-mount",
+      "to": "armbar-control",
+      "successRate": 55.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "open-guard-to-deep-half",
+      "name": "Open Guard to Deep Half",
+      "from": "open-guard",
+      "to": "deep-half-guard",
+      "successRate": 55.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "standing-escape-from-x-guard",
+      "name": "Standing Escape from X-Guard",
+      "from": "x-guard",
+      "to": "standing-position",
+      "successRate": 55.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "rolling-escape-from-anaconda",
+      "name": "Rolling Escape from Anaconda",
+      "from": "anaconda-control",
+      "to": "turtle",
+      "successRate": 50.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "turtle-to-standing",
+      "name": "Turtle to Standing",
+      "from": "turtle",
+      "to": "standing-position",
+      "successRate": 60.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "lasso-guard-backstep-pass",
+      "name": "Lasso Guard Backstep Pass",
+      "from": "lasso-guard",
+      "to": "side-control",
+      "successRate": 55.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "darce-choke",
+      "name": "Darce Choke",
+      "from": "darce-control",
+      "to": "game-over",
+      "successRate": 62.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "ghost-escape-from-side-control",
+      "name": "Ghost Escape from Side Control",
+      "from": "side-control",
+      "to": "open-guard",
+      "successRate": 55.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "frame-and-shrimp-from-s-mount",
+      "name": "Frame and Shrimp from S Mount",
+      "from": "s-mount",
+      "to": "half-guard",
+      "successRate": 45.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "spider-sweep",
+      "name": "Spider Sweep",
+      "from": "spider-guard",
+      "to": "mount",
+      "successRate": 55.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "backstep-from-single-leg-x",
+      "name": "Backstep from Single Leg X",
+      "from": "single-leg-x-guard",
+      "to": "side-control",
+      "successRate": 55.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "butterfly-sweep",
+      "name": "Butterfly Sweep",
+      "from": "butterfly-guard",
+      "to": "mount",
+      "successRate": 62.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "darce-from-turtle",
+      "name": "Darce from Turtle",
+      "from": "turtle",
+      "to": "darce-control",
+      "successRate": 60.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "hip-escape-from-side-control",
+      "name": "Hip Escape from Side Control",
+      "from": "side-control",
+      "to": "half-guard",
+      "successRate": 40.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "heel-drag-escape",
+      "name": "Heel Drag Escape",
+      "from": "mount",
+      "to": "half-guard",
+      "successRate": 55.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "gift-wrap-transition",
+      "name": "Gift Wrap Transition",
+      "from": "high-mount",
+      "to": "gift-wrap",
+      "successRate": 58.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "arm-triangle-from-top",
+      "name": "Arm Triangle from Top",
+      "from": "side-control",
+      "to": "game-over",
+      "successRate": 55.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "anaconda-grip-break-to-front-headlock",
+      "name": "Anaconda Grip Break to Front Headlock",
+      "from": "anaconda-control",
+      "to": "front-headlock",
+      "successRate": 55.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "single-leg-x-sweep",
+      "name": "Single Leg X Sweep",
+      "from": "single-leg-x-guard",
+      "to": "standing-position",
+      "successRate": 78.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "arm-triangle-from-front-headlock",
+      "name": "Arm Triangle from Front Headlock",
+      "from": "front-headlock",
+      "to": "side-control",
+      "successRate": 58.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "stack-pass",
+      "name": "Stack Pass",
+      "from": "closed-guard",
+      "to": "side-control",
+      "successRate": 62.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "leg-drag-to-back-take",
+      "name": "Leg Drag to Back Take",
+      "from": "leg-drag-control",
+      "to": "back-control",
+      "successRate": 58.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "50-50-guard-to-single-leg-x-guard",
+      "name": "50-50 Guard to Single Leg X-Guard",
+      "from": "50-50-guard",
+      "to": "single-leg-x-guard",
+      "successRate": 55.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "arm-in-guillotine-variation",
+      "name": "Arm in Guillotine Variation",
+      "from": "guillotine-control",
+      "to": "game-over",
+      "successRate": 55.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "stack-pass-from-mission-control",
+      "name": "Stack Pass from Mission Control",
+      "from": "mission-control",
+      "to": "half-guard",
+      "successRate": 40.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "bolo-sweep",
+      "name": "Bolo Sweep",
+      "from": "de-la-riva-guard",
+      "to": "back-control",
+      "successRate": 55.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "leg-drag-from-headquarters",
+      "name": "Leg Drag from Headquarters",
+      "from": "headquarters-position",
+      "to": "leg-drag-control",
+      "successRate": 55.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "technical-mount-to-s-mount",
+      "name": "Technical Mount to S Mount",
+      "from": "technical-mount",
+      "to": "s-mount",
+      "successRate": 55.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "homer-simpson-sweep",
+      "name": "Homer Simpson Sweep",
+      "from": "deep-half-guard",
+      "to": "mount",
+      "successRate": 55.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "x-guard-technical-stand-up",
+      "name": "X-Guard Technical Stand Up",
+      "from": "x-guard",
+      "to": "standing-position",
+      "successRate": 55.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "bridge-to-mount-from-high-mount",
+      "name": "Bridge to Mount from High Mount",
+      "from": "high-mount",
+      "to": "mount",
+      "successRate": 55.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "guard-recovery-from-inside-ashi-garami",
+      "name": "Guard Recovery from Inside Ashi-Garami",
+      "from": "inside-ashi-garami",
+      "to": "open-guard",
+      "successRate": 40.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "toreando-from-headquarters",
+      "name": "Toreando from Headquarters",
+      "from": "headquarters-position",
+      "to": "side-control",
+      "successRate": 55.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "granby-to-closed-guard",
+      "name": "Granby to Closed Guard",
+      "from": "turtle",
+      "to": "closed-guard",
+      "successRate": 58.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "switch-to-triangle",
+      "name": "Switch to Triangle",
+      "from": "closed-guard",
+      "to": "triangle-control",
+      "successRate": 55.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "heel-hook",
+      "name": "Heel Hook",
+      "from": "ashi-garami",
+      "to": "game-over",
+      "successRate": 45.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "heel-grab-sweep",
+      "name": "Heel Grab Sweep",
+      "from": "single-leg-x-guard",
+      "to": "side-control",
+      "successRate": 68.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "knee-pin-from-x-guard",
+      "name": "Knee Pin from X-Guard",
+      "from": "x-guard",
+      "to": "half-guard",
+      "successRate": 55.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "z-guard-pass",
+      "name": "Z-Guard Pass",
+      "from": "z-guard",
+      "to": "side-control",
+      "successRate": 50.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "elevator-sweep",
+      "name": "Elevator Sweep",
+      "from": "butterfly-guard",
+      "to": "mount",
+      "successRate": 58.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "sit-out-from-turtle",
+      "name": "Sit Out from Turtle",
+      "from": "turtle",
+      "to": "half-guard",
+      "successRate": 45.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "butterfly-guard-pull",
+      "name": "Butterfly Guard Pull",
+      "from": "standing-position",
+      "to": "butterfly-guard",
+      "successRate": 55.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "bridge-escape-from-s-mount",
+      "name": "Bridge Escape from S Mount",
+      "from": "s-mount",
+      "to": "closed-guard",
+      "successRate": 30.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "bridge-escape-from-kesa-gatame",
+      "name": "Bridge Escape from Kesa Gatame",
+      "from": "kesa-gatame",
+      "to": "half-guard",
+      "successRate": 40.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "sprawl-defense-from-standing",
+      "name": "Sprawl Defense from Standing",
+      "from": "standing-position",
+      "to": "front-headlock",
+      "successRate": 55.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "100-percent-sweep",
+      "name": "100% Sweep",
+      "from": "closed-guard",
+      "to": "mount",
+      "successRate": 50.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "tomahawk-sweep",
+      "name": "Tomahawk Sweep",
+      "from": "x-guard",
+      "to": "mount",
+      "successRate": 58.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "far-side-armbar-from-kob",
+      "name": "Far Side Armbar from KOB",
+      "from": "knee-on-belly",
+      "to": "armbar-control",
+      "successRate": 55.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "high-crotch",
+      "name": "High Crotch",
+      "from": "clinch",
+      "to": "side-control",
+      "successRate": 60.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "50-50-guard-to-inside-ashi",
+      "name": "50-50 Guard to Inside Ashi",
+      "from": "50-50-guard",
+      "to": "inside-ashi-garami",
+      "successRate": 58.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "jumping-guard",
+      "name": "Jumping Guard",
+      "from": "standing-position",
+      "to": "closed-guard",
+      "successRate": 55.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "inverted-triangle",
+      "name": "Inverted Triangle",
+      "from": "triangle-control",
+      "to": "game-over",
+      "successRate": 60.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "two-on-one-to-back-take",
+      "name": "Two-on-One to Back Take",
+      "from": "clinch",
+      "to": "back-control",
+      "successRate": 55.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "half-guard-pass",
+      "name": "Half Guard Pass",
+      "from": "half-guard",
+      "to": "side-control",
+      "successRate": 70.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "slx-to-ashi-garami",
+      "name": "SLX to Ashi Garami",
+      "from": "single-leg-x-guard",
+      "to": "inside-ashi-garami",
+      "successRate": 55.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "leg-drag-to-darce-setup",
+      "name": "Leg Drag to Darce Setup",
+      "from": "leg-drag-control",
+      "to": "darce-control",
+      "successRate": 58.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "knee-slice-from-knee-shield",
+      "name": "Knee Slice from Knee Shield",
+      "from": "knee-shield-half-guard",
+      "to": "side-control",
+      "successRate": 55.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "crucifix-choke-defense",
+      "name": "Crucifix Choke Defense",
+      "from": "crucifix",
+      "to": "turtle",
+      "successRate": 45.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "re-pull-half-guard-from-dogfight",
+      "name": "Re-pull Half Guard from Dogfight",
+      "from": "dogfight-position",
+      "to": "half-guard",
+      "successRate": 55.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "standing-up-from-ashi-garami",
+      "name": "Standing Up from Ashi Garami",
+      "from": "ashi-garami",
+      "to": "standing-position",
+      "successRate": 55.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "leg-drag-escape-to-closed-guard",
+      "name": "Leg Drag Escape to Closed Guard",
+      "from": "leg-drag-control",
+      "to": "closed-guard",
+      "successRate": 58.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "kosoto-gari",
+      "name": "Kosoto Gari",
+      "from": "standing-position",
+      "to": "side-control",
+      "successRate": 58.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "x-guard-to-ashi-garami",
+      "name": "X-Guard to Ashi Garami",
+      "from": "x-guard",
+      "to": "inside-ashi-garami",
+      "successRate": 58.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "turtle-to-back-take",
+      "name": "Turtle to Back Take",
+      "from": "turtle",
+      "to": "back-control",
+      "successRate": 68.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "mount-to-knee-on-belly",
+      "name": "Mount to Knee on Belly",
+      "from": "mount",
+      "to": "knee-on-belly",
+      "successRate": 60.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "ouchi-gari",
+      "name": "Ouchi Gari",
+      "from": "standing-position",
+      "to": "side-control",
+      "successRate": 60.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "armbar-from-crucifix",
+      "name": "Armbar from Crucifix",
+      "from": "crucifix",
+      "to": "armbar-control",
+      "successRate": 62.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "standing-up-from-inside-ashi",
+      "name": "Standing Up from Inside Ashi",
+      "from": "inside-ashi-garami",
+      "to": "standing-position",
+      "successRate": 55.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "re-flatten-from-dogfight",
+      "name": "Re-flatten from Dogfight",
+      "from": "dogfight-position",
+      "to": "half-guard",
+      "successRate": 55.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "single-leg-takedown",
+      "name": "Single Leg Takedown",
+      "from": "clinch",
+      "to": "side-control",
+      "successRate": 60.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "double-under-pass",
+      "name": "Double Under Pass",
+      "from": "open-guard",
+      "to": "side-control",
+      "successRate": 68.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "counter-entangle-to-50-50-from-ashi",
+      "name": "Counter Entangle to 50-50 from Ashi",
+      "from": "inside-ashi-garami",
+      "to": "50-50-guard",
+      "successRate": 55.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "gift-wrap",
+      "name": "Gift Wrap",
+      "from": "mount",
+      "to": "gift-wrap",
+      "successRate": 58.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "anaconda-to-side-control",
+      "name": "Anaconda to Side Control",
+      "from": "anaconda-control",
+      "to": "side-control",
+      "successRate": 55.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "combat-base-to-headquarters",
+      "name": "Combat Base to Headquarters",
+      "from": "combat-base",
+      "to": "headquarters-position",
+      "successRate": 55.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "side-control-escape",
+      "name": "Side Control Escape",
+      "from": "side-control",
+      "to": "closed-guard",
+      "successRate": 60.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "truck-to-back-control",
+      "name": "Truck to Back Control",
+      "from": "truck",
+      "to": "back-control",
+      "successRate": 55.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "triangle-from-guard",
+      "name": "Triangle from Guard",
+      "from": "mission-control",
+      "to": "triangle-control",
+      "successRate": 58.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "extract-legs-and-stand-up",
+      "name": "Extract legs and stand up",
+      "from": "50-50-guard",
+      "to": "open-guard",
+      "successRate": 58.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "firemans-carry",
+      "name": "Fireman's Carry",
+      "from": "clinch",
+      "to": "side-control",
+      "successRate": 60.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "forward-drive-sweep-from-dogfight",
+      "name": "Forward Drive Sweep from Dogfight",
+      "from": "dogfight-position",
+      "to": "mount",
+      "successRate": 55.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "clock-choke",
+      "name": "Clock Choke",
+      "from": "turtle",
+      "to": "game-over",
+      "successRate": 58.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "turtle-from-side-control-bottom",
+      "name": "Turtle from Side Control Bottom",
+      "from": "side-control",
+      "to": "turtle",
+      "successRate": 55.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "posture-up-from-triangle",
+      "name": "Posture Up from Triangle",
+      "from": "triangle-control",
+      "to": "open-guard",
+      "successRate": 55.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "guard-pull",
+      "name": "Guard Pull",
+      "from": "standing-position",
+      "to": "closed-guard",
+      "successRate": 75.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "level-change-takedown",
+      "name": "Level Change Takedown",
+      "from": "standing-position",
+      "to": "side-control",
+      "successRate": 55.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "stand-up-from-combat-base",
+      "name": "Stand Up from Combat Base",
+      "from": "combat-base",
+      "to": "standing-position",
+      "successRate": 55.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "mission-control-entry-from-rubber-guard",
+      "name": "Mission Control Entry from Rubber Guard",
+      "from": "rubber-guard",
+      "to": "mission-control",
+      "successRate": 55.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "body-lock-takedown",
+      "name": "Body Lock Takedown",
+      "from": "body-lock",
+      "to": "side-control",
+      "successRate": 55.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "knee-slice-from-half",
+      "name": "Knee Slice from Half",
+      "from": "half-guard",
+      "to": "side-control",
+      "successRate": 68.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "collar-drag",
+      "name": "Collar Drag",
+      "from": "standing-position",
+      "to": "back-control",
+      "successRate": 55.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "sweep-from-honey-hole",
+      "name": "Sweep from Honey Hole",
+      "from": "honey-hole",
+      "to": "side-control",
+      "successRate": 30.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "truck-entry",
+      "name": "Truck Entry",
+      "from": "turtle",
+      "to": "truck",
+      "successRate": 58.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "float-passing",
+      "name": "Float Passing",
+      "from": "open-guard",
+      "to": "side-control",
+      "successRate": 58.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "ten-finger-guillotine-variation",
+      "name": "Ten Finger Guillotine Variation",
+      "from": "guillotine-control",
+      "to": "game-over",
+      "successRate": 55.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "pass-k-guard",
+      "name": "Pass K-Guard",
+      "from": "k-guard",
+      "to": "side-control",
+      "successRate": 45.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "inversion-escape",
+      "name": "Inversion Escape",
+      "from": "honey-hole",
+      "to": "open-guard",
+      "successRate": 58.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "sprawl",
+      "name": "Sprawl",
+      "from": "standing-position",
+      "to": "front-headlock",
+      "successRate": 75.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "back-take-from-anaconda",
+      "name": "Back Take from Anaconda",
+      "from": "anaconda-control",
+      "to": "back-control",
+      "successRate": 55.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "stack-defense-from-omoplata",
+      "name": "Stack Defense from Omoplata",
+      "from": "omoplata-control",
+      "to": "half-guard",
+      "successRate": 50.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "standing-up-from-combat-base",
+      "name": "Standing Up from Combat Base",
+      "from": "combat-base",
+      "to": "standing-position",
+      "successRate": 55.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "arm-triangle-setup",
+      "name": "Arm Triangle Setup",
+      "from": "north-south",
+      "to": "side-control",
+      "successRate": 58.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "triangle-setup",
+      "name": "Triangle Setup",
+      "from": "closed-guard",
+      "to": "triangle-control",
+      "successRate": 60.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "headquarters-pass",
+      "name": "Headquarters Pass",
+      "from": "headquarters-position",
+      "to": "side-control",
+      "successRate": 72.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "back-door-escape-from-half-guard",
+      "name": "Back Door Escape from Half Guard",
+      "from": "half-guard",
+      "to": "turtle",
+      "successRate": 55.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "leg-drag-pass",
+      "name": "Leg Drag Pass",
+      "from": "open-guard",
+      "to": "side-control",
+      "successRate": 68.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "hand-fight-to-turtle-from-back",
+      "name": "Hand Fight to Turtle from Back",
+      "from": "back-control",
+      "to": "turtle",
+      "successRate": 55.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "scissor-sweep",
+      "name": "Scissor Sweep",
+      "from": "closed-guard",
+      "to": "mount",
+      "successRate": 75.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "single-leg-to-back-take",
+      "name": "Single Leg to Back Take",
+      "from": "standing-position",
+      "to": "back-control",
+      "successRate": 55.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "backstep-from-deep-half",
+      "name": "Backstep from Deep Half",
+      "from": "deep-half-guard",
+      "to": "back-control",
+      "successRate": 55.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "deep-half-entry-from-half-guard",
+      "name": "Deep Half Entry from Half Guard",
+      "from": "half-guard",
+      "to": "deep-half-guard",
+      "successRate": 55.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "side-control-to-kesa-gatame",
+      "name": "Side Control to Kesa Gatame",
+      "from": "side-control",
+      "to": "kesa-gatame",
+      "successRate": 72.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "tai-otoshi",
+      "name": "Tai Otoshi",
+      "from": "standing-position",
+      "to": "side-control",
+      "successRate": 60.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "crossface-pass",
+      "name": "Crossface Pass",
+      "from": "half-guard",
+      "to": "side-control",
+      "successRate": 65.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "technical-mount-to-mount",
+      "name": "Technical Mount to Mount",
+      "from": "technical-mount",
+      "to": "mount",
+      "successRate": 55.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "kosoto-gake",
+      "name": "Kosoto Gake",
+      "from": "standing-position",
+      "to": "side-control",
+      "successRate": 55.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "anaconda-setup",
+      "name": "Anaconda Setup",
+      "from": "front-headlock",
+      "to": "anaconda-control",
+      "successRate": 65.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "high-mount-to-s-mount",
+      "name": "High Mount to S Mount",
+      "from": "high-mount",
+      "to": "s-mount",
+      "successRate": 55.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "roll-to-turtle",
+      "name": "Roll to Turtle",
+      "from": "side-control",
+      "to": "turtle",
+      "successRate": 55.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "knee-shield-to-closed-guard",
+      "name": "Knee Shield to Closed Guard",
+      "from": "knee-shield-half-guard",
+      "to": "closed-guard",
+      "successRate": 55.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "pummeling-escape-from-body-lock",
+      "name": "Pummeling Escape from Body Lock",
+      "from": "body-lock",
+      "to": "clinch",
+      "successRate": 45.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "kimura-on-trapped-arm",
+      "name": "Kimura on Trapped Arm",
+      "from": "gift-wrap",
+      "to": "game-over",
+      "successRate": 58.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "pendulum-sweep",
+      "name": "Pendulum Sweep",
+      "from": "closed-guard",
+      "to": "mount",
+      "successRate": 68.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "guard-recovery-from-combat-base",
+      "name": "Guard Recovery from Combat Base",
+      "from": "combat-base",
+      "to": "closed-guard",
+      "successRate": 50.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "spider-guard-to-omoplata",
+      "name": "Spider Guard to Omoplata",
+      "from": "spider-guard",
+      "to": "omoplata-control",
+      "successRate": 52.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "half-guard-to-x-guard",
+      "name": "Half Guard to X-Guard",
+      "from": "half-guard",
+      "to": "x-guard",
+      "successRate": 55.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "step-over-from-x-guard",
+      "name": "Step Over from X-Guard",
+      "from": "x-guard",
+      "to": "side-control",
+      "successRate": 55.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "arm-drag-to-back",
+      "name": "Arm Drag to Back",
+      "from": "butterfly-guard",
+      "to": "back-control",
+      "successRate": 58.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "back-take-from-50-50",
+      "name": "Back Take from 50-50",
+      "from": "50-50-guard",
+      "to": "back-control",
+      "successRate": 58.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "hand-fighting-from-back",
+      "name": "Hand Fighting from Back",
+      "from": "back-control",
+      "to": "turtle",
+      "successRate": 58.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "tripod-sweep",
+      "name": "Tripod Sweep",
+      "from": "spider-guard",
+      "to": "standing-position",
+      "successRate": 58.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "leg-drag-counter-to-half-guard",
+      "name": "Leg Drag Counter to Half Guard",
+      "from": "leg-drag-control",
+      "to": "half-guard",
+      "successRate": 48.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "darce-to-anaconda-switch",
+      "name": "Darce to Anaconda Switch",
+      "from": "darce-control",
+      "to": "anaconda-control",
+      "successRate": 55.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "armbar-on-free-arm",
+      "name": "Armbar on Free Arm",
+      "from": "gift-wrap",
+      "to": "armbar-control",
+      "successRate": 58.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "leg-extraction-to-combat-base",
+      "name": "Leg Extraction to Combat Base",
+      "from": "lockdown",
+      "to": "combat-base",
+      "successRate": 55.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "frame-and-shrimp-to-guard",
+      "name": "Frame and Shrimp to Guard",
+      "from": "leg-drag-control",
+      "to": "open-guard",
+      "successRate": 55.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "russian-tie-to-back-take",
+      "name": "Russian Tie to Back Take",
+      "from": "standing-position",
+      "to": "back-control",
+      "successRate": 55.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "sweep-from-combat-base",
+      "name": "Sweep from Combat Base",
+      "from": "combat-base",
+      "to": "mount",
+      "successRate": 42.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "guard-pull-from-clinch",
+      "name": "Guard Pull from Clinch",
+      "from": "clinch",
+      "to": "closed-guard",
+      "successRate": 55.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "guillotine-escape-via-posture",
+      "name": "Guillotine Escape via Posture",
+      "from": "guillotine-control",
+      "to": "half-guard",
+      "successRate": 55.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "backstep-from-de-la-riva",
+      "name": "Backstep from De La Riva",
+      "from": "de-la-riva-guard",
+      "to": "headquarters-position",
+      "successRate": 45.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "armbar-defense",
+      "name": "Armbar Defense",
+      "from": "armbar-control",
+      "to": "closed-guard",
+      "successRate": 52.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "omoplata-to-back",
+      "name": "Omoplata to Back",
+      "from": "omoplata-control",
+      "to": "back-control",
+      "successRate": 60.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "back-turn-from-technical-mount",
+      "name": "Back Turn from Technical Mount",
+      "from": "technical-mount",
+      "to": "back-control",
+      "successRate": 45.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "japanese-necktie-setup",
+      "name": "Japanese Necktie Setup",
+      "from": "front-headlock",
+      "to": "game-over",
+      "successRate": 50.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "butterfly-smash",
+      "name": "Butterfly Smash",
+      "from": "butterfly-guard",
+      "to": "side-control",
+      "successRate": 68.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "x-pass",
+      "name": "X Pass",
+      "from": "half-guard",
+      "to": "side-control",
+      "successRate": 65.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "hip-escape-from-truck",
+      "name": "Hip Escape from Truck",
+      "from": "truck",
+      "to": "half-guard",
+      "successRate": 45.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "turn-into-opponent-from-back",
+      "name": "Turn into Opponent from Back",
+      "from": "back-control",
+      "to": "closed-guard",
+      "successRate": 55.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "half-guard-recovery",
+      "name": "Half Guard Recovery",
+      "from": "leg-drag-control",
+      "to": "knee-shield-half-guard",
+      "successRate": 55.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "x-guard-sweep",
+      "name": "X-Guard Sweep",
+      "from": "x-guard",
+      "to": "combat-base",
+      "successRate": 57.9,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "technical-stand-up-from-open-guard",
+      "name": "Technical Stand Up from Open Guard",
+      "from": "open-guard",
+      "to": "standing-position",
+      "successRate": 55.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "posture-recovery-from-mission-control",
+      "name": "Posture Recovery from Mission Control",
+      "from": "mission-control",
+      "to": "closed-guard",
+      "successRate": 45.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "rubber-guard-to-closed-guard",
+      "name": "Rubber Guard to Closed Guard",
+      "from": "rubber-guard",
+      "to": "closed-guard",
+      "successRate": 55.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "knee-torque-sweep",
+      "name": "Knee Torque Sweep",
+      "from": "half-guard",
+      "to": "mount",
+      "successRate": 55.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "kimura-to-back-take",
+      "name": "Kimura to Back Take",
+      "from": "kimura-trap",
+      "to": "back-control",
+      "successRate": 58.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "kob-to-mount",
+      "name": "KOB to Mount",
+      "from": "knee-on-belly",
+      "to": "mount",
+      "successRate": 55.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "hip-escape-to-guard",
+      "name": "Hip Escape to Guard",
+      "from": "gift-wrap",
+      "to": "open-guard",
+      "successRate": 55.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "butterfly-pass",
+      "name": "Butterfly Pass",
+      "from": "butterfly-guard",
+      "to": "side-control",
+      "successRate": 58.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "lockdown-escape-to-half-guard-pass",
+      "name": "Lockdown Escape to Half Guard Pass",
+      "from": "lockdown",
+      "to": "side-control",
+      "successRate": 58.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "hook-sweep",
+      "name": "Hook Sweep",
+      "from": "butterfly-guard",
+      "to": "side-control",
+      "successRate": 68.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "deep-half-sweep",
+      "name": "Deep Half Sweep",
+      "from": "deep-half-guard",
+      "to": "side-control",
+      "successRate": 50.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "x-guard-to-single-leg-x",
+      "name": "X-Guard to Single Leg X",
+      "from": "x-guard",
+      "to": "single-leg-x-guard",
+      "successRate": 55.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "triangle-setup-from-de-la-riva",
+      "name": "Triangle Setup from De La Riva",
+      "from": "de-la-riva-guard",
+      "to": "triangle-control",
+      "successRate": 45.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "kouchi-gari",
+      "name": "Kouchi Gari",
+      "from": "clinch",
+      "to": "side-control",
+      "successRate": 58.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "50-50-pass",
+      "name": "50-50 Pass",
+      "from": "50-50-guard",
+      "to": "side-control",
+      "successRate": 58.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "mount-to-technical-mount",
+      "name": "Mount to Technical Mount",
+      "from": "mount",
+      "to": "technical-mount",
+      "successRate": 55.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "kimura-defense",
+      "name": "Kimura Defense",
+      "from": "kimura-trap",
+      "to": "half-guard",
+      "successRate": 60.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "ashi-garami-escape",
+      "name": "Ashi Garami Escape",
+      "from": "ashi-garami",
+      "to": "standing-position",
+      "successRate": 55.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "gift-wrap-from-back",
+      "name": "Gift Wrap from Back",
+      "from": "back-control",
+      "to": "gift-wrap",
+      "successRate": 55.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "standing-to-single-leg-x",
+      "name": "Standing to Single Leg X",
+      "from": "standing-position",
+      "to": "single-leg-x-guard",
+      "successRate": 55.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "armbar-from-north-south",
+      "name": "Armbar from North-South",
+      "from": "north-south",
+      "to": "armbar-control",
+      "successRate": 58.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "underhook-sweep-from-half",
+      "name": "Underhook Sweep from Half",
+      "from": "half-guard",
+      "to": "side-control",
+      "successRate": 58.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "body-lock-takedown-from-clinch",
+      "name": "Body Lock Takedown from Clinch",
+      "from": "clinch",
+      "to": "side-control",
+      "successRate": 55.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "bridge-and-roll",
+      "name": "Bridge and Roll",
+      "from": "mount",
+      "to": "closed-guard",
+      "successRate": 55.4,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "front-headlock-to-back",
+      "name": "Front Headlock to Back",
+      "from": "front-headlock",
+      "to": "back-control",
+      "successRate": 68.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "pass-z-guard",
+      "name": "Pass Z-Guard",
+      "from": "z-guard",
+      "to": "side-control",
+      "successRate": 45.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "high-guard-to-rubber-guard",
+      "name": "High Guard to Rubber Guard",
+      "from": "closed-guard",
+      "to": "rubber-guard",
+      "successRate": 55.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "mount-escape-to-half-guard-back-take",
+      "name": "Mount Escape to Half Guard Back Take",
+      "from": "mount",
+      "to": "back-control",
+      "successRate": 50.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "50-50-entry-from-standing",
+      "name": "50-50 Entry from Standing",
+      "from": "standing-position",
+      "to": "50-50-guard",
+      "successRate": 52.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "leg-drag-to-north-south",
+      "name": "Leg Drag to North-South",
+      "from": "leg-drag-control",
+      "to": "north-south",
+      "successRate": 58.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "back-door-escape",
+      "name": "Back Door Escape",
+      "from": "darce-control",
+      "to": "open-guard",
+      "successRate": 58.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "guard-recovery-from-guillotine-control",
+      "name": "Guard Recovery from Guillotine Control",
+      "from": "guillotine-control",
+      "to": "open-guard",
+      "successRate": 45.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "lasso-guard-pass",
+      "name": "Lasso Guard Pass",
+      "from": "lasso-guard",
+      "to": "side-control",
+      "successRate": 58.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "rolling-to-guard",
+      "name": "Rolling to Guard",
+      "from": "turtle",
+      "to": "closed-guard",
+      "successRate": 75.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "rubber-guard-sweep",
+      "name": "Rubber Guard Sweep",
+      "from": "rubber-guard",
+      "to": "mount",
+      "successRate": 55.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "anaconda-from-turtle",
+      "name": "Anaconda from Turtle",
+      "from": "turtle",
+      "to": "anaconda-control",
+      "successRate": 58.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "leg-drag-to-knee-on-belly",
+      "name": "Leg Drag to Knee on Belly",
+      "from": "leg-drag-control",
+      "to": "knee-on-belly",
+      "successRate": 78.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "turtle-to-guard",
+      "name": "Turtle to Guard",
+      "from": "turtle",
+      "to": "closed-guard",
+      "successRate": 60.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "kimura-counter-via-roll",
+      "name": "Kimura Counter via Roll",
+      "from": "kimura-trap",
+      "to": "closed-guard",
+      "successRate": 55.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "sweep-from-z-guard",
+      "name": "Sweep from Z-Guard",
+      "from": "z-guard",
+      "to": "mount",
+      "successRate": 44.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "side-control-to-knee-on-belly",
+      "name": "Side Control to Knee on Belly",
+      "from": "side-control",
+      "to": "knee-on-belly",
+      "successRate": 55.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "turtle-to-truck-entry",
+      "name": "Turtle to Truck Entry",
+      "from": "turtle",
+      "to": "truck",
+      "successRate": 58.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "half-guard-to-k-guard",
+      "name": "Half Guard to K-Guard",
+      "from": "half-guard",
+      "to": "k-guard",
+      "successRate": 55.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "kob-to-side-control",
+      "name": "KOB to Side Control",
+      "from": "knee-on-belly",
+      "to": "side-control",
+      "successRate": 55.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "anaconda-choke",
+      "name": "Anaconda Choke",
+      "from": "front-headlock",
+      "to": "anaconda-control",
+      "successRate": 65.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "gift-wrap-to-technical-mount",
+      "name": "Gift Wrap to Technical Mount",
+      "from": "gift-wrap",
+      "to": "technical-mount",
+      "successRate": 62.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "omoplata-to-sweep",
+      "name": "Omoplata to Sweep",
+      "from": "omoplata-control",
+      "to": "mount",
+      "successRate": 60.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "snap-down-from-standing",
+      "name": "Snap Down from Standing",
+      "from": "standing-position",
+      "to": "front-headlock",
+      "successRate": 55.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "turtle-to-truck",
+      "name": "Turtle to Truck",
+      "from": "turtle",
+      "to": "truck",
+      "successRate": 60.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "sumi-gaeshi",
+      "name": "Sumi Gaeshi",
+      "from": "standing-position",
+      "to": "mount",
+      "successRate": 55.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "snap-down-from-dogfight",
+      "name": "Snap Down from Dogfight",
+      "from": "dogfight-position",
+      "to": "front-headlock",
+      "successRate": 45.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "sweep-from-knee-shield",
+      "name": "Sweep from Knee Shield",
+      "from": "knee-shield-half-guard",
+      "to": "mount",
+      "successRate": 45.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "z-guard-sweep",
+      "name": "Z-Guard Sweep",
+      "from": "z-guard",
+      "to": "side-control",
+      "successRate": 50.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "scissor-sweep-from-open-guard",
+      "name": "Scissor Sweep from Open Guard",
+      "from": "open-guard",
+      "to": "mount",
+      "successRate": 55.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "closed-guard-to-omoplata",
+      "name": "Closed Guard to Omoplata",
+      "from": "closed-guard",
+      "to": "omoplata-control",
+      "successRate": 52.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "kimura-from-half-guard",
+      "name": "Kimura from Half Guard",
+      "from": "half-guard",
+      "to": "kimura-trap",
+      "successRate": 62.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "balloon-sweep",
+      "name": "Balloon Sweep",
+      "from": "closed-guard",
+      "to": "mount",
+      "successRate": 58.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "triangle-from-spider-guard",
+      "name": "Triangle from Spider Guard",
+      "from": "spider-guard",
+      "to": "triangle-control",
+      "successRate": 62.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "short-choke-attack",
+      "name": "Short Choke Attack",
+      "from": "gift-wrap",
+      "to": "game-over",
+      "successRate": 58.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "trap-and-roll-from-high-mount",
+      "name": "Trap and Roll from High Mount",
+      "from": "high-mount",
+      "to": "half-guard",
+      "successRate": 35.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "break-clinch",
+      "name": "Break Clinch",
+      "from": "clinch",
+      "to": "standing-position",
+      "successRate": 55.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "underhook-from-knee-shield",
+      "name": "Underhook from Knee Shield",
+      "from": "knee-shield-half-guard",
+      "to": "dogfight-position",
+      "successRate": 55.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "frame-escape-from-darce",
+      "name": "Frame Escape from Darce",
+      "from": "darce-control",
+      "to": "half-guard",
+      "successRate": 40.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "bridge-from-technical-mount",
+      "name": "Bridge from Technical Mount",
+      "from": "technical-mount",
+      "to": "half-guard",
+      "successRate": 35.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "standing-escape-from-slx",
+      "name": "Standing Escape from SLX",
+      "from": "single-leg-x-guard",
+      "to": "standing-position",
+      "successRate": 55.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "rolling-back-take",
+      "name": "Rolling Back Take",
+      "from": "turtle",
+      "to": "back-control",
+      "successRate": 72.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "smash-pass",
+      "name": "Smash Pass",
+      "from": "half-guard",
+      "to": "side-control",
+      "successRate": 60.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "pass-to-side-control",
+      "name": "Pass to Side Control",
+      "from": "50-50-guard",
+      "to": "side-control",
+      "successRate": 58.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "front-headlock-to-darce",
+      "name": "Front Headlock to Darce",
+      "from": "front-headlock",
+      "to": "darce-control",
+      "successRate": 55.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "elbow-escape-from-mount",
+      "name": "Elbow Escape from Mount",
+      "from": "mount",
+      "to": "half-guard",
+      "successRate": 55.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "back-control-to-crucifix",
+      "name": "Back Control to Crucifix",
+      "from": "back-control",
+      "to": "crucifix",
+      "successRate": 58.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "waiter-sweep",
+      "name": "Waiter Sweep",
+      "from": "butterfly-guard",
+      "to": "side-control",
+      "successRate": 68.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "triangle-to-omoplata",
+      "name": "Triangle to Omoplata",
+      "from": "triangle-control",
+      "to": "omoplata-control",
+      "successRate": 55.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "trap-and-roll-from-mount",
+      "name": "Trap and Roll from Mount",
+      "from": "mount",
+      "to": "closed-guard",
+      "successRate": 45.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "lasso-guard-stack-pass",
+      "name": "Lasso Guard Stack Pass",
+      "from": "lasso-guard",
+      "to": "side-control",
+      "successRate": 55.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "harai-goshi",
+      "name": "Harai Goshi",
+      "from": "standing-position",
+      "to": "side-control",
+      "successRate": 60.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "sprawl-defense",
+      "name": "Sprawl Defense",
+      "from": "standing-position",
+      "to": "front-headlock",
+      "successRate": 75.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "peruvian-necktie-setup",
+      "name": "Peruvian Necktie Setup",
+      "from": "front-headlock",
+      "to": "game-over",
+      "successRate": 42.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "takedown-from-bottom",
+      "name": "Takedown from Bottom",
+      "from": "standing-position",
+      "to": "side-control",
+      "successRate": 55.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "pressure-pass",
+      "name": "Pressure Pass",
+      "from": "combat-base",
+      "to": "side-control",
+      "successRate": 72.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "back-take-from-armbar",
+      "name": "Back Take from Armbar",
+      "from": "armbar-control",
+      "to": "back-control",
+      "successRate": 55.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "closed-guard-to-triangle",
+      "name": "Closed Guard to Triangle",
+      "from": "closed-guard",
+      "to": "triangle-control",
+      "successRate": 50.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "guard-recovery-from-spider-guard",
+      "name": "Guard Recovery from Spider Guard",
+      "from": "spider-guard",
+      "to": "closed-guard",
+      "successRate": 50.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "knee-slice-from-deep-half",
+      "name": "Knee Slice from Deep Half",
+      "from": "deep-half-guard",
+      "to": "side-control",
+      "successRate": 50.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "step-over-escape",
+      "name": "Step Over Escape",
+      "from": "darce-control",
+      "to": "open-guard",
+      "successRate": 58.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "whizzer-from-deep-half",
+      "name": "Whizzer from Deep Half",
+      "from": "deep-half-guard",
+      "to": "side-control",
+      "successRate": 55.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "crossface-from-dogfight",
+      "name": "Crossface from Dogfight",
+      "from": "dogfight-position",
+      "to": "side-control",
+      "successRate": 55.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "arm-triangle",
+      "name": "Arm Triangle",
+      "from": "high-mount",
+      "to": "darce-control",
+      "successRate": 62.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "roll-defense-from-anaconda",
+      "name": "Roll Defense from Anaconda",
+      "from": "anaconda-control",
+      "to": "turtle",
+      "successRate": 40.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "single-leg-entry",
+      "name": "Single Leg Entry",
+      "from": "standing-position",
+      "to": "half-guard",
+      "successRate": 55.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "counter-leg-attack",
+      "name": "Counter Leg Attack",
+      "from": "inside-sankaku",
+      "to": "50-50-guard",
+      "successRate": 58.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "escape-body-lock",
+      "name": "Escape Body Lock",
+      "from": "body-lock",
+      "to": "turtle",
+      "successRate": 45.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "snap-down-to-front-headlock",
+      "name": "Snap Down to Front Headlock",
+      "from": "clinch",
+      "to": "front-headlock",
+      "successRate": 60.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "spider-guard-pass",
+      "name": "Spider Guard Pass",
+      "from": "spider-guard",
+      "to": "side-control",
+      "successRate": 58.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "long-step-pass",
+      "name": "Long Step Pass",
+      "from": "open-guard",
+      "to": "side-control",
+      "successRate": 68.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "lumberjack-sweep",
+      "name": "Lumberjack Sweep",
+      "from": "half-guard",
+      "to": "side-control",
+      "successRate": 59.8,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "dogfight-sweep",
+      "name": "Dogfight Sweep",
+      "from": "dogfight-position",
+      "to": "side-control",
+      "successRate": 55.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "arm-drag",
+      "name": "Arm Drag",
+      "from": "standing-position",
+      "to": "back-control",
+      "successRate": 55.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "tomoe-nage",
+      "name": "Tomoe Nage",
+      "from": "standing-position",
+      "to": "mount",
+      "successRate": 60.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "kimura-sweep",
+      "name": "Kimura Sweep",
+      "from": "closed-guard",
+      "to": "mount",
+      "successRate": 58.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "push-knee-and-reguard-from-knee-on-belly",
+      "name": "Push Knee and Reguard from Knee on Belly",
+      "from": "knee-on-belly",
+      "to": "closed-guard",
+      "successRate": 55.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "hip-escape-from-back-control",
+      "name": "Hip Escape from Back Control",
+      "from": "back-control",
+      "to": "half-guard",
+      "successRate": 40.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "muscle-sweep",
+      "name": "Muscle Sweep",
+      "from": "closed-guard",
+      "to": "mount",
+      "successRate": 60.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "sweep-from-inside-sankaku",
+      "name": "Sweep from Inside Sankaku",
+      "from": "inside-sankaku",
+      "to": "mount",
+      "successRate": 30.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "technical-stand-up-to-single-leg",
+      "name": "Technical Stand Up to Single Leg",
+      "from": "turtle",
+      "to": "half-guard",
+      "successRate": 52.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "side-control-to-north-south",
+      "name": "Side Control to North-South",
+      "from": "side-control",
+      "to": "north-south",
+      "successRate": 78.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "hip-escape-from-crucifix",
+      "name": "Hip Escape from Crucifix",
+      "from": "crucifix",
+      "to": "turtle",
+      "successRate": 45.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "trap-and-roll-from-s-mount",
+      "name": "Trap and Roll from S Mount",
+      "from": "s-mount",
+      "to": "half-guard",
+      "successRate": 30.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "bow-and-arrow-choke-setup",
+      "name": "Bow and Arrow Choke Setup",
+      "from": "gift-wrap",
+      "to": "back-control",
+      "successRate": 58.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "sickle-sweep",
+      "name": "Sickle Sweep",
+      "from": "de-la-riva-guard",
+      "to": "mount",
+      "successRate": 58.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "front-headlock-to-anaconda",
+      "name": "Front Headlock to Anaconda",
+      "from": "front-headlock",
+      "to": "anaconda-control",
+      "successRate": 59.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "guillotine-counter",
+      "name": "Guillotine Counter",
+      "from": "guillotine-control",
+      "to": "side-control",
+      "successRate": 78.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "berimbolo-entry",
+      "name": "Berimbolo Entry",
+      "from": "de-la-riva-guard",
+      "to": "back-control",
+      "successRate": 55.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "belly-down-armbar-transition",
+      "name": "Belly Down Armbar Transition",
+      "from": "armbar-control",
+      "to": "game-over",
+      "successRate": 50.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "flower-sweep",
+      "name": "Flower Sweep",
+      "from": "closed-guard",
+      "to": "mount",
+      "successRate": 62.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "front-headlock-to-guillotine",
+      "name": "Front Headlock to Guillotine",
+      "from": "front-headlock",
+      "to": "guillotine-control",
+      "successRate": 58.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "re-guard-from-headquarters",
+      "name": "Re-Guard from Headquarters",
+      "from": "headquarters-position",
+      "to": "open-guard",
+      "successRate": 55.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "inside-ashi-entry",
+      "name": "Inside Ashi Entry",
+      "from": "open-guard",
+      "to": "inside-ashi-garami",
+      "successRate": 58.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "morote-seoi-nage",
+      "name": "Morote Seoi Nage",
+      "from": "standing-position",
+      "to": "side-control",
+      "successRate": 60.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "gift-wrap-to-back",
+      "name": "Gift Wrap to Back",
+      "from": "s-mount",
+      "to": "back-control",
+      "successRate": 58.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "triangle-escape",
+      "name": "Triangle Escape",
+      "from": "triangle-control",
+      "to": "closed-guard",
+      "successRate": 60.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "triangle-from-armbar",
+      "name": "Triangle from Armbar",
+      "from": "armbar-control",
+      "to": "triangle-control",
+      "successRate": 55.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "osoto-gari",
+      "name": "Osoto Gari",
+      "from": "standing-position",
+      "to": "side-control",
+      "successRate": 65.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "half-guard-to-back-take",
+      "name": "Half Guard to Back Take",
+      "from": "half-guard",
+      "to": "back-control",
+      "successRate": 78.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "pull-guard-from-standing",
+      "name": "Pull Guard from Standing",
+      "from": "standing-position",
+      "to": "closed-guard",
+      "successRate": 60.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "gift-wrap-arm-recovery",
+      "name": "Gift Wrap Arm Recovery",
+      "from": "gift-wrap",
+      "to": "back-control",
+      "successRate": 48.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "roll-forward-from-omoplata",
+      "name": "Roll Forward from Omoplata",
+      "from": "omoplata-control",
+      "to": "side-control",
+      "successRate": 55.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "guillotine-setup",
+      "name": "Guillotine Setup",
+      "from": "front-headlock",
+      "to": "guillotine-control",
+      "successRate": 60.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "slx-to-x-guard",
+      "name": "SLX to X-Guard",
+      "from": "single-leg-x-guard",
+      "to": "x-guard",
+      "successRate": 55.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "hip-escape-from-front-headlock",
+      "name": "Hip Escape from Front Headlock",
+      "from": "front-headlock",
+      "to": "closed-guard",
+      "successRate": 50.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "omoplata-from-lasso",
+      "name": "Omoplata from Lasso",
+      "from": "lasso-guard",
+      "to": "omoplata-control",
+      "successRate": 55.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "de-la-riva-sweep",
+      "name": "De La Riva Sweep",
+      "from": "de-la-riva-guard",
+      "to": "side-control",
+      "successRate": 60.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "single-leg-x-guard-to-inside-sankaku",
+      "name": "Single Leg X-Guard to Inside Sankaku",
+      "from": "single-leg-x-guard",
+      "to": "inside-sankaku",
+      "successRate": 55.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "deep-half-to-x-guard",
+      "name": "Deep Half to X-Guard",
+      "from": "deep-half-guard",
+      "to": "x-guard",
+      "successRate": 55.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "knee-tap",
+      "name": "Knee Tap",
+      "from": "standing-position",
+      "to": "side-control",
+      "successRate": 58.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "knee-slide-from-combat-base",
+      "name": "Knee Slide from Combat Base",
+      "from": "combat-base",
+      "to": "side-control",
+      "successRate": 55.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "shoulder-walk-escape-from-back",
+      "name": "Shoulder Walk Escape from Back",
+      "from": "back-control",
+      "to": "side-control",
+      "successRate": 50.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "arm-drag-sweep",
+      "name": "Arm Drag Sweep",
+      "from": "closed-guard",
+      "to": "back-control",
+      "successRate": 65.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "sit-out-from-side-control",
+      "name": "Sit Out from Side Control",
+      "from": "side-control",
+      "to": "turtle",
+      "successRate": 50.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "over-under-pass",
+      "name": "Over-Under Pass",
+      "from": "half-guard",
+      "to": "side-control",
+      "successRate": 72.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "double-leg-finish",
+      "name": "Double Leg Finish",
+      "from": "clinch",
+      "to": "side-control",
+      "successRate": 82.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "de-la-riva-to-x-guard-transition",
+      "name": "De La Riva to X-Guard Transition",
+      "from": "de-la-riva-guard",
+      "to": "x-guard",
+      "successRate": 65.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "escape-from-truck",
+      "name": "Escape from Truck",
+      "from": "truck",
+      "to": "side-control",
+      "successRate": 35.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "underhook-pass",
+      "name": "Underhook Pass",
+      "from": "half-guard",
+      "to": "side-control",
+      "successRate": 55.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "darce-setup",
+      "name": "Darce Setup",
+      "from": "front-headlock",
+      "to": "darce-control",
+      "successRate": 52.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "consolidate-mount",
+      "name": "Consolidate Mount",
+      "from": "mount",
+      "to": "high-mount",
+      "successRate": 58.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "leg-drag-to-technical-mount",
+      "name": "Leg Drag to Technical Mount",
+      "from": "leg-drag-control",
+      "to": "technical-mount",
+      "successRate": 58.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "guard-recovery-from-triangle-control",
+      "name": "Guard Recovery from Triangle Control",
+      "from": "triangle-control",
+      "to": "closed-guard",
+      "successRate": 40.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "guillotine-from-turtle",
+      "name": "Guillotine from Turtle",
+      "from": "turtle",
+      "to": "guillotine-control",
+      "successRate": 60.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "knee-on-belly",
+      "name": "Knee on Belly",
+      "from": "side-control",
+      "to": "knee-on-belly",
+      "successRate": 68.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "peterson-roll",
+      "name": "Peterson Roll",
+      "from": "turtle",
+      "to": "side-control",
+      "successRate": 58.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "body-lock-to-standing",
+      "name": "Body Lock to Standing",
+      "from": "body-lock",
+      "to": "standing-position",
+      "successRate": 55.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "leg-drag-to-mount",
+      "name": "Leg Drag to Mount",
+      "from": "leg-drag-control",
+      "to": "mount",
+      "successRate": 58.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "elbow-escape-from-back",
+      "name": "Elbow Escape from Back",
+      "from": "back-control",
+      "to": "half-guard",
+      "successRate": 50.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "leg-drag-to-crucifix",
+      "name": "Leg Drag to Crucifix",
+      "from": "leg-drag-control",
+      "to": "crucifix",
+      "successRate": 55.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "side-control-to-mount",
+      "name": "Side Control to Mount",
+      "from": "side-control",
+      "to": "mount",
+      "successRate": 68.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "k-guard-sweep",
+      "name": "K-Guard Sweep",
+      "from": "k-guard",
+      "to": "side-control",
+      "successRate": 55.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "smash-from-knee-shield",
+      "name": "Smash from Knee Shield",
+      "from": "knee-shield-half-guard",
+      "to": "half-guard",
+      "successRate": 55.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "k-guard-to-single-leg-x",
+      "name": "K-Guard to Single Leg X",
+      "from": "k-guard",
+      "to": "single-leg-x-guard",
+      "successRate": 55.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "leg-drag-to-inside-ashi",
+      "name": "Leg Drag to Inside Ashi",
+      "from": "leg-drag-control",
+      "to": "inside-ashi-garami",
+      "successRate": 58.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "stack-escape-from-triangle",
+      "name": "Stack Escape from Triangle",
+      "from": "triangle-control",
+      "to": "half-guard",
+      "successRate": 50.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "buggy-choke-from-bottom-side-control",
+      "name": "Buggy Choke from Bottom Side Control",
+      "from": "side-control",
+      "to": "game-over",
+      "successRate": 45.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "back-take-from-ashi",
+      "name": "Back Take from Ashi",
+      "from": "inside-ashi-garami",
+      "to": "back-control",
+      "successRate": 55.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "leg-recovery-to-de-la-riva",
+      "name": "Leg Recovery to De La Riva",
+      "from": "leg-drag-control",
+      "to": "de-la-riva-guard",
+      "successRate": 58.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "frame-and-posture-from-anaconda",
+      "name": "Frame and Posture from Anaconda",
+      "from": "anaconda-control",
+      "to": "front-headlock",
+      "successRate": 40.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "knee-shield-half-guard-to-z-guard",
+      "name": "Knee Shield Half Guard to Z-Guard",
+      "from": "knee-shield-half-guard",
+      "to": "z-guard",
+      "successRate": 65.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "guard-opening-sequence",
+      "name": "Guard Opening Sequence",
+      "from": "closed-guard",
+      "to": "open-guard",
+      "successRate": 55.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "rubber-guard-top-posture-escape",
+      "name": "Rubber Guard Top Posture Escape",
+      "from": "rubber-guard",
+      "to": "open-guard",
+      "successRate": 55.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "stand-up-in-closed-guard",
+      "name": "Stand Up in Closed Guard",
+      "from": "closed-guard",
+      "to": "open-guard",
+      "successRate": 55.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "guillotine-defense",
+      "name": "Guillotine Defense",
+      "from": "front-headlock",
+      "to": "side-control",
+      "successRate": 55.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "triangle-to-back",
+      "name": "Triangle to Back",
+      "from": "triangle-control",
+      "to": "back-control",
+      "successRate": 55.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "double-leg-entry",
+      "name": "Double Leg Entry",
+      "from": "standing-position",
+      "to": "clinch",
+      "successRate": 60.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "inside-sankaku-heel-hook",
+      "name": "Inside Sankaku Heel Hook",
+      "from": "inside-sankaku",
+      "to": "game-over",
+      "successRate": 50.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "hip-bump-sweep",
+      "name": "Hip Bump Sweep",
+      "from": "closed-guard",
+      "to": "mount",
+      "successRate": 60.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "inside-ashi-garami-to-honey-hole",
+      "name": "Inside Ashi-Garami to Honey Hole",
+      "from": "inside-ashi-garami",
+      "to": "honey-hole",
+      "successRate": 58.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "north-south-escape",
+      "name": "North-South Escape",
+      "from": "north-south",
+      "to": "half-guard",
+      "successRate": 58.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "uchi-mata",
+      "name": "Uchi Mata",
+      "from": "clinch",
+      "to": "side-control",
+      "successRate": 60.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "rubber-guard-clear-to-pass",
+      "name": "Rubber Guard Clear to Pass",
+      "from": "rubber-guard",
+      "to": "side-control",
+      "successRate": 58.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "lasso-sweep",
+      "name": "Lasso Sweep",
+      "from": "lasso-guard",
+      "to": "open-guard",
+      "successRate": 55.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "kimura-defense-arm-extraction",
+      "name": "Kimura Defense Arm Extraction",
+      "from": "kimura-trap",
+      "to": "half-guard",
+      "successRate": 55.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "lockdown-whizzer-pass",
+      "name": "Lockdown Whizzer Pass",
+      "from": "lockdown",
+      "to": "side-control",
+      "successRate": 55.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "whip-up-sweep",
+      "name": "Whip-up Sweep",
+      "from": "lockdown",
+      "to": "dogfight-position",
+      "successRate": 58.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "pull-guard-from-combat-base",
+      "name": "Pull Guard from Combat Base",
+      "from": "combat-base",
+      "to": "closed-guard",
+      "successRate": 55.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "toreando-pass-from-de-la-riva",
+      "name": "Toreando Pass from De La Riva",
+      "from": "de-la-riva-guard",
+      "to": "side-control",
+      "successRate": 55.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "chair-sit-to-back",
+      "name": "Chair Sit to Back",
+      "from": "turtle",
+      "to": "back-control",
+      "successRate": 68.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "leg-extraction-from-inside-ashi",
+      "name": "Leg Extraction from Inside Ashi",
+      "from": "inside-ashi-garami",
+      "to": "open-guard",
+      "successRate": 50.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "crucifix-to-mount",
+      "name": "Crucifix to Mount",
+      "from": "crucifix",
+      "to": "mount",
+      "successRate": 55.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "underhook-sweep-from-dogfight",
+      "name": "Underhook Sweep from Dogfight",
+      "from": "dogfight-position",
+      "to": "side-control",
+      "successRate": 55.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "arm-drag-escape",
+      "name": "Arm Drag Escape",
+      "from": "front-headlock",
+      "to": "open-guard",
+      "successRate": 58.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "arm-drag-from-clinch-bottom",
+      "name": "Arm Drag from Clinch Bottom",
+      "from": "clinch",
+      "to": "back-control",
+      "successRate": 45.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "tani-otoshi",
+      "name": "Tani Otoshi",
+      "from": "standing-position",
+      "to": "side-control",
+      "successRate": 55.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "inversion-from-headquarters",
+      "name": "Inversion from Headquarters",
+      "from": "headquarters-position",
+      "to": "de-la-riva-guard",
+      "successRate": 50.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "sasae-tsurikomi-ashi",
+      "name": "Sasae Tsurikomi Ashi",
+      "from": "standing-position",
+      "to": "side-control",
+      "successRate": 60.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "frame-to-guard-from-kesa-gatame",
+      "name": "Frame to Guard from Kesa Gatame",
+      "from": "kesa-gatame",
+      "to": "open-guard",
+      "successRate": 50.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "inside-position-recovery",
+      "name": "Inside Position Recovery",
+      "from": "leg-drag-control",
+      "to": "butterfly-guard",
+      "successRate": 58.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "guillotine-choke",
+      "name": "Guillotine Choke",
+      "from": "guillotine-control",
+      "to": "game-over",
+      "successRate": 62.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "turtle-attack-sequence",
+      "name": "Turtle Attack Sequence",
+      "from": "turtle",
+      "to": "back-control",
+      "successRate": 58.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "body-lock-pass",
+      "name": "Body Lock Pass",
+      "from": "half-guard",
+      "to": "side-control",
+      "successRate": 68.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "knee-slice-from-z-guard",
+      "name": "Knee Slice from Z-Guard",
+      "from": "z-guard",
+      "to": "side-control",
+      "successRate": 50.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "triangle-to-armbar",
+      "name": "Triangle to Armbar",
+      "from": "triangle-control",
+      "to": "armbar-control",
+      "successRate": 55.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "arm-recovery-from-crucifix",
+      "name": "Arm Recovery from Crucifix",
+      "from": "crucifix",
+      "to": "closed-guard",
+      "successRate": 40.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "overhook-sweep",
+      "name": "Overhook Sweep",
+      "from": "closed-guard",
+      "to": "mount",
+      "successRate": 55.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "arm-triangle-from-turtle",
+      "name": "Arm Triangle from Turtle",
+      "from": "turtle",
+      "to": "game-over",
+      "successRate": 55.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "frame-and-shrimp-from-knee-on-belly",
+      "name": "Frame and Shrimp from Knee on Belly",
+      "from": "knee-on-belly",
+      "to": "half-guard",
+      "successRate": 50.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "arm-extraction",
+      "name": "Arm Extraction",
+      "from": "side-control",
+      "to": "half-guard",
+      "successRate": 68.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "rolling-kimura",
+      "name": "Rolling Kimura",
+      "from": "kimura-trap",
+      "to": "back-control",
+      "successRate": 60.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "hitchhiker-escape-from-armbar",
+      "name": "Hitchhiker Escape from Armbar",
+      "from": "armbar-control",
+      "to": "open-guard",
+      "successRate": 40.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "leg-drag-from-dlr",
+      "name": "Leg Drag from DLR",
+      "from": "de-la-riva-guard",
+      "to": "leg-drag-control",
+      "successRate": 55.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "stand-and-circle-away",
+      "name": "Stand and Circle Away",
+      "from": "front-headlock",
+      "to": "standing-position",
+      "successRate": 55.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "crossface-to-combat-base",
+      "name": "Crossface to Combat Base",
+      "from": "half-guard",
+      "to": "combat-base",
+      "successRate": 58.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "frame-escape-from-high-mount",
+      "name": "Frame Escape from High Mount",
+      "from": "high-mount",
+      "to": "mount",
+      "successRate": 50.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "escape-technical-mount-to-half-guard",
+      "name": "Escape Technical Mount to Half Guard",
+      "from": "technical-mount",
+      "to": "half-guard",
+      "successRate": 40.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "toreando-pass",
+      "name": "Toreando Pass",
+      "from": "open-guard",
+      "to": "side-control",
+      "successRate": 58.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "knee-slice-from-dlr",
+      "name": "Knee Slice from DLR",
+      "from": "de-la-riva-guard",
+      "to": "side-control",
+      "successRate": 55.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "leg-drag-pass-to-side-control",
+      "name": "Leg Drag Pass to Side Control",
+      "from": "leg-drag-control",
+      "to": "side-control",
+      "successRate": 58.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "deep-half-entry",
+      "name": "Deep Half Entry",
+      "from": "half-guard",
+      "to": "deep-half-guard",
+      "successRate": 55.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "leg-weave-pass",
+      "name": "Leg Weave Pass",
+      "from": "half-guard",
+      "to": "side-control",
+      "successRate": 60.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "z-guard-to-half-guard",
+      "name": "Z-Guard to Half Guard",
+      "from": "z-guard",
+      "to": "half-guard",
+      "successRate": 55.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "knee-cut-from-headquarters",
+      "name": "Knee Cut from Headquarters",
+      "from": "headquarters-position",
+      "to": "side-control",
+      "successRate": 55.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "stack-pass-from-spider",
+      "name": "Stack Pass from Spider",
+      "from": "spider-guard",
+      "to": "side-control",
+      "successRate": 55.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "cartwheel-escape-from-omoplata",
+      "name": "Cartwheel Escape from Omoplata",
+      "from": "omoplata-control",
+      "to": "open-guard",
+      "successRate": 50.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "standing-guard-pull",
+      "name": "Standing Guard Pull",
+      "from": "standing-position",
+      "to": "open-guard",
+      "successRate": 55.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "butterfly-guard-to-x-guard",
+      "name": "Butterfly Guard to X-Guard",
+      "from": "butterfly-guard",
+      "to": "x-guard",
+      "successRate": 58.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "shrimp-escape",
+      "name": "Shrimp Escape",
+      "from": "side-control",
+      "to": "knee-shield-half-guard",
+      "successRate": 62.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "mount-to-armbar",
+      "name": "Mount to Armbar",
+      "from": "mount",
+      "to": "armbar-control",
+      "successRate": 55.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "turn-to-turtle-from-knee-on-belly",
+      "name": "Turn to Turtle from Knee on Belly",
+      "from": "knee-on-belly",
+      "to": "turtle",
+      "successRate": 45.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "ippon-seoi-nage",
+      "name": "Ippon Seoi Nage",
+      "from": "standing-position",
+      "to": "side-control",
+      "successRate": 55.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "smash-pass-from-knee-shield",
+      "name": "Smash Pass from Knee Shield",
+      "from": "knee-shield-half-guard",
+      "to": "side-control",
+      "successRate": 48.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "ankle-pick",
+      "name": "Ankle Pick",
+      "from": "standing-position",
+      "to": "side-control",
+      "successRate": 55.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "heel-strip-from-ashi-garami",
+      "name": "Heel Strip from Ashi Garami",
+      "from": "ashi-garami",
+      "to": "open-guard",
+      "successRate": 50.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "turtle-flatten-to-side-control",
+      "name": "Turtle Flatten to Side Control",
+      "from": "turtle",
+      "to": "side-control",
+      "successRate": 58.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "sweep-from-headquarters",
+      "name": "Sweep from Headquarters",
+      "from": "headquarters-position",
+      "to": "side-control",
+      "successRate": 40.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "recovery-from-failed-sweep",
+      "name": "Recovery from Failed Sweep",
+      "from": "open-guard",
+      "to": "standing-position",
+      "successRate": 50.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "underhook-sweep",
+      "name": "Underhook Sweep",
+      "from": "butterfly-guard",
+      "to": "side-control",
+      "successRate": 55.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "posture-recovery",
+      "name": "Posture Recovery",
+      "from": "closed-guard",
+      "to": "combat-base",
+      "successRate": 75.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "backstep-from-k-guard",
+      "name": "Backstep from K-Guard",
+      "from": "k-guard",
+      "to": "half-guard",
+      "successRate": 55.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "sit-through-to-guard",
+      "name": "Sit Through to Guard",
+      "from": "turtle",
+      "to": "half-guard",
+      "successRate": 58.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "open-guard-to-de-la-riva",
+      "name": "Open Guard to De La Riva",
+      "from": "open-guard",
+      "to": "de-la-riva-guard",
+      "successRate": 55.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "turtle-from-back-control",
+      "name": "Turtle from Back Control",
+      "from": "back-control",
+      "to": "turtle",
+      "successRate": 50.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "north-south-to-kimura",
+      "name": "North-South to Kimura",
+      "from": "north-south",
+      "to": "kimura-trap",
+      "successRate": 60.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "hitchhiker-escape",
+      "name": "Hitchhiker Escape",
+      "from": "armbar-control",
+      "to": "half-guard",
+      "successRate": 62.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "turtle-to-back-control",
+      "name": "Turtle to Back Control",
+      "from": "turtle",
+      "to": "back-control",
+      "successRate": 60.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "counter-heel-hook",
+      "name": "Counter heel hook",
+      "from": "50-50-guard",
+      "to": "inside-ashi-garami",
+      "successRate": 58.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "collar-drag-from-open-guard",
+      "name": "Collar Drag from Open Guard",
+      "from": "open-guard",
+      "to": "front-headlock",
+      "successRate": 55.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "posture-break-from-mission-control",
+      "name": "Posture Break from Mission Control",
+      "from": "mission-control",
+      "to": "closed-guard",
+      "successRate": 45.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "north-south-choke",
+      "name": "North-South Choke",
+      "from": "north-south",
+      "to": "game-over",
+      "successRate": 58.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "bridge-and-turn-to-turtle",
+      "name": "Bridge and Turn to Turtle",
+      "from": "north-south",
+      "to": "turtle",
+      "successRate": 50.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "ghost-escape",
+      "name": "Ghost Escape",
+      "from": "side-control",
+      "to": "turtle",
+      "successRate": 55.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "scoot-hips-to-guard-from-back",
+      "name": "Scoot Hips to Guard from Back",
+      "from": "back-control",
+      "to": "half-guard",
+      "successRate": 55.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "technical-mount-to-back-control",
+      "name": "Technical Mount to Back Control",
+      "from": "technical-mount",
+      "to": "back-control",
+      "successRate": 55.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "explosive-bridge-to-guard-recovery",
+      "name": "Explosive Bridge to Guard Recovery",
+      "from": "north-south",
+      "to": "closed-guard",
+      "successRate": 55.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "smash-pass-from-x-guard",
+      "name": "Smash Pass from X-Guard",
+      "from": "x-guard",
+      "to": "side-control",
+      "successRate": 55.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "upa-escape",
+      "name": "Upa Escape",
+      "from": "mount",
+      "to": "closed-guard",
+      "successRate": 55.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "spider-to-lasso-guard",
+      "name": "Spider to Lasso Guard",
+      "from": "spider-guard",
+      "to": "lasso-guard",
+      "successRate": 55.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "roll-to-guard-from-truck",
+      "name": "Roll to Guard from Truck",
+      "from": "truck",
+      "to": "half-guard",
+      "successRate": 45.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "guillotine-escape-to-von-flue",
+      "name": "Guillotine Escape to Von Flue",
+      "from": "guillotine-control",
+      "to": "side-control",
+      "successRate": 55.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "back-take-from-kesa-gatame",
+      "name": "Back Take from Kesa Gatame",
+      "from": "kesa-gatame",
+      "to": "back-control",
+      "successRate": 45.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "double-leg-setup",
+      "name": "Double Leg Setup",
+      "from": "standing-position",
+      "to": "clinch",
+      "successRate": 60.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "knee-slice-from-closed-guard",
+      "name": "Knee Slice from Closed Guard",
+      "from": "closed-guard",
+      "to": "half-guard",
+      "successRate": 55.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "leg-extraction-from-truck",
+      "name": "Leg Extraction from Truck",
+      "from": "truck",
+      "to": "turtle",
+      "successRate": 38.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "frame-and-extract-to-half-guard",
+      "name": "Frame and Extract to Half Guard",
+      "from": "inside-sankaku",
+      "to": "half-guard",
+      "successRate": 58.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "counter-sweep",
+      "name": "Counter Sweep",
+      "from": "open-guard",
+      "to": "side-control",
+      "successRate": 60.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "kiss-of-the-dragon",
+      "name": "Kiss of the Dragon",
+      "from": "turtle",
+      "to": "back-control",
+      "successRate": 50.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "knee-slice-pass",
+      "name": "Knee Slice Pass",
+      "from": "half-guard",
+      "to": "side-control",
+      "successRate": 68.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "rolling-kimura-escape",
+      "name": "Rolling Kimura Escape",
+      "from": "kimura-trap",
+      "to": "open-guard",
+      "successRate": 55.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "reversal-from-body-lock",
+      "name": "Reversal from Body Lock",
+      "from": "body-lock",
+      "to": "half-guard",
+      "successRate": 40.0,
+      "fromRole": "bottom",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "crucifix-from-turtle",
+      "name": "Crucifix from Turtle",
+      "from": "turtle",
+      "to": "crucifix",
+      "successRate": 55.0,
+      "fromRole": "top",
+      "source": "bjjgraph"
+    },
+    {
+      "id": "arm-drag-to-back",
+      "name": "Arm Drag to Back",
+      "from": "closed-guard",
+      "to": "back-control",
+      "successRate": null,
+      "fromRole": null,
+      "source": "ianwessen-fsl+notes"
+    },
+    {
+      "id": "north-south-transition",
+      "name": "North South Transition",
+      "from": "side-control",
+      "to": "north-south",
+      "successRate": null,
+      "fromRole": null,
+      "source": "ianwessen-fsl+notes"
+    },
+    {
+      "id": "rear-naked-choke",
+      "name": "Rear Naked Choke",
+      "from": "back-control",
+      "to": "game-over",
+      "successRate": 70,
+      "fromRole": null,
+      "source": "ianwessen-fsl+notes"
+    }
+  ],
+  "submissions": [
+    {
+      "id": "americana-from-side-control",
+      "name": "Americana from Side Control",
+      "category": "Joint Lock",
+      "type": "Shoulder Lock",
+      "from": "side-control",
+      "fromPositions": [
+        "side-control",
+        "kesa-gatame",
+        "north-south",
+        "knee-on-belly"
+      ],
+      "successRate": 68.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "americana-from-shoulder-of-justice",
+      "name": "Americana from Shoulder of Justice",
+      "category": "Joint Lock",
+      "type": "Shoulder Lock",
+      "from": "side-control",
+      "fromPositions": [
+        "side-control"
+      ],
+      "successRate": 68.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "kimura-from-side-control",
+      "name": "Kimura from Side Control",
+      "category": "Joint Lock",
+      "type": "Shoulder Lock",
+      "from": "side-control",
+      "fromPositions": [
+        "side-control",
+        "kesa-gatame",
+        "north-south",
+        "knee-on-belly",
+        "turtle"
+      ],
+      "successRate": 62.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "paper-cutter-choke-from-kuzure-kesa-gatame",
+      "name": "Paper Cutter Choke from Kuzure Kesa-Gatame",
+      "category": "Choke",
+      "type": "Blood Choke",
+      "from": "side-control",
+      "fromPositions": [
+        "side-control"
+      ],
+      "successRate": 62.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "triangle-choke-from-closed-guard",
+      "name": "Triangle Choke from Closed Guard",
+      "category": "Choke",
+      "type": "Blood Choke",
+      "from": "closed-guard",
+      "fromPositions": [
+        "closed-guard",
+        "rubber-guard",
+        "mission-control",
+        "lasso-guard",
+        "spider-guard"
+      ],
+      "successRate": 65.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "armbar-from-guard",
+      "name": "Armbar from Guard",
+      "category": "Joint Lock",
+      "type": "Arm Lock",
+      "from": "closed-guard",
+      "fromPositions": [
+        "closed-guard",
+        "open-guard",
+        "spider-guard",
+        "de-la-riva-guard",
+        "butterfly-guard",
+        "half-guard"
+      ],
+      "successRate": 62.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "rolling-armbar-from-closed-guard",
+      "name": "Rolling Armbar from Closed Guard",
+      "category": "Joint Lock",
+      "type": "Arm Lock",
+      "from": "closed-guard",
+      "fromPositions": [
+        "closed-guard",
+        "open-guard",
+        "spider-guard",
+        "de-la-riva-guard",
+        "turtle",
+        "butterfly-guard"
+      ],
+      "successRate": 60.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "omoplata-from-guard",
+      "name": "Omoplata from Guard",
+      "category": "Joint Lock",
+      "type": "Shoulder Lock",
+      "from": "closed-guard",
+      "fromPositions": [
+        "closed-guard",
+        "open-guard",
+        "spider-guard",
+        "lasso-guard",
+        "rubber-guard",
+        "half-guard"
+      ],
+      "successRate": 60.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "kimura-from-overhook-control",
+      "name": "Kimura from Overhook Control",
+      "category": "Joint Lock",
+      "type": "Shoulder Lock",
+      "from": "half-guard",
+      "fromPositions": [
+        "half-guard",
+        "turtle",
+        "clinch"
+      ],
+      "successRate": 62.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "kimura-from-flattened-half-guard",
+      "name": "Kimura from Flattened Half Guard",
+      "category": "Joint Lock",
+      "type": "Shoulder Lock",
+      "from": "half-guard",
+      "fromPositions": [
+        "half-guard"
+      ],
+      "successRate": 62.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "kimura-from-quarter-guard",
+      "name": "Kimura from Quarter Guard",
+      "category": "Joint Lock",
+      "type": "Shoulder Lock",
+      "from": "half-guard",
+      "fromPositions": [
+        "half-guard"
+      ],
+      "successRate": 62.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "kimura-from-half-guard",
+      "name": "Kimura from Half Guard",
+      "category": "Joint Lock",
+      "type": "Shoulder Lock",
+      "from": "half-guard",
+      "fromPositions": [
+        "half-guard",
+        "knee-shield-half-guard",
+        "deep-half-guard",
+        "lockdown",
+        "dogfight-position"
+      ],
+      "successRate": 62.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "kimura-from-front-headlock",
+      "name": "Kimura from Front Headlock",
+      "category": "Joint Lock",
+      "type": "Shoulder Lock",
+      "from": "front-headlock",
+      "fromPositions": [
+        "front-headlock",
+        "north-south"
+      ],
+      "successRate": 62.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "darce-choke-from-overhook-control",
+      "name": "Darce Choke from Overhook Control",
+      "category": "Choke",
+      "type": "Blood Choke",
+      "from": "front-headlock",
+      "fromPositions": [
+        "front-headlock",
+        "half-guard"
+      ],
+      "successRate": 62.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "guillotine-choke-from-hindulotine",
+      "name": "Guillotine Choke from Hindulotine",
+      "category": "Choke",
+      "type": "Blood Choke",
+      "from": "front-headlock",
+      "fromPositions": [
+        "front-headlock",
+        "guillotine-control"
+      ],
+      "successRate": 62.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "ten-finger-guillotine-from-front-headlock",
+      "name": "Ten Finger Guillotine from Front Headlock",
+      "category": "Choke",
+      "type": "Blood Choke",
+      "from": "front-headlock",
+      "fromPositions": [
+        "front-headlock",
+        "guillotine-control"
+      ],
+      "successRate": 62.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "rear-naked-choke-from-mounted-crucifix",
+      "name": "Rear Naked Choke from Mounted Crucifix",
+      "category": "Choke",
+      "type": "Blood Choke",
+      "from": "crucifix",
+      "fromPositions": [
+        "crucifix"
+      ],
+      "successRate": 65.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "rear-naked-choke-from-crucifix",
+      "name": "Rear Naked Choke from Crucifix",
+      "category": "Choke",
+      "type": "Blood Choke",
+      "from": "crucifix",
+      "fromPositions": [
+        "crucifix"
+      ],
+      "successRate": 65.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "choke-from-crucifix",
+      "name": "Choke from Crucifix",
+      "category": "Choke",
+      "type": "Blood Choke",
+      "from": "crucifix",
+      "fromPositions": [
+        "crucifix",
+        "back-control",
+        "turtle",
+        "gift-wrap"
+      ],
+      "successRate": 62.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "kimura-from-crucifix",
+      "name": "Kimura from Crucifix",
+      "category": "Joint Lock",
+      "type": "Shoulder Lock",
+      "from": "crucifix",
+      "fromPositions": [
+        "crucifix"
+      ],
+      "successRate": 62.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "rear-naked-choke-from-gift-wrap",
+      "name": "Rear Naked Choke from Gift Wrap",
+      "category": "Choke",
+      "type": "Blood Choke",
+      "from": "gift-wrap",
+      "fromPositions": [
+        "gift-wrap",
+        "back-control"
+      ],
+      "successRate": 65.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "kimura-from-gift-wrap",
+      "name": "Kimura from Gift Wrap",
+      "category": "Joint Lock",
+      "type": "Shoulder Lock",
+      "from": "gift-wrap",
+      "fromPositions": [
+        "gift-wrap",
+        "back-control",
+        "mount"
+      ],
+      "successRate": 62.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "short-choke-from-gift-wrap",
+      "name": "Short Choke from Gift Wrap",
+      "category": "Choke",
+      "type": "Blood Choke",
+      "from": "gift-wrap",
+      "fromPositions": [
+        "gift-wrap",
+        "back-control",
+        "technical-mount"
+      ],
+      "successRate": 58.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "gift-wrap-armbar",
+      "name": "Gift Wrap Armbar",
+      "category": "Joint Lock",
+      "type": "Arm Lock",
+      "from": "gift-wrap",
+      "fromPositions": [
+        "gift-wrap",
+        "mount",
+        "back-control",
+        "technical-mount"
+      ],
+      "successRate": 50.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "darce-choke-from-twister-side-control",
+      "name": "Darce Choke from Twister Side Control",
+      "category": "Choke",
+      "type": "Blood Choke",
+      "from": "truck",
+      "fromPositions": [
+        "truck"
+      ],
+      "successRate": 62.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "guillotine-choke-from-twister-control",
+      "name": "Guillotine Choke from Twister Control",
+      "category": "Choke",
+      "type": "Blood Choke",
+      "from": "truck",
+      "fromPositions": [
+        "truck"
+      ],
+      "successRate": 62.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "calf-slicer-from-truck",
+      "name": "Calf Slicer from Truck",
+      "category": "Compression",
+      "type": "Leg Compression Lock",
+      "from": "truck",
+      "fromPositions": [
+        "truck",
+        "back-control",
+        "lockdown",
+        "deep-half-guard",
+        "turtle"
+      ],
+      "successRate": 60.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "bow-and-arrow-choke-from-truck",
+      "name": "Bow and Arrow Choke from Truck",
+      "category": "Choke",
+      "type": "Blood Choke",
+      "from": "truck",
+      "fromPositions": [
+        "truck"
+      ],
+      "successRate": 58.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "toe-hold-from-inside-ashi-garami",
+      "name": "Toe Hold from Inside Ashi-Garami",
+      "category": "Joint Lock",
+      "type": "Leg Lock",
+      "from": "inside-ashi-garami",
+      "fromPositions": [
+        "inside-ashi-garami",
+        "ashi-garami"
+      ],
+      "successRate": 60.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "kneebar-from-inside-ashi-garami",
+      "name": "Kneebar from Inside Ashi-Garami",
+      "category": "Joint Lock",
+      "type": "Leg Lock",
+      "from": "inside-ashi-garami",
+      "fromPositions": [
+        "inside-ashi-garami",
+        "ashi-garami"
+      ],
+      "successRate": 60.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "kneebar-from-straight-ankle-lock-control",
+      "name": "Kneebar from Straight Ankle Lock Control",
+      "category": "Joint Lock",
+      "type": "Leg Lock",
+      "from": "inside-ashi-garami",
+      "fromPositions": [
+        "inside-ashi-garami"
+      ],
+      "successRate": 60.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "kneebar-from-kneebar-control",
+      "name": "Kneebar from Kneebar Control",
+      "category": "Joint Lock",
+      "type": "Leg Lock",
+      "from": "inside-ashi-garami",
+      "fromPositions": [
+        "inside-ashi-garami"
+      ],
+      "successRate": 60.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "toe-hold-from-honey-hole",
+      "name": "Toe Hold from Honey Hole",
+      "category": "Joint Lock",
+      "type": "Leg Lock",
+      "from": "honey-hole",
+      "fromPositions": [
+        "honey-hole"
+      ],
+      "successRate": 60.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "toe-hold-from-saddle",
+      "name": "Toe Hold from Saddle",
+      "category": "Joint Lock",
+      "type": "Leg Lock",
+      "from": "honey-hole",
+      "fromPositions": [
+        "honey-hole",
+        "inside-sankaku"
+      ],
+      "successRate": 60.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "kneebar-from-honey-hole",
+      "name": "Kneebar from Honey Hole",
+      "category": "Joint Lock",
+      "type": "Leg Lock",
+      "from": "honey-hole",
+      "fromPositions": [
+        "honey-hole",
+        "inside-sankaku"
+      ],
+      "successRate": 60.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "estima-lock-from-honey-hole",
+      "name": "Estima Lock from Honey Hole",
+      "category": "Joint Lock",
+      "type": "Leg Lock",
+      "from": "honey-hole",
+      "fromPositions": [
+        "honey-hole"
+      ],
+      "successRate": 55.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "toe-hold-from-inside-sankaku",
+      "name": "Toe Hold from Inside Sankaku",
+      "category": "Joint Lock",
+      "type": "Leg Lock",
+      "from": "inside-sankaku",
+      "fromPositions": [
+        "inside-sankaku",
+        "honey-hole"
+      ],
+      "successRate": 60.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "kneebar-from-inside-sankaku",
+      "name": "Kneebar from Inside Sankaku",
+      "category": "Joint Lock",
+      "type": "Leg Lock",
+      "from": "inside-sankaku",
+      "fromPositions": [
+        "inside-sankaku"
+      ],
+      "successRate": 60.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "inside-heel-hook-from-inside-sankaku",
+      "name": "Inside Heel Hook from Inside Sankaku",
+      "category": "Joint Lock",
+      "type": "Heel Hook",
+      "from": "inside-sankaku",
+      "fromPositions": [
+        "inside-sankaku",
+        "honey-hole"
+      ],
+      "successRate": 50.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "calf-slicer-from-inside-sankaku",
+      "name": "Calf Slicer from Inside Sankaku",
+      "category": "Compression",
+      "type": "Leg Compression",
+      "from": "inside-sankaku",
+      "fromPositions": [
+        "inside-sankaku",
+        "honey-hole"
+      ],
+      "successRate": 50.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "belly-down-armbar-from-open-guard",
+      "name": "Belly Down Armbar from Open Guard",
+      "category": "Joint Lock",
+      "type": "Arm Lock",
+      "from": "open-guard",
+      "fromPositions": [
+        "open-guard",
+        "spider-guard"
+      ],
+      "successRate": 50.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "triangle-choke-from-open-guard",
+      "name": "Triangle Choke from Open Guard",
+      "category": "Choke",
+      "type": "Triangle Choke",
+      "from": "open-guard",
+      "fromPositions": [
+        "open-guard",
+        "closed-guard",
+        "spider-guard",
+        "lasso-guard",
+        "rubber-guard"
+      ],
+      "successRate": 40.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "triangle-choke-from-spider-guard",
+      "name": "Triangle Choke from Spider Guard",
+      "category": "Choke",
+      "type": "Blood Choke",
+      "from": "spider-guard",
+      "fromPositions": [
+        "spider-guard",
+        "open-guard",
+        "lasso-guard",
+        "de-la-riva-guard",
+        "closed-guard"
+      ],
+      "successRate": 62.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "omoplata-from-double-sleeve-guard",
+      "name": "Omoplata from Double Sleeve Guard",
+      "category": "Joint Lock",
+      "type": "Shoulder Lock",
+      "from": "spider-guard",
+      "fromPositions": [
+        "spider-guard",
+        "open-guard"
+      ],
+      "successRate": 52.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "belly-down-armbar-from-spider-guard",
+      "name": "Belly Down Armbar from Spider Guard",
+      "category": "Joint Lock",
+      "type": "Arm Lock",
+      "from": "spider-guard",
+      "fromPositions": [
+        "spider-guard",
+        "lasso-guard"
+      ],
+      "successRate": 50.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "omoplata-from-spider-guard",
+      "name": "Omoplata from Spider Guard",
+      "category": "Joint Lock",
+      "type": "Shoulder Lock",
+      "from": "spider-guard",
+      "fromPositions": [
+        "spider-guard",
+        "open-guard",
+        "lasso-guard",
+        "closed-guard",
+        "rubber-guard"
+      ],
+      "successRate": 40.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "americana-from-high-mount",
+      "name": "Americana from High Mount",
+      "category": "Joint Lock",
+      "type": "Shoulder Lock",
+      "from": "high-mount",
+      "fromPositions": [
+        "high-mount",
+        "mount"
+      ],
+      "successRate": 68.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "triangle-choke-from-mounted-triangle",
+      "name": "Triangle Choke from Mounted Triangle",
+      "category": "Choke",
+      "type": "Blood Choke",
+      "from": "high-mount",
+      "fromPositions": [
+        "high-mount"
+      ],
+      "successRate": 65.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "kimura-from-high-mount",
+      "name": "Kimura from High Mount",
+      "category": "Joint Lock",
+      "type": "Shoulder Lock",
+      "from": "high-mount",
+      "fromPositions": [
+        "high-mount",
+        "mount",
+        "s-mount"
+      ],
+      "successRate": 62.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "arm-triangle-from-high-mount",
+      "name": "Arm Triangle from High Mount",
+      "category": "Choke",
+      "type": "Blood Choke",
+      "from": "high-mount",
+      "fromPositions": [
+        "high-mount",
+        "mount"
+      ],
+      "successRate": 62.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "triangle-choke-from-crackhead-control",
+      "name": "Triangle Choke from Crackhead Control",
+      "category": "Choke",
+      "type": "Blood Choke",
+      "from": "mission-control",
+      "fromPositions": [
+        "mission-control"
+      ],
+      "successRate": 65.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "omoplata-from-crackhead-control",
+      "name": "Omoplata from Crackhead Control",
+      "category": "Joint Lock",
+      "type": "Shoulder Lock",
+      "from": "mission-control",
+      "fromPositions": [
+        "mission-control"
+      ],
+      "successRate": 52.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "belly-down-armbar-from-mission-control",
+      "name": "Belly Down Armbar from Mission Control",
+      "category": "Joint Lock",
+      "type": "Arm Lock",
+      "from": "mission-control",
+      "fromPositions": [
+        "mission-control"
+      ],
+      "successRate": 50.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "triangle-choke-from-de-la-riva",
+      "name": "Triangle Choke from De La Riva",
+      "category": "Choke",
+      "type": "Blood Choke",
+      "from": "de-la-riva-guard",
+      "fromPositions": [
+        "de-la-riva-guard",
+        "open-guard",
+        "spider-guard",
+        "lasso-guard"
+      ],
+      "successRate": 52.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "omoplata-from-inverted-guard",
+      "name": "Omoplata from Inverted Guard",
+      "category": "Joint Lock",
+      "type": "Shoulder Lock",
+      "from": "de-la-riva-guard",
+      "fromPositions": [
+        "de-la-riva-guard"
+      ],
+      "successRate": 52.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "omoplata-from-de-la-riva-guard",
+      "name": "Omoplata from De La Riva Guard",
+      "category": "Joint Lock",
+      "type": "Shoulder Lock",
+      "from": "de-la-riva-guard",
+      "fromPositions": [
+        "de-la-riva-guard",
+        "spider-guard"
+      ],
+      "successRate": 52.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "triangle-choke-from-triangle-control",
+      "name": "Triangle Choke from Triangle Control",
+      "category": "Choke",
+      "type": "Blood Choke",
+      "from": "triangle-control",
+      "fromPositions": [
+        "triangle-control"
+      ],
+      "successRate": 65.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "inverted-triangle-from-triangle-control",
+      "name": "Inverted Triangle from Triangle Control",
+      "category": "Choke",
+      "type": "Blood Choke",
+      "from": "triangle-control",
+      "fromPositions": [
+        "triangle-control"
+      ],
+      "successRate": 60.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "toe-hold-from-leg-entanglement",
+      "name": "Toe Hold from Leg Entanglement",
+      "category": "Joint Lock",
+      "type": "Leg Lock",
+      "from": "ashi-garami",
+      "fromPositions": [
+        "ashi-garami",
+        "50-50-guard",
+        "inside-ashi-garami"
+      ],
+      "successRate": 60.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "toe-hold-from-ashi-garami",
+      "name": "Toe Hold from Ashi Garami",
+      "category": "Joint Lock",
+      "type": "Leg Lock",
+      "from": "ashi-garami",
+      "fromPositions": [
+        "ashi-garami",
+        "inside-ashi-garami"
+      ],
+      "successRate": 60.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "straight-ankle-lock-from-straight-ankle-lock-control",
+      "name": "Straight Ankle Lock from Straight Ankle Lock Control",
+      "category": "Joint Lock",
+      "type": "Ankle Lock",
+      "from": "ashi-garami",
+      "fromPositions": [
+        "ashi-garami"
+      ],
+      "successRate": 58.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "kneebar-from-leg-entanglement",
+      "name": "Kneebar from Leg Entanglement",
+      "category": "Joint Lock",
+      "type": "Leg Lock",
+      "from": "ashi-garami",
+      "fromPositions": [
+        "ashi-garami",
+        "50-50-guard",
+        "inside-ashi-garami"
+      ],
+      "successRate": 52.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "rear-naked-choke-from-seat-belt-control-back",
+      "name": "Rear Naked Choke from Seat Belt Control Back",
+      "category": "Choke",
+      "type": "Blood Choke",
+      "from": "back-control",
+      "fromPositions": [
+        "back-control"
+      ],
+      "successRate": 65.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "rear-naked-choke-from-back-control",
+      "name": "Rear Naked Choke from Back Control",
+      "category": "Choke",
+      "type": "Blood Choke",
+      "from": "back-control",
+      "fromPositions": [
+        "back-control"
+      ],
+      "successRate": 65.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "rear-naked-choke-from-standing-back-control",
+      "name": "Rear Naked Choke from Standing Back Control",
+      "category": "Choke",
+      "type": "Blood Choke",
+      "from": "back-control",
+      "fromPositions": [
+        "back-control"
+      ],
+      "successRate": 65.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "rear-naked-choke-from-harness",
+      "name": "Rear Naked Choke from Harness",
+      "category": "Choke",
+      "type": "Blood Choke",
+      "from": "back-control",
+      "fromPositions": [
+        "back-control"
+      ],
+      "successRate": 65.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "americana-from-scarf-hold-position",
+      "name": "Americana from Scarf Hold Position",
+      "category": "Joint Lock",
+      "type": "Shoulder Lock",
+      "from": "kesa-gatame",
+      "fromPositions": [
+        "kesa-gatame"
+      ],
+      "successRate": 68.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "americana-from-modified-scarf-hold",
+      "name": "Americana from Modified Scarf Hold",
+      "category": "Joint Lock",
+      "type": "Shoulder Lock",
+      "from": "kesa-gatame",
+      "fromPositions": [
+        "kesa-gatame"
+      ],
+      "successRate": 68.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "kimura-from-scarf-hold-position",
+      "name": "Kimura from Scarf Hold Position",
+      "category": "Joint Lock",
+      "type": "Shoulder Lock",
+      "from": "kesa-gatame",
+      "fromPositions": [
+        "kesa-gatame"
+      ],
+      "successRate": 62.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "kimura-from-kesa-gatame",
+      "name": "Kimura from Kesa Gatame",
+      "category": "Joint Lock",
+      "type": "Shoulder Lock",
+      "from": "kesa-gatame",
+      "fromPositions": [
+        "kesa-gatame"
+      ],
+      "successRate": 62.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "kimura-from-lasso-guard",
+      "name": "Kimura from Lasso Guard",
+      "category": "Joint Lock",
+      "type": "Shoulder Lock",
+      "from": "lasso-guard",
+      "fromPositions": [
+        "lasso-guard"
+      ],
+      "successRate": 62.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "omoplata-from-russian-leg-lasso",
+      "name": "Omoplata from Russian Leg Lasso",
+      "category": "Joint Lock",
+      "type": "Shoulder Lock",
+      "from": "lasso-guard",
+      "fromPositions": [
+        "lasso-guard"
+      ],
+      "successRate": 52.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "belly-down-armbar-from-lasso-guard",
+      "name": "Belly Down Armbar from Lasso Guard",
+      "category": "Joint Lock",
+      "type": "Arm Lock",
+      "from": "lasso-guard",
+      "fromPositions": [
+        "lasso-guard"
+      ],
+      "successRate": 50.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "kimura-from-armbar-control",
+      "name": "Kimura from Armbar Control",
+      "category": "Joint Lock",
+      "type": "Shoulder Lock",
+      "from": "armbar-control",
+      "fromPositions": [
+        "armbar-control",
+        "s-mount"
+      ],
+      "successRate": 62.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "belly-down-armbar-from-armbar-control",
+      "name": "Belly Down Armbar from Armbar Control",
+      "category": "Joint Lock",
+      "type": "Arm Lock",
+      "from": "armbar-control",
+      "fromPositions": [
+        "armbar-control",
+        "s-mount"
+      ],
+      "successRate": 60.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "armbar-from-armbar-control",
+      "name": "Armbar from Armbar Control",
+      "category": "Joint Lock",
+      "type": "Hyperextension",
+      "from": "armbar-control",
+      "fromPositions": [
+        "armbar-control",
+        "crucifix"
+      ],
+      "successRate": 58.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "omoplata-from-armbar-control",
+      "name": "Omoplata from Armbar Control",
+      "category": "Joint Lock",
+      "type": "Shoulder Lock",
+      "from": "armbar-control",
+      "fromPositions": [
+        "armbar-control",
+        "closed-guard",
+        "mount"
+      ],
+      "successRate": 52.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "kimura-from-knee-on-belly",
+      "name": "Kimura from Knee on Belly",
+      "category": "Joint Lock",
+      "type": "Shoulder Lock",
+      "from": "knee-on-belly",
+      "fromPositions": [
+        "knee-on-belly",
+        "side-control"
+      ],
+      "successRate": 62.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "cross-collar-choke-from-knee-on-belly",
+      "name": "Cross Collar Choke from Knee on Belly",
+      "category": "Choke",
+      "type": "Blood Choke",
+      "from": "knee-on-belly",
+      "fromPositions": [
+        "knee-on-belly",
+        "side-control"
+      ],
+      "successRate": 58.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "baseball-bat-choke-from-knee-on-belly",
+      "name": "Baseball Bat Choke from Knee on Belly",
+      "category": "Choke",
+      "type": "Blood Choke",
+      "from": "knee-on-belly",
+      "fromPositions": [
+        "knee-on-belly",
+        "side-control"
+      ],
+      "successRate": 58.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "belly-down-armbar-from-knee-on-belly",
+      "name": "Belly Down Armbar from Knee on Belly",
+      "category": "Joint Lock",
+      "type": "Arm Lock",
+      "from": "knee-on-belly",
+      "fromPositions": [
+        "knee-on-belly",
+        "side-control"
+      ],
+      "successRate": 50.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "kimura-from-turtle",
+      "name": "Kimura from Turtle",
+      "category": "Joint Lock",
+      "type": "Shoulder Lock",
+      "from": "turtle",
+      "fromPositions": [
+        "turtle",
+        "front-headlock",
+        "side-control",
+        "north-south",
+        "crucifix",
+        "standing-position"
+      ],
+      "successRate": 62.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "belly-down-armbar-from-turtle",
+      "name": "Belly Down Armbar from Turtle",
+      "category": "Joint Lock",
+      "type": "Arm Lock",
+      "from": "turtle",
+      "fromPositions": [
+        "turtle"
+      ],
+      "successRate": 60.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "loop-choke-from-turtle",
+      "name": "Loop Choke from Turtle",
+      "category": "Choke",
+      "type": "Blood Choke",
+      "from": "turtle",
+      "fromPositions": [
+        "turtle",
+        "front-headlock"
+      ],
+      "successRate": 58.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "clock-choke-from-rodeo-ride",
+      "name": "Clock Choke from Rodeo Ride",
+      "category": "Choke",
+      "type": "Blood Choke",
+      "from": "turtle",
+      "fromPositions": [
+        "turtle"
+      ],
+      "successRate": 58.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "kimura-from-standing",
+      "name": "Kimura from Standing",
+      "category": "Joint Lock",
+      "type": "Shoulder Lock",
+      "from": "standing-position",
+      "fromPositions": [
+        "standing-position",
+        "clinch",
+        "front-headlock",
+        "turtle",
+        "combat-base",
+        "body-lock"
+      ],
+      "successRate": 58.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "reverse-kimura-from-standing-position",
+      "name": "Reverse Kimura from Standing Position",
+      "category": "Joint Lock",
+      "type": "Shoulder Lock",
+      "from": "standing-position",
+      "fromPositions": [
+        "standing-position",
+        "front-headlock",
+        "turtle",
+        "crucifix",
+        "side-control",
+        "north-south"
+      ],
+      "successRate": 52.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "flying-kneebar-from-standing-position",
+      "name": "Flying Kneebar from Standing Position",
+      "category": "Joint Lock",
+      "type": "Leg Lock",
+      "from": "standing-position",
+      "fromPositions": [
+        "standing-position",
+        "open-guard",
+        "spider-guard",
+        "de-la-riva-guard"
+      ],
+      "successRate": 40.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "rear-naked-choke-from-standing-rear-clinch",
+      "name": "Rear Naked Choke from Standing Rear Clinch",
+      "category": "Choke",
+      "type": "Blood Choke",
+      "from": "standing-position",
+      "fromPositions": [
+        "standing-position"
+      ],
+      "successRate": 35.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "kimura-from-butterfly-guard",
+      "name": "Kimura from Butterfly Guard",
+      "category": "Joint Lock",
+      "type": "Shoulder Lock",
+      "from": "butterfly-guard",
+      "fromPositions": [
+        "butterfly-guard"
+      ],
+      "successRate": 62.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "guillotine-choke-from-butterfly-guard",
+      "name": "Guillotine Choke from Butterfly Guard",
+      "category": "Choke",
+      "type": "Blood Choke",
+      "from": "butterfly-guard",
+      "fromPositions": [
+        "butterfly-guard"
+      ],
+      "successRate": 62.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "omoplata-from-butterfly-guard",
+      "name": "Omoplata from Butterfly Guard",
+      "category": "Joint Lock",
+      "type": "Shoulder Lock",
+      "from": "butterfly-guard",
+      "fromPositions": [
+        "butterfly-guard"
+      ],
+      "successRate": 52.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "kimura-from-knee-shield-half-guard",
+      "name": "Kimura from Knee Shield Half Guard",
+      "category": "Joint Lock",
+      "type": "Shoulder Lock",
+      "from": "knee-shield-half-guard",
+      "fromPositions": [
+        "knee-shield-half-guard",
+        "half-guard"
+      ],
+      "successRate": 50.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "americana-from-north-south",
+      "name": "Americana from North-South",
+      "category": "Joint Lock",
+      "type": "Shoulder Lock",
+      "from": "north-south",
+      "fromPositions": [
+        "north-south"
+      ],
+      "successRate": 68.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "kimura-from-north-south",
+      "name": "Kimura from North-South",
+      "category": "Joint Lock",
+      "type": "Shoulder Lock",
+      "from": "north-south",
+      "fromPositions": [
+        "north-south",
+        "kesa-gatame",
+        "side-control",
+        "knee-on-belly",
+        "mount"
+      ],
+      "successRate": 58.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "north-south-choke-from-north-south",
+      "name": "North-South Choke from North-South",
+      "category": "Choke",
+      "type": "Blood Choke",
+      "from": "north-south",
+      "fromPositions": [
+        "north-south"
+      ],
+      "successRate": 58.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "north-south-choke-from-reverse-scarf",
+      "name": "North-South Choke from Reverse Scarf",
+      "category": "Choke",
+      "type": "Blood Choke",
+      "from": "north-south",
+      "fromPositions": [
+        "north-south",
+        "side-control"
+      ],
+      "successRate": 42.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "kimura-from-lockdown",
+      "name": "Kimura from Lockdown",
+      "category": "Joint Lock",
+      "type": "Shoulder Lock",
+      "from": "lockdown",
+      "fromPositions": [
+        "lockdown",
+        "half-guard"
+      ],
+      "successRate": 62.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "electric-chair-from-electric-chair",
+      "name": "Electric Chair from Electric Chair",
+      "category": "Joint Lock",
+      "type": "Hip Lock",
+      "from": "lockdown",
+      "fromPositions": [
+        "lockdown",
+        "half-guard"
+      ],
+      "successRate": 42.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "crotch-ripper-from-lockdown",
+      "name": "Crotch Ripper from Lockdown",
+      "category": "Compression",
+      "type": "Groin Compression",
+      "from": "lockdown",
+      "fromPositions": [
+        "lockdown",
+        "half-guard",
+        "deep-half-guard"
+      ],
+      "successRate": 42.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "kimura-from-mount",
+      "name": "Kimura from Mount",
+      "category": "Joint Lock",
+      "type": "Shoulder Lock",
+      "from": "mount",
+      "fromPositions": [
+        "mount",
+        "high-mount",
+        "s-mount",
+        "technical-mount",
+        "knee-on-belly",
+        "side-control"
+      ],
+      "successRate": 72.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "armbar-from-mount",
+      "name": "Armbar from Mount",
+      "category": "Joint Lock",
+      "type": "Arm Lock",
+      "from": "mount",
+      "fromPositions": [
+        "mount",
+        "high-mount",
+        "s-mount",
+        "technical-mount",
+        "side-control",
+        "knee-on-belly"
+      ],
+      "successRate": 68.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "americana-from-mount",
+      "name": "Americana from Mount",
+      "category": "Joint Lock",
+      "type": "Shoulder Lock",
+      "from": "mount",
+      "fromPositions": [
+        "mount",
+        "high-mount",
+        "s-mount",
+        "technical-mount",
+        "side-control",
+        "north-south"
+      ],
+      "successRate": 68.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "kimura-from-modified-mount",
+      "name": "Kimura from Modified Mount",
+      "category": "Joint Lock",
+      "type": "Shoulder Lock",
+      "from": "mount",
+      "fromPositions": [
+        "mount"
+      ],
+      "successRate": 62.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "americana-from-s-mount",
+      "name": "Americana from S Mount",
+      "category": "Joint Lock",
+      "type": "Shoulder Lock",
+      "from": "s-mount",
+      "fromPositions": [
+        "s-mount"
+      ],
+      "successRate": 68.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "kimura-from-s-mount",
+      "name": "Kimura from S Mount",
+      "category": "Joint Lock",
+      "type": "Shoulder Lock",
+      "from": "s-mount",
+      "fromPositions": [
+        "s-mount",
+        "high-mount"
+      ],
+      "successRate": 62.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "armbar-from-s-mount",
+      "name": "Armbar from S Mount",
+      "category": "Joint Lock",
+      "type": "Arm Lock",
+      "from": "s-mount",
+      "fromPositions": [
+        "s-mount",
+        "mount",
+        "high-mount"
+      ],
+      "successRate": 55.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "americana-from-kimura-trap",
+      "name": "Americana from Kimura Trap",
+      "category": "Joint Lock",
+      "type": "Shoulder Lock",
+      "from": "kimura-trap",
+      "fromPositions": [
+        "kimura-trap",
+        "side-control",
+        "north-south",
+        "half-guard"
+      ],
+      "successRate": 68.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "kimura-from-kimura-trap",
+      "name": "Kimura from Kimura Trap",
+      "category": "Joint Lock",
+      "type": "Shoulder Lock",
+      "from": "kimura-trap",
+      "fromPositions": [
+        "kimura-trap",
+        "half-guard",
+        "side-control",
+        "north-south"
+      ],
+      "successRate": 50.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "toe-hold-from-backside-50-50",
+      "name": "Toe Hold from Backside 50-50",
+      "category": "Joint Lock",
+      "type": "Leg Lock",
+      "from": "50-50-guard",
+      "fromPositions": [
+        "50-50-guard"
+      ],
+      "successRate": 60.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "toe-hold-from-50-50",
+      "name": "Toe Hold from 50-50",
+      "category": "Joint Lock",
+      "type": "Leg Lock",
+      "from": "50-50-guard",
+      "fromPositions": [
+        "50-50-guard",
+        "ashi-garami",
+        "inside-ashi-garami",
+        "honey-hole"
+      ],
+      "successRate": 60.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "toe-hold-from-50-50-guard",
+      "name": "Toe Hold from 50-50 Guard",
+      "category": "Joint Lock",
+      "type": "Leg Lock",
+      "from": "50-50-guard",
+      "fromPositions": [
+        "50-50-guard"
+      ],
+      "successRate": 60.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "kneebar-from-50-50",
+      "name": "Kneebar from 50-50",
+      "category": "Joint Lock",
+      "type": "Leg Lock",
+      "from": "50-50-guard",
+      "fromPositions": [
+        "50-50-guard",
+        "inside-ashi-garami",
+        "single-leg-x-guard",
+        "ashi-garami",
+        "open-guard"
+      ],
+      "successRate": 60.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "darce-choke-from-leg-drag",
+      "name": "Darce Choke from Leg Drag",
+      "category": "Choke",
+      "type": "Arm-Triangle Choke",
+      "from": "leg-drag-control",
+      "fromPositions": [
+        "leg-drag-control",
+        "side-control",
+        "half-guard",
+        "front-headlock",
+        "turtle"
+      ],
+      "successRate": 45.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "darce-choke-from-darce-control",
+      "name": "Darce Choke from Darce Control",
+      "category": "Choke",
+      "type": "Blood Choke",
+      "from": "darce-control",
+      "fromPositions": [
+        "darce-control",
+        "front-headlock"
+      ],
+      "successRate": 62.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "omoplata-from-rubber-guard",
+      "name": "Omoplata from Rubber Guard",
+      "category": "Joint Lock",
+      "type": "Shoulder Lock",
+      "from": "rubber-guard",
+      "fromPositions": [
+        "mission-control",
+        "rubber-guard"
+      ],
+      "successRate": 52.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "gogoplata-from-gogoplata-control",
+      "name": "Gogoplata from Gogoplata Control",
+      "category": "Choke",
+      "type": "Shin Choke",
+      "from": "rubber-guard",
+      "fromPositions": [
+        "rubber-guard",
+        "mission-control",
+        "closed-guard",
+        "high-mount",
+        "open-guard"
+      ],
+      "successRate": 40.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "ankle-lock-from-x-guard",
+      "name": "Ankle Lock from X-Guard",
+      "category": "Joint Lock",
+      "type": "Straight Ankle Lock",
+      "from": "x-guard",
+      "fromPositions": [
+        "x-guard",
+        "single-leg-x-guard",
+        "ashi-garami",
+        "inside-ashi-garami"
+      ],
+      "successRate": 40.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "guillotine-choke-from-guillotine-control",
+      "name": "Guillotine Choke from Guillotine Control",
+      "category": "Choke",
+      "type": "Blood Choke",
+      "from": "guillotine-control",
+      "fromPositions": [
+        "guillotine-control",
+        "front-headlock",
+        "closed-guard",
+        "clinch"
+      ],
+      "successRate": 62.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "ten-finger-guillotine-from-guillotine-control",
+      "name": "Ten Finger Guillotine from Guillotine Control",
+      "category": "Choke",
+      "type": "Blood Choke",
+      "from": "guillotine-control",
+      "fromPositions": [
+        "guillotine-control",
+        "front-headlock",
+        "closed-guard"
+      ],
+      "successRate": 62.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "arm-triangle-from-hindulotine",
+      "name": "Arm Triangle from Hindulotine",
+      "category": "Choke",
+      "type": "Blood Choke",
+      "from": "guillotine-control",
+      "fromPositions": [
+        "guillotine-control",
+        "front-headlock"
+      ],
+      "successRate": 62.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "high-elbow-guillotine-from-hindulotine",
+      "name": "High Elbow Guillotine from Hindulotine",
+      "category": "Choke",
+      "type": "Blood Choke",
+      "from": "guillotine-control",
+      "fromPositions": [
+        "guillotine-control"
+      ],
+      "successRate": 58.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "armbar-from-technical-mount",
+      "name": "Armbar from Technical Mount",
+      "category": "Joint Lock",
+      "type": "Arm Lock",
+      "from": "technical-mount",
+      "fromPositions": [
+        "technical-mount",
+        "mount",
+        "s-mount"
+      ],
+      "successRate": 55.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "americana-from-technical-mount",
+      "name": "Americana from Technical Mount",
+      "category": "Joint Lock",
+      "type": "Shoulder Lock",
+      "from": "technical-mount",
+      "fromPositions": [
+        "technical-mount",
+        "mount",
+        "s-mount",
+        "high-mount"
+      ],
+      "successRate": 45.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "omoplata-from-omoplata-control",
+      "name": "Omoplata from Omoplata Control",
+      "category": "Joint Lock",
+      "type": "Shoulder Lock",
+      "from": "omoplata-control",
+      "fromPositions": [
+        "omoplata-control",
+        "closed-guard"
+      ],
+      "successRate": 52.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "rolling-omoplata-from-omoplata-control",
+      "name": "Rolling Omoplata from Omoplata Control",
+      "category": "Joint Lock",
+      "type": "Shoulder Lock",
+      "from": "omoplata-control",
+      "fromPositions": [
+        "closed-guard",
+        "open-guard",
+        "de-la-riva-guard",
+        "lasso-guard",
+        "butterfly-guard",
+        "half-guard"
+      ],
+      "successRate": 50.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "electric-chair-from-deep-half-guard",
+      "name": "Electric Chair from Deep Half Guard",
+      "category": "Compression",
+      "type": "Knee and Hip Compression",
+      "from": "deep-half-guard",
+      "fromPositions": [
+        "lockdown",
+        "half-guard",
+        "deep-half-guard",
+        "dogfight-position"
+      ],
+      "successRate": 62.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "guillotine-choke-from-clinch",
+      "name": "Guillotine Choke from Clinch",
+      "category": "Choke",
+      "type": "Guillotine Choke",
+      "from": "clinch",
+      "fromPositions": [
+        "clinch",
+        "standing-position",
+        "front-headlock"
+      ],
+      "successRate": 40.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "kneebar-from-single-leg-x-guard",
+      "name": "Kneebar from Single Leg X-Guard",
+      "category": "Joint Lock",
+      "type": "Leg Lock",
+      "from": "single-leg-x-guard",
+      "fromPositions": [
+        "single-leg-x-guard",
+        "x-guard"
+      ],
+      "successRate": 52.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    },
+    {
+      "id": "anaconda-choke-from-anaconda-control",
+      "name": "Anaconda Choke from Anaconda Control",
+      "category": "Choke",
+      "type": "Blood Choke",
+      "from": "anaconda-control",
+      "fromPositions": [
+        "front-headlock",
+        "turtle",
+        "anaconda-control",
+        "standing-position",
+        "clinch",
+        "combat-base"
+      ],
+      "successRate": 65.0,
+      "isTerminal": true,
+      "source": "bjjgraph"
+    }
+  ]
+}
