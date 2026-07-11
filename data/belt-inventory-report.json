@@ -1,0 +1,42 @@
+{
+  "input": "/workspace/notes/personal/belt-rated-game.md",
+  "techniqueCount": 32,
+  "familyRatings": [
+    {
+      "family": "Takedowns",
+      "belt": "purple",
+      "proficiency": 3
+    },
+    {
+      "family": "Guard passes",
+      "belt": "brown",
+      "proficiency": 4
+    },
+    {
+      "family": "Sweeps",
+      "belt": "blue",
+      "proficiency": 2
+    },
+    {
+      "family": "Submissions",
+      "belt": "purple",
+      "proficiency": 3
+    }
+  ],
+  "updatedPositions": 26,
+  "addedTransitions": 53,
+  "addedSubmissions": 29,
+  "unmatched": [],
+  "topTechniques": [
+    "Hip switch from half (black)",
+    "north south (black)",
+    "front headlock (black)",
+    "double over smash (brown)",
+    "Knee cut / baseball slide (brown)",
+    "Kimura (brown)",
+    "fireman’s (brown)",
+    "diaper change (purple)",
+    "over under (purple)",
+    "high elbow guillotine (purple)"
+  ]
+}

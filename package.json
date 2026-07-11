@@ -1,0 +1,16 @@
+{
+  "name": "finite-bjj",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Jiu-jitsu planning dashboard using finite automata",
+  "scripts": {
+    "dev": "npm --prefix app run dev",
+    "build": "npm --prefix app run build",
+    "preview": "npm --prefix app run preview",
+    "test:analysis": "node scripts/test-analysis.mjs",
+    "test:chains": "node scripts/test-chains.mjs",
+    "test": "npm run test:analysis && npm run test:chains",
+    "ingest:obsidian": "node scripts/ingest-obsidian.mjs",
+    "ingest:belt": "node scripts/ingest-belt-inventory.mjs"
+  }
+}
