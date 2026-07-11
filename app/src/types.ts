@@ -116,3 +116,5 @@ export interface AnalysisResult {
     coverageRatio: number
   }
 }
+
+export type SessionDuration = 60 | 90 | 120

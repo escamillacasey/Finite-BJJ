@@ -69,13 +69,21 @@ interface Props {
   transitions: Transition[]
   metrics: Record<string, PositionMetrics>
   highlightIds: string[]
+  highlightEdgeKeys?: Set<string>
 }
 
-export function StateDiagram({ positions, transitions, metrics, highlightIds }: Props) {
+export function StateDiagram({
+  positions,
+  transitions,
+  metrics,
+  highlightIds,
+  highlightEdgeKeys,
+}: Props) {
   const selectedId = useAppStore((s) => s.selectedId)
   const select = useAppStore((s) => s.select)
 
   const highlight = useMemo(() => new Set(highlightIds), [highlightIds])
+  const edgeKeys = useMemo(() => highlightEdgeKeys ?? new Set<string>(), [highlightEdgeKeys])
 
   const { initialNodes, initialEdges } = useMemo(() => {
     // Cap edges for readability: keep highest success / unique pairs
@@ -90,7 +98,9 @@ export function StateDiagram({ positions, transitions, metrics, highlightIds }: 
       // Prefer edges touching highlighted / selected / issue nodes
       edgeList = edgeList
         .map((e) => {
+          const pair = `${e.from}->${e.to}`
           const score =
+            (edgeKeys.has(pair) ? 20 : 0) +
             (highlight.has(e.from) || highlight.has(e.to) ? 10 : 0) +
             (metrics[e.from]?.isStrong || metrics[e.to]?.isStrong ? 3 : 0) +
             (metrics[e.from]?.isHole || metrics[e.to]?.isHole ? 2 : 0) +
@@ -120,24 +130,26 @@ export function StateDiagram({ positions, transitions, metrics, highlightIds }: 
     })
 
     const edges: Edge[] = edgeList.map((t) => {
-      const active = highlight.has(t.from) && highlight.has(t.to)
+      const pair = `${t.from}->${t.to}`
+      const onChain = edgeKeys.has(pair)
+      const active = onChain || (edgeKeys.size === 0 && highlight.has(t.from) && highlight.has(t.to))
       return {
         id: `${t.id}-${t.from}-${t.to}`,
         source: t.from,
         target: t.to,
-        label: edgeList.length < 60 ? t.name : undefined,
+        label: active || edgeList.length < 60 ? t.name : undefined,
         animated: active,
         style: {
           stroke: active ? '#e8c56a' : 'rgba(232, 220, 198, 0.28)',
-          strokeWidth: active ? 2.2 : 1,
+          strokeWidth: active ? 2.4 : 1,
         },
-        labelStyle: { fill: '#cfc3a8', fontSize: 9 },
+        labelStyle: { fill: active ? '#e8c56a' : '#cfc3a8', fontSize: 9 },
         markerEnd: { type: MarkerType.ArrowClosed, color: active ? '#e8c56a' : 'rgba(232, 220, 198, 0.4)' },
       }
     })
 
     return { initialNodes: layout(nodes, edges), initialEdges: edges }
-  }, [positions, transitions, metrics, highlight, selectedId])
+  }, [positions, transitions, metrics, highlight, edgeKeys, selectedId])
 
   const [nodes, setNodes, onNodesChange] = useNodesState(initialNodes)
   const [edges, setEdges, onEdgesChange] = useEdgesState(initialEdges)

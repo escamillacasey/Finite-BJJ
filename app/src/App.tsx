@@ -2,12 +2,16 @@ import { useEffect, useMemo } from 'react'
 import type { GameData } from './types'
 import { useAppStore } from './store'
 import { filterGraph } from './lib/automata'
+import { chainEdgeKeys, discoverAGameChains } from './lib/chains'
 import { StateDiagram } from './components/StateDiagram'
 import { AnalysisPanel } from './components/AnalysisPanel'
 import { TrainingPlan } from './components/TrainingPlan'
 import { PositionDetail } from './components/PositionDetail'
 import { NotesImport } from './components/NotesImport'
 import { TechniqueInventory } from './components/TechniqueInventory'
+import { AGameChains } from './components/AGameChains'
+import { SessionPlanner } from './components/SessionPlanner'
+import { ExportPanel } from './components/ExportPanel'
 import './App.css'
 
 export default function App() {
@@ -22,6 +26,8 @@ export default function App() {
   const onlyIssues = useAppStore((s) => s.onlyIssues)
   const setFilter = useAppStore((s) => s.setFilter)
   const highlightPlanId = useAppStore((s) => s.highlightPlanId)
+  const highlightChainId = useAppStore((s) => s.highlightChainId)
+  const sessionHighlightId = useAppStore((s) => s.sessionHighlightId)
 
   useEffect(() => {
     const cached = localStorage.getItem('finite-bjj-merged-game')
@@ -40,6 +46,12 @@ export default function App() {
   }, [load])
 
   const positions = mergedPositions()
+  const techniques = useMemo(() => data?.techniques ?? [], [data])
+
+  const chains = useMemo(() => {
+    if (!data) return []
+    return discoverAGameChains(positions, data.transitions, data.submissions, techniques)
+  }, [data, positions, techniques])
 
   const filtered = useMemo(() => {
     if (!data || !analysis) return null
@@ -53,11 +65,21 @@ export default function App() {
     })
   }, [data, analysis, positions, aspect, category, query, onlyIssues])
 
+  const activeChain = useMemo(
+    () => chains.find((c) => c.id === highlightChainId) ?? null,
+    [chains, highlightChainId],
+  )
+
   const highlightIds = useMemo(() => {
-    if (!analysis || !highlightPlanId) return []
-    const item = analysis.trainingPlan.find((t) => t.id === highlightPlanId)
-    return item?.positionIds ?? []
-  }, [analysis, highlightPlanId])
+    if (activeChain) return activeChain.positionIds
+    if (analysis && highlightPlanId) {
+      const item = analysis.trainingPlan.find((t) => t.id === highlightPlanId)
+      return item?.positionIds ?? []
+    }
+    return []
+  }, [analysis, highlightPlanId, activeChain])
+
+  const highlightEdgeKeys = useMemo(() => chainEdgeKeys(activeChain), [activeChain])
 
   const categories = useMemo(() => {
     const set = new Set(positions.map((p) => p.category))
@@ -76,6 +98,14 @@ export default function App() {
       </div>
     )
   }
+
+  const highlightLabel = activeChain
+    ? ' · A-game chain highlighted'
+    : highlightPlanId
+      ? ' · plan path highlighted'
+      : sessionHighlightId
+        ? ' · session block focused'
+        : ''
 
   return (
     <div className="app-shell">
@@ -145,7 +175,8 @@ export default function App() {
       <main className="dashboard">
         <div className="left-stack">
           <AnalysisPanel analysis={analysis} positions={positions} />
-          <TechniqueInventory techniques={data.techniques ?? []} />
+          <TechniqueInventory techniques={techniques} />
+          <AGameChains chains={chains} positions={positions} />
         </div>
 
         <section className="diagram-panel">
@@ -153,7 +184,7 @@ export default function App() {
             <h2>State diagram</h2>
             <p>
               Showing {filtered.positions.length} states · {filtered.transitions.length} transitions
-              {highlightIds.length ? ` · plan path highlighted` : ''}
+              {highlightLabel}
             </p>
           </div>
           <StateDiagram
@@ -161,6 +192,7 @@ export default function App() {
             transitions={filtered.transitions}
             metrics={analysis.metrics}
             highlightIds={highlightIds}
+            highlightEdgeKeys={highlightEdgeKeys}
           />
           {selected && analysis.metrics[selected.id] && (
             <PositionDetail
@@ -173,7 +205,21 @@ export default function App() {
           )}
         </section>
 
-        <TrainingPlan analysis={analysis} positions={positions} />
+        <div className="right-stack">
+          <TrainingPlan analysis={analysis} positions={positions} />
+          <SessionPlanner
+            analysis={analysis}
+            chains={chains}
+            positions={positions}
+            techniques={techniques}
+          />
+          <ExportPanel
+            analysis={analysis}
+            positions={positions}
+            techniques={techniques}
+            chains={chains}
+          />
+        </div>
       </main>
 
       <footer className="sources">

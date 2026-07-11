@@ -18,11 +18,15 @@ interface AppState {
   query: string
   onlyIssues: boolean
   highlightPlanId: string | null
+  highlightChainId: string | null
+  sessionHighlightId: string | null
   load: (data: GameData) => void
   select: (id: string | null) => void
   setFilter: (partial: Partial<Pick<AppState, 'aspect' | 'category' | 'query' | 'onlyIssues'>>) => void
   updatePosition: (id: string, patch: Overrides[string]) => void
   setHighlightPlan: (id: string | null) => void
+  setHighlightChain: (id: string | null) => void
+  setSessionHighlight: (id: string | null) => void
   mergedPositions: () => Position[]
   recompute: () => void
 }
@@ -43,6 +47,8 @@ export const useAppStore = create<AppState>()(
       query: '',
       onlyIssues: false,
       highlightPlanId: null,
+      highlightChainId: null,
+      sessionHighlightId: null,
 
       load: (data) => {
         const positions = mergePositions(data, get().overrides)
@@ -60,7 +66,11 @@ export const useAppStore = create<AppState>()(
         get().recompute()
       },
 
-      setHighlightPlan: (id) => set({ highlightPlanId: id }),
+      setHighlightPlan: (id) => set({ highlightPlanId: id, highlightChainId: id ? null : get().highlightChainId }),
+
+      setHighlightChain: (id) => set({ highlightChainId: id, highlightPlanId: id ? null : get().highlightPlanId }),
+
+      setSessionHighlight: (id) => set({ sessionHighlightId: id }),
 
       mergedPositions: () => {
         const { data, overrides } = get()
