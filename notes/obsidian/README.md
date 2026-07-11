@@ -1,12 +1,28 @@
 # Personal Obsidian vault
 
-Drop or symlink your Obsidian BJJ notebook here, then run:
+Casey’s vault (local Mac / iCloud):
 
-```bash
-node scripts/ingest-obsidian.mjs notes/obsidian --label personal-obsidian
+```
+/Users/hellbentactual/Library/Mobile Documents/iCloud~md~obsidian/Documents/BJJ/BJJ
 ```
 
-Or use **Import vault folder** in the dashboard UI (no copy required).
+That path is only visible on the Mac. From a checkout **on that machine**:
+
+```bash
+./scripts/sync-obsidian-vault.sh
+```
+
+Or pass another path:
+
+```bash
+./scripts/sync-obsidian-vault.sh "/path/to/vault"
+```
+
+This copies markdown into `notes/obsidian/vault/` (gitignored) and runs ingest into `data/game-automata.json`.
+
+## Dashboard import (no CLI)
+
+In the app, use **Import vault folder** and select the same Obsidian folder.
 
 ## What gets extracted
 
@@ -15,27 +31,3 @@ Or use **Import vault folder** in the dashboard UI (no copy required).
 - Sections like `Transition to`, `Submissions`, `Sweeps`, `Escapes`
 - Optional frontmatter: `proficiency`, `confidence`, `focus`, `tags`
 - Tags such as `#island`, `#strong`, `#focus`, `#a-game`
-
-## Suggested note shape
-
-```markdown
----
-proficiency: 3
-confidence: 2
-focus: underhook retention
-tags: [half-guard, hole]
----
-
-# Half Guard
-
-Primary bottom recovery. Flattened too often in live rolls.
-
-### Transition to
-- [[Dogfight Position]]
-- [[Butterfly Guard]]
-
-### Submissions
-- [[Darce Control]]
-```
-
-Your vault is not committed by default (see `.gitignore`). Only the curated automata JSON is.

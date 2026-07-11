@@ -5,7 +5,9 @@ app/dist/
 *.log
 .env
 
-# Personal Obsidian vault (keep README only)
+# Personal Obsidian vault (keep README only; synced vault is local/private)
 notes/obsidian/**
 !notes/obsidian/README.md
 notes/obsidian/**/.obsidian/
+# Allow committing a redacted ingest report, but not the raw personal vault by default.
+# To commit ingested graph updates only: git add data/ app/public/game-automata.json
